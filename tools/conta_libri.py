@@ -19,6 +19,10 @@ SOGLIE = [10, 20, 40]   # notorieta': numero minimo di pagine Wikipedia
 
 # romanzo, opera letteraria, opera scritta, opera teatrale, poema, racconto, novella
 TIPI_LIBRO = 'wd:Q8261 wd:Q7725634 wd:Q47461344 wd:Q25379 wd:Q5185279 wd:Q49084 wd:Q149537'
+# serie di romanzi, serie di libri
+TIPI_SERIE = 'wd:Q1667921 wd:Q277759'
+# il libro di un personaggio: indicato sul personaggio oppure sul libro
+OPERA = '(wdt:P1441|^wdt:P674)'
 # scrittore, romanziere, poeta, drammaturgo, autore
 MESTIERI = 'wd:Q36180 wd:Q6625963 wd:Q49757 wd:Q214917 wd:Q482980'
 
@@ -41,11 +45,14 @@ CATEGORIE = {
         'ricavati': {'personaggi': '?x ^wdt:P1441 ?v . VALUES ?k { wd:Q3658341 wd:Q15632617 } ?v wdt:P31 ?k'},
         'facoltativo': 'personaggi',
     },
+    # tutto cio' che e' collegato a un libro ed e' un personaggio di fantasia (Q95074 o sottoclassi): niente luoghi e oggetti
     'personaggi': {
-        'elenco': ('{ ?x wdt:P31 wd:Q3658341 . } UNION '
-                   f'{{ VALUES ?t {{ {TIPI_LIBRO} }} ?x wdt:P31 wd:Q15632617 ; wdt:P1441 ?w . ?w wdt:P31 ?t . }}'),
-        'indizi': {'titolo': 'wdt:P1441', 'autore': '(wdt:P170|wdt:P1441/wdt:P50)', 'anno': 'wdt:P1441/wdt:P577',
-                   'genere': 'wdt:P1441/wdt:P136', 'mestiere': 'wdt:P106'},
+        'versione': '2',      # elenco cambiato: non riusa la cache della prima versione
+        'soglie': [5, 10, 20],
+        'elenco': (f'VALUES ?t {{ {TIPI_LIBRO} {TIPI_SERIE} }} ?w wdt:P31 ?t . {{ ?w wdt:P674 ?x }} UNION {{ ?x wdt:P1441 ?w }} '
+                   '?x wdt:P31/wdt:P279* wd:Q95074 .'),
+        'indizi': {'titolo': OPERA, 'autore': f'(wdt:P170|{OPERA}/wdt:P50)', 'anno': f'{OPERA}/wdt:P577',
+                   'genere': f'{OPERA}/wdt:P136', 'mestiere': 'wdt:P106'},
         'necessari': ['titolo', 'autore', 'anno', 'genere'],
     },
 }
@@ -79,15 +86,17 @@ def esegui(cache, file_cache, chiave, query):
 
 def conta(cache, file_cache, nome, cat):
     """{soglia: (totale, {indizio: quante}, complete)}"""
+    soglie = cat.get('soglie', SOGLIE)
+    chiave = nome + cat.get('versione', '')
     q = (f'SELECT DISTINCT ?x ?n WHERE {{ {cat["elenco"]} ?x wikibase:sitelinks ?n . '
-         f'FILTER(?n >= {SOGLIE[0]}) }}')
-    voci = {x.rsplit('/', 1)[-1]: int(n) for x, n in esegui(cache, file_cache, f'{nome}:elenco', q)}
+         f'FILTER(?n >= {soglie[0]}) }}')
+    voci = {x.rsplit('/', 1)[-1]: int(n) for x, n in esegui(cache, file_cache, f'{chiave}:elenco', q)}
     ids = sorted(voci)
     def cerca(etichetta, condizione):
         trovate = set()
         for i in range(0, len(ids), BLOCCO):
             blocco = ' '.join('wd:' + x for x in ids[i:i + BLOCCO])
-            k = f'{nome}:{etichetta}#{hashlib.sha1(blocco.encode()).hexdigest()[:10]}'
+            k = f'{chiave}:{etichetta}#{hashlib.sha1(blocco.encode()).hexdigest()[:10]}'
             q = f'SELECT DISTINCT ?x WHERE {{ VALUES ?x {{ {blocco} }} {condizione} }}'
             trovate |= {r[0].rsplit('/', 1)[-1] for r in esegui(cache, file_cache, k, q)}
         return trovate
@@ -104,7 +113,7 @@ def conta(cache, file_cache, nome, cat):
 
     out = {}
     ridotti = [i for i in cat['necessari'] if i != cat.get('facoltativo')]
-    for s in SOGLIE:
+    for s in soglie:
         sel = {x for x, n in voci.items() if n >= s}
         out[s] = (len(sel), {i: len(sel & p) for i, p in presenti.items()}, complete(sel, presenti, cat['necessari']),
                   {i: len(sel & uniti[i]) for i in cat.get('ricavati', {})},
@@ -146,7 +155,8 @@ def selftest():
     sparql = finta
     for nome, cat in CATEGORIE.items():
         r = conta({}, None, nome, cat)
-        assert r[10][0] == 2 and r[10][2] == 1 and r[40][0] == 1, (nome, r)
+        alta = cat.get('soglie', SOGLIE)
+        assert r[alta[0]][0] == 2 and r[alta[0]][2] == 1 and r[alta[-1]][0] == 1, (nome, r)
     print('ok')
 
 
