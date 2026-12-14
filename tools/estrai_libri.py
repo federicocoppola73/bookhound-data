@@ -152,27 +152,29 @@ def personaggi(s, ids):
     out = {x: {} for x in ids}
     opera = conta.OPERA
     tutte = s.per_notorieta('p:opere', ids, f'?x {opera} ?v .')
-    da_libro = s.per_notorieta('p:opere-libro', ids,
-                               f'?x {opera} ?v . VALUES ?t {{ {conta.TIPI_LIBRO} {conta.TIPI_SERIE} }} ?v wdt:P31 ?t .')
+    # tipo, autore, anno e genere si chiedono direttamente alle opere: unire tutto in una query manda in errore il server
+    opere_ids = sorted({q for v in tutte.values() for _, q in v}, key=lambda q: int(q[1:]))
+    tipi = set(f'{conta.TIPI_LIBRO} {conta.TIPI_SERIE}'.replace('wd:', '').split())
+    sono_libri = {qid(w) for w, t in s.righe('p:opere-tipo', opere_ids, '?x ?t', '?x wdt:P31 ?t .') if qid(t) in tipi}
     dati = {}
     for campo, percorso in (('autore', 'wdt:P50'), ('anno', 'wdt:P577'), ('genere', 'wdt:P136')):
-        for x, w, v in s.righe(f'p:{campo}', ids, '?x ?w ?v', f'?x {opera} ?w . ?w {percorso} ?v .'):
+        for w, v in s.righe(f'p:opera-{campo}', opere_ids, '?x ?v', f'?x {percorso} ?v .'):
             valore = anno(v) if campo == 'anno' else qid(v)
             if valore is not None:
-                dati.setdefault((qid(x), qid(w), campo), set()).add(valore)
+                dati.setdefault((qid(w), campo), set()).add(valore)
     creatori = s.entita('p:creatore', ids, '?x wdt:P170 ?v .')
     mestieri = s.entita('p:mestiere', ids, '?x wdt:P106 ?v .')
     for x in ids:
         # prima i libri, dal piu' noto; poi le altre opere (film, serie...)
-        libri_ = [q for _, q in da_libro.get(x, [])]
-        opere = libri_ + [q for _, q in tutte.get(x, []) if q not in libri_]
+        opere = [q for _, q in tutte.get(x, [])]
+        opere.sort(key=lambda q: q not in sono_libri)     # ordinamento stabile: resta l'ordine di notorieta'
         if not opere:
             continue
         v = out[x]
         v['titolo'] = opere[:1]
 
         def primo(campo):
-            return next((dati[(x, w, campo)] for w in opere if (x, w, campo) in dati), None)
+            return next((dati[(w, campo)] for w in opere if (w, campo) in dati), None)
         autore = primo('autore') or set(creatori.get(x, []))
         if autore:
             v['autore'] = sorted(autore, key=lambda q: int(q[1:]))[:MASSIMO]
@@ -277,7 +279,9 @@ def selftest():
         campi = [c.strip('?') for c in campi]
         righe = []
         for x in ids:
-            if 'rdfs:label' in q:
+            if 'wdt:P31 ?t' in q:
+                valori = {'t': E + 'Q8261'}
+            elif 'rdfs:label' in q:
                 valori = {'l': 'nome ' + x, 'lang': 'mul'}
             elif 'timeValue' in q:
                 valori = {'v': '1900-05-02T00:00:00Z', 'p': '11'}
