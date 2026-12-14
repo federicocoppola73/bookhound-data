@@ -134,7 +134,7 @@ def libri(s, ids):
         metti(campo, s.entita(f'l:{campo}', ids, f'?x wdt:{prop} ?v .'))
     for x, v in s.righe('l:anno', ids, '?x ?v', '?x wdt:P577 ?v .'):
         a = anno(v)
-        if a is not None:
+        if a is not None and a <= time.gmtime().tm_year:
             out[qid(x)]['anno'] = min(a, out[qid(x)].get('anno', a))
     personaggi = s.per_notorieta('l:personaggi', ids, '?x wdt:P674 ?v .')
     ricavati = s.per_notorieta('l:personaggi-ricavati', ids,
@@ -160,36 +160,49 @@ def personaggi(s, ids):
     for campo, percorso in (('autore', 'wdt:P50'), ('anno', 'wdt:P577'), ('genere', 'wdt:P136')):
         for w, v in s.righe(f'p:opera-{campo}', opere_ids, '?x ?v', f'?x {percorso} ?v .'):
             valore = anno(v) if campo == 'anno' else qid(v)
+            if campo == 'anno' and valore is not None and valore > time.gmtime().tm_year:
+                continue
             if valore is not None:
                 dati.setdefault((qid(w), campo), set()).add(valore)
     creatori = s.entita('p:creatore', ids, '?x wdt:P170 ?v .')
     mestieri = s.entita('p:mestiere', ids, '?x wdt:P106 ?v .')
     for x in ids:
-        # prima i libri, dal piu' noto; poi le altre opere (film, serie...)
-        opere = [q for _, q in tutte.get(x, [])]
-        opere.sort(key=lambda q: q not in sono_libri)     # ordinamento stabile: resta l'ordine di notorieta'
-        if not opere:
+        v = personaggio([q for _, q in tutte.get(x, []) if q in sono_libri], creatori.get(x, []), dati)
+        if v is None:
             continue
-        v = out[x]
-        v['titolo'] = opere[:1]
-
-        def primo(campo):
-            return next((dati[(w, campo)] for w in opere if (w, campo) in dati), None)
-        autore = primo('autore') or set(creatori.get(x, []))
-        if autore:
-            v['autore'] = sorted(autore, key=lambda q: int(q[1:]))[:MASSIMO]
-        anni = primo('anno')
-        if anni:
-            v['anno'] = min(anni)
-        genere = primo('genere')
-        if genere:
-            v['genere'] = sorted(genere, key=lambda q: int(q[1:]))[:MASSIMO]
         if x in mestieri:
             v['mestiere'] = mestieri[x][:MASSIMO]
+        out[x] = v
     return out
 
 
+def personaggio(libri_, creatori, dati):
+    """Indizi di un personaggio dai suoi libri (dal piu' noto). None se e' nato fuori dai libri (fumetto, film...)."""
+    if not libri_:
+        return {}
+    autori_ = set().union(*(dati.get((w, 'autore'), set()) for w in libri_))
+    creatori = set(creatori)
+    if creatori and autori_ and not creatori & autori_:
+        return None     # chi l'ha creato non ha scritto nessuno dei libri in cui compare
+    anni = {w: min(dati[(w, 'anno')]) for w in libri_ if (w, 'anno') in dati}
+    dal_primo = sorted(libri_, key=lambda w: anni.get(w, 10 ** 6))
+    v = {}
+    autore = creatori or next((dati[(w, 'autore')] for w in dal_primo if (w, 'autore') in dati), set())
+    if autore:
+        v['autore'] = sorted(autore, key=lambda q: int(q[1:]))[:MASSIMO]
+    if anni:
+        v['anno'] = min(anni.values())
+    genere = next((dati[(w, 'genere')] for w in libri_ if (w, 'genere') in dati), None)
+    if genere:
+        v['genere'] = sorted(genere, key=lambda q: int(q[1:]))[:MASSIMO]
+    # titoli candidati: prima i libri dell'autore indicato; quelli che svelano il nome si scartano piu' avanti
+    v['titolo'] = sorted(libri_, key=lambda w: not (dati.get((w, 'autore'), set()) & autore))
+    return v
+
+
 CATEGORIE = {'autori': autori, 'libri': libri, 'personaggi': personaggi}
+# voci tolte a mano: non sono libri da quiz
+ESCLUSI = {'Q7813'}     # Dichiarazione universale dei diritti umani
 CON_ENTITA = {'nazionalita', 'luogo', 'genere', 'premi', 'corrente', 'opere', 'autore', 'lingua', 'ambientazione', 'personaggi',
               'titolo', 'mestiere'}
 
@@ -233,12 +246,34 @@ def estrai(cache_conta, file_conta, s):
                     val = [q for q in val if 'en' in et.get(q, {})]
                 if val not in (None, [], {}):
                     v[campo] = val
-            if 'en' not in et.get(x, {}) or any(c not in v for c in OBBLIGATORI[nome]):
+            if x in ESCLUSI or 'en' not in et.get(x, {}) or any(c not in v for c in OBBLIGATORI[nome]):
+                continue
+            for campo in SVELABILI[nome]:
+                restano = [q for q in v.get(campo, []) if not svela(et[x], et[q])]
+                if restano:
+                    v[campo] = restano
+                else:
+                    v.pop(campo, None)
+            if nome == 'personaggi' and 'titolo' in v:
+                v['titolo'] = v['titolo'][:1]
+            if nome == 'libri' and 'autore' not in v:
                 continue
             usate.update(q for campo, val in v.items() if campo in CON_ENTITA for q in val)
             risultato[nome].append({'i': x, 'l': pagine, 'lv': livello, 'n': et[x], 'v': v})
     return {'creato': time.strftime('%Y-%m-%d'), 'fonte': 'Wikidata (CC0 1.0), https://www.wikidata.org', 'voci': risultato,
             'entita': {q: et[q] for q in sorted(usate, key=lambda q: int(q[1:]))}}
+
+
+def svela(risposta, indizio):
+    """True se un nome contiene l'altro, a parole intere, in una qualsiasi lingua."""
+    def pulito(t):
+        return ' ' + ' '.join(re.findall(r'\w+', t.casefold())) + ' '
+    a, b = ({pulito(t) for t in n.values()} for n in (risposta, indizio))
+    return any(len(min(x, y, key=len)) > 5 and (x in y or y in x) for x in a for y in b)
+
+
+# indizi da cui si toglie cio' che svela la risposta (se non resta nulla, la voce si tiene senza quell'indizio)
+SVELABILI = {'autori': ['opere'], 'libri': ['personaggi', 'autore'], 'personaggi': ['titolo']}
 
 
 def apri(nome):
@@ -303,6 +338,12 @@ def selftest():
     assert a['v']['nascita'] == '1900-05-02' and a['v']['opere'] == ['Q900'] and a['lv'] == 1 and a['n']['it'] == 'nome Q1'
     assert l['v']['anno'] == 1950 and l['v']['incipit'] == {'it': "C'era una volta"} and l['v']['personaggi'] == ['Q900']
     assert p['v']['titolo'] == ['Q900'] and p['v']['anno'] == 1950 and d['entita']['Q900']['de'] == 'nome Q900'
+    assert svela({'en': 'Harry Potter'}, {'it': 'Harry Potter e la pietra filosofale', 'en': 'x'})
+    assert svela({'en': 'Count Dracula'}, {'en': 'Dracula'}) and not svela({'en': 'Emma'}, {'en': 'Gemma Bovery'})
+    d2 = {('Q5', 'autore'): {'Q1'}, ('Q5', 'anno'): {1902}, ('Q5', 'genere'): {'Q7'}, ('Q6', 'autore'): {'Q1'}, ('Q6', 'anno'): {1887}}
+    r = personaggio(['Q5', 'Q6'], ['Q1'], d2)
+    assert r['anno'] == 1887 and r['autore'] == ['Q1'] and r['titolo'] == ['Q5', 'Q6'], r
+    assert personaggio(['Q5'], ['Q99'], d2) is None
     print('ok')
 
 
