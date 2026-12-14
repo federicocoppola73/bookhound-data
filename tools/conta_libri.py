@@ -29,12 +29,17 @@ CATEGORIE = {
         'indizi': {'nazionalita': 'wdt:P27', 'nascita': 'wdt:P569', 'luogo': 'wdt:P19', 'genere': 'wdt:P136',
                    'opere famose': 'wdt:P800', 'premi': 'wdt:P166', 'corrente': 'wdt:P135'},
         'necessari': ['nazionalita', 'nascita', 'luogo', 'genere', 'opere famose'],
+        # dato mancante sulla voce, ricavato da altre voci: indizio -> condizione su ?x
+        'ricavati': {'genere': '?x ^wdt:P50/wdt:P136 ?v', 'opere famose': '?x ^wdt:P50 ?v'},
+        'facoltativo': 'genere',
     },
     'libri': {
         'elenco': f'VALUES ?t {{ {TIPI_LIBRO} }} ?x wdt:P31 ?t .',
         'indizi': {'autore': 'wdt:P50', 'anno': 'wdt:P577', 'genere': 'wdt:P136', 'personaggi': 'wdt:P674',
                    'lingua': 'wdt:P407', 'ambientazione': 'wdt:P840'},
         'necessari': ['autore', 'anno', 'genere', 'personaggi'],
+        'ricavati': {'personaggi': '?x ^wdt:P1441 ?v . VALUES ?k { wd:Q3658341 wd:Q15632617 } ?v wdt:P31 ?k'},
+        'facoltativo': 'personaggi',
     },
     'personaggi': {
         'elenco': ('{ ?x wdt:P31 wd:Q3658341 . } UNION '
@@ -78,21 +83,32 @@ def conta(cache, file_cache, nome, cat):
          f'FILTER(?n >= {SOGLIE[0]}) }}')
     voci = {x.rsplit('/', 1)[-1]: int(n) for x, n in esegui(cache, file_cache, f'{nome}:elenco', q)}
     ids = sorted(voci)
-    presenti = {}
-    for indizio, percorso in cat['indizi'].items():
-        presenti[indizio] = set()
+    def cerca(etichetta, condizione):
+        trovate = set()
         for i in range(0, len(ids), BLOCCO):
             blocco = ' '.join('wd:' + x for x in ids[i:i + BLOCCO])
-            k = f'{nome}:{indizio}#{hashlib.sha1(blocco.encode()).hexdigest()[:10]}'
-            q = f'SELECT DISTINCT ?x WHERE {{ VALUES ?x {{ {blocco} }} ?x {percorso} ?v }}'
-            presenti[indizio] |= {r[0].rsplit('/', 1)[-1] for r in esegui(cache, file_cache, k, q)}
+            k = f'{nome}:{etichetta}#{hashlib.sha1(blocco.encode()).hexdigest()[:10]}'
+            q = f'SELECT DISTINCT ?x WHERE {{ VALUES ?x {{ {blocco} }} {condizione} }}'
+            trovate |= {r[0].rsplit('/', 1)[-1] for r in esegui(cache, file_cache, k, q)}
+        return trovate
+
+    presenti = {indizio: cerca(indizio, f'?x {percorso} ?v') for indizio, percorso in cat['indizi'].items()}
+    uniti = dict(presenti)
+    for indizio, condizione in cat.get('ricavati', {}).items():
+        uniti[indizio] = presenti[indizio] | cerca(indizio + ' ricavato', condizione)
+
+    def complete(sel, dati, necessari):
+        for indizio in necessari:
+            sel = sel & dati[indizio]
+        return len(sel)
+
     out = {}
+    ridotti = [i for i in cat['necessari'] if i != cat.get('facoltativo')]
     for s in SOGLIE:
         sel = {x for x, n in voci.items() if n >= s}
-        complete = set(sel)
-        for indizio in cat['necessari']:
-            complete &= presenti[indizio]
-        out[s] = (len(sel), {i: len(sel & p) for i, p in presenti.items()}, len(complete))
+        out[s] = (len(sel), {i: len(sel & p) for i, p in presenti.items()}, complete(sel, presenti, cat['necessari']),
+                  {i: len(sel & uniti[i]) for i in cat.get('ricavati', {})},
+                  complete(sel, uniti, cat['necessari']), complete(sel, uniti, ridotti))
     return out
 
 
@@ -110,9 +126,13 @@ def main(argv=None):
     risultati = {nome: conta(cache, file_cache, nome, cat) for nome, cat in CATEGORIE.items()}
     for nome, soglie in risultati.items():
         print(f'\n== {nome} == (indispensabili: {", ".join(CATEGORIE[nome]["necessari"])})')
-        for s, (tot, per, complete) in soglie.items():
+        facoltativo = CATEGORIE[nome].get('facoltativo')
+        for s, (tot, per, complete, ricavati, con, senza) in soglie.items():
             print(f'  almeno {s} pagine Wikipedia: {tot} voci, COMPLETE {complete}')
             print('     ' + ', '.join(f'{i} {n}' for i, n in per.items()))
+            if ricavati:
+                print('     con i dati ricavati: ' + ', '.join(f'{i} {n}' for i, n in ricavati.items()) + f' -> COMPLETE {con}')
+                print(f'     e senza richiedere {facoltativo}: COMPLETE {senza}')
 
 
 def selftest():
