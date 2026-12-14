@@ -1,0 +1,134 @@
+#!/usr/bin/env python3
+"""Fase 1 dei dati di BookHound: conta quanti autori, libri e personaggi di Wikidata (CC0) hanno tutti gli indizi.
+
+Uso (da questa cartella):
+    python conta_libri.py                 # tramite QLever
+    python conta_libri.py --wikidata      # se QLever risponde 429: query.wikidata.org
+    python conta_libri.py --selftest
+
+Scarica tutto in conta-cache.json: se una richiesta fallisce basta rilanciare, riparte da li'.
+"""
+import argparse, hashlib, json, os, sys, time, urllib.parse, urllib.request
+
+UA = 'BookHoundDataBuilder/0.1 (info.fc.developer@gmail.com)'
+QLEVER, WDQS = 'https://qlever.dev/api/wikidata', 'https://query.wikidata.org/sparql'
+PREFISSI = ('PREFIX wd: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> '
+            'PREFIX wikibase: <http://wikiba.se/ontology#> ')
+BLOCCO = 400
+SOGLIE = [10, 20, 40]   # notorieta': numero minimo di pagine Wikipedia
+
+# romanzo, opera letteraria, opera scritta, opera teatrale, poema, racconto, novella
+TIPI_LIBRO = 'wd:Q8261 wd:Q7725634 wd:Q47461344 wd:Q25379 wd:Q5185279 wd:Q49084 wd:Q149537'
+# scrittore, romanziere, poeta, drammaturgo, autore
+MESTIERI = 'wd:Q36180 wd:Q6625963 wd:Q49757 wd:Q214917 wd:Q482980'
+
+# per categoria: elenco delle voci, indizi (nome -> percorso Wikidata) e quelli indispensabili
+CATEGORIE = {
+    'autori': {
+        'elenco': f'VALUES ?m {{ {MESTIERI} }} ?x wdt:P106 ?m ; wdt:P31 wd:Q5 .',
+        'indizi': {'nazionalita': 'wdt:P27', 'nascita': 'wdt:P569', 'luogo': 'wdt:P19', 'genere': 'wdt:P136',
+                   'opere famose': 'wdt:P800', 'premi': 'wdt:P166', 'corrente': 'wdt:P135'},
+        'necessari': ['nazionalita', 'nascita', 'luogo', 'genere', 'opere famose'],
+    },
+    'libri': {
+        'elenco': f'VALUES ?t {{ {TIPI_LIBRO} }} ?x wdt:P31 ?t .',
+        'indizi': {'autore': 'wdt:P50', 'anno': 'wdt:P577', 'genere': 'wdt:P136', 'personaggi': 'wdt:P674',
+                   'lingua': 'wdt:P407', 'ambientazione': 'wdt:P840'},
+        'necessari': ['autore', 'anno', 'genere', 'personaggi'],
+    },
+    'personaggi': {
+        'elenco': ('{ ?x wdt:P31 wd:Q3658341 . } UNION '
+                   f'{{ VALUES ?t {{ {TIPI_LIBRO} }} ?x wdt:P31 wd:Q15632617 ; wdt:P1441 ?w . ?w wdt:P31 ?t . }}'),
+        'indizi': {'titolo': 'wdt:P1441', 'autore': '(wdt:P170|wdt:P1441/wdt:P50)', 'anno': 'wdt:P1441/wdt:P577',
+                   'genere': 'wdt:P1441/wdt:P136', 'mestiere': 'wdt:P106'},
+        'necessari': ['titolo', 'autore', 'anno', 'genere'],
+    },
+}
+SERVER = QLEVER
+
+
+def sparql(q, tries=5):
+    parametri = urllib.parse.urlencode({'query': PREFISSI + q})
+    url, corpo = (SERVER, parametri.encode()) if len(parametri) > 3000 else (SERVER + '?' + parametri, None)
+    for n in range(tries):
+        try:
+            req = urllib.request.Request(url, data=corpo, headers={'User-Agent': UA, 'Accept': 'application/sparql-results+json'})
+            with urllib.request.urlopen(req, timeout=600) as r:
+                return json.load(r)['results']['bindings']
+        except Exception as e:
+            pausa = 60 * (n + 1) if '429' in str(e) else 10 * (n + 1)
+            print(f'    tentativo {n + 1} fallito ({str(e)[:100]}); riprovo tra {pausa}s', file=sys.stderr)
+            time.sleep(pausa)
+    sys.exit('Richiesta fallita. Rilancia lo script: riparte da dove era arrivato (con 429 prova --wikidata).')
+
+
+def esegui(cache, file_cache, chiave, query):
+    if chiave not in cache:
+        print(f'  {chiave} ...', flush=True)
+        cache[chiave] = [[r[c]['value'] for c in ('x', 'n') if c in r] for r in sparql(query)]
+        if file_cache:
+            json.dump(cache, open(file_cache, 'w', encoding='utf-8'))
+            time.sleep(4)
+    return cache[chiave]
+
+
+def conta(cache, file_cache, nome, cat):
+    """{soglia: (totale, {indizio: quante}, complete)}"""
+    q = (f'SELECT DISTINCT ?x ?n WHERE {{ {cat["elenco"]} ?x wikibase:sitelinks ?n . '
+         f'FILTER(?n >= {SOGLIE[0]}) }}')
+    voci = {x.rsplit('/', 1)[-1]: int(n) for x, n in esegui(cache, file_cache, f'{nome}:elenco', q)}
+    ids = sorted(voci)
+    presenti = {}
+    for indizio, percorso in cat['indizi'].items():
+        presenti[indizio] = set()
+        for i in range(0, len(ids), BLOCCO):
+            blocco = ' '.join('wd:' + x for x in ids[i:i + BLOCCO])
+            k = f'{nome}:{indizio}#{hashlib.sha1(blocco.encode()).hexdigest()[:10]}'
+            q = f'SELECT DISTINCT ?x WHERE {{ VALUES ?x {{ {blocco} }} ?x {percorso} ?v }}'
+            presenti[indizio] |= {r[0].rsplit('/', 1)[-1] for r in esegui(cache, file_cache, k, q)}
+    out = {}
+    for s in SOGLIE:
+        sel = {x for x, n in voci.items() if n >= s}
+        complete = set(sel)
+        for indizio in cat['necessari']:
+            complete &= presenti[indizio]
+        out[s] = (len(sel), {i: len(sel & p) for i, p in presenti.items()}, len(complete))
+    return out
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--wikidata', action='store_true')
+    ap.add_argument('--selftest', action='store_true')
+    a = ap.parse_args(argv)
+    if a.selftest:
+        return selftest()
+    global SERVER
+    SERVER = WDQS if a.wikidata else QLEVER
+    file_cache = 'conta-cache.json'
+    cache = json.load(open(file_cache, encoding='utf-8')) if os.path.exists(file_cache) else {}
+    risultati = {nome: conta(cache, file_cache, nome, cat) for nome, cat in CATEGORIE.items()}
+    for nome, soglie in risultati.items():
+        print(f'\n== {nome} == (indispensabili: {", ".join(CATEGORIE[nome]["necessari"])})')
+        for s, (tot, per, complete) in soglie.items():
+            print(f'  almeno {s} pagine Wikipedia: {tot} voci, COMPLETE {complete}')
+            print('     ' + ', '.join(f'{i} {n}' for i, n in per.items()))
+
+
+def selftest():
+    global sparql
+
+    def finta(q):
+        if '?n' in q:
+            return [{'x': {'value': 'http://www.wikidata.org/entity/Q1'}, 'n': {'value': '50'}},
+                    {'x': {'value': 'http://www.wikidata.org/entity/Q2'}, 'n': {'value': '12'}}]
+        return [{'x': {'value': 'http://www.wikidata.org/entity/Q1'}}]
+    sparql = finta
+    for nome, cat in CATEGORIE.items():
+        r = conta({}, None, nome, cat)
+        assert r[10][0] == 2 and r[10][2] == 1 and r[40][0] == 1, (nome, r)
+    print('ok')
+
+
+if __name__ == '__main__':
+    main()
