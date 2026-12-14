@@ -1,2 +1,4 @@
 __pycache__/
 tools/conta-cache.json
+tools/libri-cache.json
+tools/libri-dati.json

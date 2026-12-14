@@ -76,18 +76,18 @@ def sparql(q, tries=5):
     sys.exit('Richiesta fallita. Rilancia lo script: riparte da dove era arrivato (con 429 prova --wikidata).')
 
 
-def esegui(cache, file_cache, chiave, query):
+def esegui(cache, file_cache, chiave, query, campi=('x', 'n')):
     if chiave not in cache:
         print(f'  {chiave} ...', flush=True)
-        cache[chiave] = [[r[c]['value'] for c in ('x', 'n') if c in r] for r in sparql(query)]
+        cache[chiave] = [[r[c]['value'] for c in campi if c in r] for r in sparql(query)]
         if file_cache:
             json.dump(cache, open(file_cache, 'w', encoding='utf-8'))
             time.sleep(4)
     return cache[chiave]
 
 
-def conta(cache, file_cache, nome, cat):
-    """{soglia: (totale, {indizio: quante}, complete)}"""
+def raccogli(cache, file_cache, nome, cat):
+    """(voci {id: pagine}, {indizio: id che lo hanno}, lo stesso con i dati ricavati)"""
     soglie = cat.get('soglie', SOGLIE)
     chiave = nome + cat.get('versione', '')
     def righe(etichetta, ids, seleziona, condizione):
@@ -121,6 +121,13 @@ def conta(cache, file_cache, nome, cat):
     uniti = dict(presenti)
     for indizio, condizione in cat.get('ricavati', {}).items():
         uniti[indizio] = presenti[indizio] | cerca(indizio + ' ricavato', condizione)
+    return voci, presenti, uniti
+
+
+def conta(cache, file_cache, nome, cat):
+    """{soglia: (totale, {indizio: quante}, complete)}"""
+    soglie = cat.get('soglie', SOGLIE)
+    voci, presenti, uniti = raccogli(cache, file_cache, nome, cat)
 
     def complete(sel, dati, necessari):
         for indizio in necessari:
