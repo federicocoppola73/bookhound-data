@@ -49,8 +49,10 @@ CATEGORIE = {
     'personaggi': {
         'versione': '2',      # elenco cambiato: non riusa la cache della prima versione
         'soglie': [5, 10, 20],
-        'elenco': (f'VALUES ?t {{ {TIPI_LIBRO} {TIPI_SERIE} }} ?w wdt:P31 ?t . {{ ?w wdt:P674 ?x }} UNION {{ ?x wdt:P1441 ?w }} '
-                   '?x wdt:P31/wdt:P279* wd:Q95074 .'),
+        # elenco a pezzi (un tipo e un verso alla volta): in una query sola query.wikidata.org va fuori tempo
+        'parti': [p for t in f'{TIPI_LIBRO} {TIPI_SERIE}'.split()
+                  for p in (f'?w wdt:P31 {t} ; wdt:P674 ?x .', f'?x wdt:P1441 ?w . ?w wdt:P31 {t} .')],
+        'classe': 'wd:Q95074',
         'indizi': {'titolo': OPERA, 'autore': f'(wdt:P170|{OPERA}/wdt:P50)', 'anno': f'{OPERA}/wdt:P577',
                    'genere': f'{OPERA}/wdt:P136', 'mestiere': 'wdt:P106'},
         'necessari': ['titolo', 'autore', 'anno', 'genere'],
@@ -88,18 +90,32 @@ def conta(cache, file_cache, nome, cat):
     """{soglia: (totale, {indizio: quante}, complete)}"""
     soglie = cat.get('soglie', SOGLIE)
     chiave = nome + cat.get('versione', '')
-    q = (f'SELECT DISTINCT ?x ?n WHERE {{ {cat["elenco"]} ?x wikibase:sitelinks ?n . '
-         f'FILTER(?n >= {soglie[0]}) }}')
-    voci = {x.rsplit('/', 1)[-1]: int(n) for x, n in esegui(cache, file_cache, f'{chiave}:elenco', q)}
-    ids = sorted(voci)
-    def cerca(etichetta, condizione):
-        trovate = set()
+    def righe(etichetta, ids, seleziona, condizione):
         for i in range(0, len(ids), BLOCCO):
             blocco = ' '.join('wd:' + x for x in ids[i:i + BLOCCO])
             k = f'{chiave}:{etichetta}#{hashlib.sha1(blocco.encode()).hexdigest()[:10]}'
-            q = f'SELECT DISTINCT ?x WHERE {{ VALUES ?x {{ {blocco} }} {condizione} }}'
-            trovate |= {r[0].rsplit('/', 1)[-1] for r in esegui(cache, file_cache, k, q)}
-        return trovate
+            q = f'SELECT DISTINCT {seleziona} WHERE {{ VALUES ?x {{ {blocco} }} {condizione} }}'
+            yield from esegui(cache, file_cache, k, q)
+
+    def qid(uri):
+        return uri.rsplit('/', 1)[-1]
+
+    voci = {}
+    for n_parte, parte in enumerate(cat.get('parti') or [cat['elenco']]):
+        etichetta = f'{chiave}:elenco#{n_parte}' if 'parti' in cat else f'{chiave}:elenco'
+        q = (f'SELECT DISTINCT ?x ?n WHERE {{ {parte} ?x wikibase:sitelinks ?n . '
+             f'FILTER(?n >= {soglie[0]}) }}')
+        voci.update({qid(x): int(n) for x, n in esegui(cache, file_cache, etichetta, q)})
+    if 'classe' in cat:
+        # tiene solo le voci il cui tipo e' la classe o una sua sottoclasse
+        q = f'SELECT DISTINCT ?x WHERE {{ ?x wdt:P279* {cat["classe"]} }}'
+        classi = {qid(r[0]) for r in esegui(cache, file_cache, f'{chiave}:classi', q)}
+        buone = {qid(x) for x, c in righe('tipo', sorted(voci), '?x ?n', '?x wdt:P31 ?n') if qid(c) in classi}
+        voci = {x: n for x, n in voci.items() if x in buone}
+    ids = sorted(voci)
+
+    def cerca(etichetta, condizione):
+        return {qid(r[0]) for r in righe(etichetta, ids, '?x', condizione)}
 
     presenti = {indizio: cerca(indizio, f'?x {percorso} ?v') for indizio, percorso in cat['indizi'].items()}
     uniti = dict(presenti)
@@ -148,6 +164,11 @@ def selftest():
     global sparql
 
     def finta(q):
+        uri = 'http://www.wikidata.org/entity/'
+        if 'P279*' in q:
+            return [{'x': {'value': uri + 'Q95074'}}]
+        if 'wdt:P31 ?n' in q:
+            return [{'x': {'value': uri + x}, 'n': {'value': uri + 'Q95074'}} for x in ('Q1', 'Q2')]
         if '?n' in q:
             return [{'x': {'value': 'http://www.wikidata.org/entity/Q1'}, 'n': {'value': '50'}},
                     {'x': {'value': 'http://www.wikidata.org/entity/Q2'}, 'n': {'value': '12'}}]
