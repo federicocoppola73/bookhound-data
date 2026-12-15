@@ -1,0 +1,33 @@
+{
+ "versione": "85c1ed495076",
+ "creato": "2026-12-15",
+ "fonte": "Wikidata (CC0 1.0), https://www.wikidata.org",
+ "voci": {
+  "autori": 5583,
+  "libri": 3967,
+  "personaggi": 1663
+ },
+ "nomi": 23246,
+ "file": [
+  {
+   "nome": "autori.json",
+   "byte": 1164198,
+   "sha256": "78f94cdb5665a44b49c878098ac4db7cfac8249e212c1c2931a14e8dcf8f72d9"
+  },
+  {
+   "nome": "libri.json",
+   "byte": 970106,
+   "sha256": "3cfafdef1ddcd7b1d96ab3ac9619e4e9e9c1f6355be9778d5dc4c6df9ee1bf07"
+  },
+  {
+   "nome": "personaggi.json",
+   "byte": 266440,
+   "sha256": "fb8a80905f89fa1a10dd46c3eff88bd609dc44a4c6f9972d96046af98df4d92e"
+  },
+  {
+   "nome": "nomi.json",
+   "byte": 1756152,
+   "sha256": "70bd6e2de790092612e5f28633193d23f54b1dc21bbc795d736da306f314fb12"
+  }
+ ]
+}
