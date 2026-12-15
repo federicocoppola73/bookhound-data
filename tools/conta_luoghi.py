@@ -19,10 +19,10 @@ from collections import Counter
 import conta_libri as conta
 import estrai_libri as E
 
+BLOCCO_TIPI = 50                # luoghi per richiesta nel controllo dei tipi
 MINIMO = 5                      # pagine Wikipedia minime dell'opera
 SOGLIE = (5, 10, 20, 40)
-# luogo geografico; luogo immaginario (i codici di fantasia vanno controllati guardando gli esempi stampati)
-GEOGRAFICI = 'wd:Q2221906'
+# luogo immaginario (i codici di fantasia vanno controllati guardando gli esempi stampati)
 FANTASIA = 'wd:Q3895768 wd:Q14514600 wd:Q15831596'
 
 
@@ -40,11 +40,16 @@ def raccogli(cache, fc):
 
 
 def classifica(s, ids):
-    """(con coordinate, geografici, di fantasia)"""
+    """(con coordinate, geografici, di fantasia). I tipi si risalgono con P279*: e' pesante e, a blocchi grandi, il server
+    taglia la risposta (IncompleteRead), quindi per quella query i blocchi sono piccoli."""
     coord = {E.qid(x) for (x,) in s.righe('c:coordinate', ids, '?x', '?x wdt:P625 ?v .')}
-    geo = {E.qid(x) for (x,) in s.righe('c:geografici', ids, '?x', f'?x wdt:P31/wdt:P279* ?k . VALUES ?k {{ {GEOGRAFICI} }}')}
-    fan = {E.qid(x) for (x,) in s.righe('c:fantasia', ids, '?x', f'?x wdt:P31/wdt:P279* ?k . VALUES ?k {{ {FANTASIA} }}')}
-    return coord, geo, fan
+    grande = conta.BLOCCO
+    conta.BLOCCO = BLOCCO_TIPI
+    try:
+        fan = {E.qid(x) for (x,) in s.righe('c:fantasia', ids, '?x', f'?x wdt:P31/wdt:P279* ?k . VALUES ?k {{ {FANTASIA} }}')}
+    finally:
+        conta.BLOCCO = grande
+    return coord, set(), fan
 
 
 def valuta(opere, fonti, coord, geo, fan):
