@@ -196,7 +196,8 @@ def personaggio(libri_, creatori, dati):
     if genere:
         v['genere'] = sorted(genere, key=lambda q: int(q[1:]))[:MASSIMO]
     # titoli candidati: prima i libri dell'autore indicato; quelli che svelano il nome si scartano piu' avanti
-    v['titolo'] = sorted(libri_, key=lambda w: not (dati.get((w, 'autore'), set()) & autore))
+    # solo libri dello stesso autore (niente fanfiction e libri altrui), dal piu' noto
+    v['titolo'] = [w for w in libri_ if dati.get((w, 'autore'), set()) & autore]
     return v
 
 
