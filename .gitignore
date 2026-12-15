@@ -4,3 +4,5 @@ tools/libri-cache.json
 tools/libri-dati.json
 tools/luoghi-cache.json
 tools/luoghi-dati.json
+tools/luoghi-conta-cache.json
+tools/luoghi-conta.json
