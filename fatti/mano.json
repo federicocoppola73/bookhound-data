@@ -5671,6 +5671,132 @@
    }
   },
   {
+   "year": 1804,
+   "md": "07-01",
+   "title": {
+    "it": "Nasce George Sand",
+    "en": "George Sand is born",
+    "es": "Nace George Sand",
+    "fr": "Naissance de George Sand",
+    "de": "George Sand wird geboren"
+   },
+   "text": {
+    "it": "La scrittrice francese Aurore Dupin, autrice di Indiana e La palude del diavolo, nasce a Parigi.",
+    "en": "The French writer Aurore Dupin, author of Indiana and The Devil’s Pool, is born in Paris.",
+    "es": "La escritora francesa Aurore Dupin, autora de Indiana y El lodazal del diablo, nace en París.",
+    "fr": "L’écrivaine française Aurore Dupin, autrice d’Indiana et de La Mare au diable, naît à Paris.",
+    "de": "Die französische Schriftstellerin Aurore Dupin, Autorin von Indiana und Die Teufelssümpfe, wird in Paris geboren."
+   }
+  },
+  {
+   "year": 1896,
+   "md": "07-01",
+   "title": {
+    "it": "Muore Harriet Beecher Stowe",
+    "en": "Harriet Beecher Stowe dies",
+    "es": "Muere Harriet Beecher Stowe",
+    "fr": "Mort d’Harriet Beecher Stowe",
+    "de": "Harriet Beecher Stowe stirbt"
+   },
+   "text": {
+    "it": "L’autrice de La capanna dello zio Tom muore a Hartford, nel Connecticut.",
+    "en": "The author of Uncle Tom’s Cabin dies in Hartford, Connecticut.",
+    "es": "La autora de La cabaña del tío Tom muere en Hartford, Connecticut.",
+    "fr": "L’autrice de La Case de l’oncle Tom meurt à Hartford, dans le Connecticut.",
+    "de": "Die Autorin von Onkel Toms Hütte stirbt in Hartford, Connecticut."
+   }
+  },
+  {
+   "year": 1909,
+   "md": "07-01",
+   "title": {
+    "it": "Nasce Juan Carlos Onetti",
+    "en": "Juan Carlos Onetti is born",
+    "es": "Nace Juan Carlos Onetti",
+    "fr": "Naissance de Juan Carlos Onetti",
+    "de": "Juan Carlos Onetti wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore uruguaiano, autore di La vita breve, nasce a Montevideo.",
+    "en": "The Uruguayan writer, author of A Brief Life, is born in Montevideo.",
+    "es": "El escritor uruguayo, autor de La vida breve, nace en Montevideo.",
+    "fr": "L’écrivain uruguayen, auteur de La Vie brève, naît à Montevideo.",
+    "de": "Der uruguayische Schriftsteller, Autor von Das kurze Leben, wird in Montevideo geboren."
+   }
+  },
+  {
+   "year": 1877,
+   "md": "07-02",
+   "title": {
+    "it": "Nasce Hermann Hesse",
+    "en": "Hermann Hesse is born",
+    "es": "Nace Hermann Hesse",
+    "fr": "Naissance d’Hermann Hesse",
+    "de": "Hermann Hesse wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore tedesco naturalizzato svizzero, Nobel 1946 e autore di Siddharta e Il lupo della steppa, nasce a Calw.",
+    "en": "The German-Swiss writer, Nobel laureate in 1946 and author of Siddhartha and Steppenwolf, is born in Calw.",
+    "es": "El escritor alemán nacionalizado suizo, premio Nobel 1946 y autor de Siddhartha y El lobo estepario, nace en Calw.",
+    "fr": "L’écrivain allemand naturalisé suisse, prix Nobel 1946 et auteur de Siddhartha et du Loup des steppes, naît à Calw.",
+    "de": "Der deutsch-schweizerische Schriftsteller, Nobelpreisträger 1946 und Autor von Siddhartha und Der Steppenwolf, wird in Calw geboren."
+   }
+  },
+  {
+   "year": 1923,
+   "md": "07-02",
+   "title": {
+    "it": "Nasce Wisława Szymborska",
+    "en": "Wisława Szymborska is born",
+    "es": "Nace Wisława Szymborska",
+    "fr": "Naissance de Wisława Szymborska",
+    "de": "Wisława Szymborska wird geboren"
+   },
+   "text": {
+    "it": "La poetessa polacca, Nobel 1996, celebre per ironia e precisione, nasce a Prowent.",
+    "en": "The Polish poet, Nobel laureate in 1996, famed for irony and precision, is born at Prowent.",
+    "es": "La poeta polaca, premio Nobel 1996, célebre por su ironía y precisión, nace en Prowent.",
+    "fr": "La poétesse polonaise, prix Nobel 1996, célèbre pour son ironie et sa précision, naît à Prowent.",
+    "de": "Die polnische Dichterin, Nobelpreisträgerin 1996, berühmt für Ironie und Präzision, wird in Prowent geboren."
+   }
+  },
+  {
+   "year": 1961,
+   "md": "07-02",
+   "title": {
+    "it": "Muore Ernest Hemingway",
+    "en": "Ernest Hemingway dies",
+    "es": "Muere Ernest Hemingway",
+    "fr": "Mort d’Ernest Hemingway",
+    "de": "Ernest Hemingway stirbt"
+   },
+   "text": {
+    "it": "Lo scrittore americano, Nobel 1954 e autore di Il vecchio e il mare, muore a Ketchum, nell’Idaho.",
+    "en": "The American writer, Nobel laureate in 1954 and author of The Old Man and the Sea, dies in Ketchum, Idaho.",
+    "es": "El escritor estadounidense, premio Nobel 1954 y autor de El viejo y el mar, muere en Ketchum, Idaho.",
+    "fr": "L’écrivain américain, prix Nobel 1954 et auteur du Vieil Homme et la Mer, meurt à Ketchum, dans l’Idaho.",
+    "de": "Der amerikanische Schriftsteller, Nobelpreisträger 1954 und Autor von Der alte Mann und das Meer, stirbt in Ketchum, Idaho."
+   }
+  },
+  {
+   "year": 1860,
+   "md": "07-03",
+   "title": {
+    "it": "Nasce Charlotte Perkins Gilman",
+    "en": "Charlotte Perkins Gilman is born",
+    "es": "Nace Charlotte Perkins Gilman",
+    "fr": "Naissance de Charlotte Perkins Gilman",
+    "de": "Charlotte Perkins Gilman wird geboren"
+   },
+   "text": {
+    "it": "La scrittrice femminista americana, autrice del racconto La carta da parati gialla, nasce a Hartford.",
+    "en": "The American feminist writer, author of the story The Yellow Wallpaper, is born in Hartford.",
+    "es": "La escritora feminista estadounidense, autora del relato El papel pintado amarillo, nace en Hartford.",
+    "fr": "L’écrivaine féministe américaine, autrice de la nouvelle Le Papier peint jaune, naît à Hartford.",
+    "de": "Die amerikanische Feministin und Schriftstellerin, Autorin der Erzählung Die gelbe Tapete, wird in Hartford geboren."
+   }
+  },
+  {
    "year": 1883,
    "md": "07-03",
    "title": {
@@ -5686,6 +5812,150 @@
     "es": "El 3 de julio de 1883 nace en Praga Franz Kafka, autor de La metamorfosis y El proceso. Casi toda su obra se publica tras su muerte.",
     "fr": "Le 3 juillet 1883 naît à Prague Franz Kafka, auteur de La Métamorphose et du Procès. Presque toute son œuvre paraît après sa mort.",
     "de": "Am 3. Juli 1883 wird in Prag Franz Kafka geboren, der Autor von Die Verwandlung und Der Prozess. Fast sein ganzes Werk erscheint erst nach seinem Tod."
+   }
+  },
+  {
+   "year": 1937,
+   "md": "07-03",
+   "title": {
+    "it": "Nasce Tom Stoppard",
+    "en": "Tom Stoppard is born",
+    "es": "Nace Tom Stoppard",
+    "fr": "Naissance de Tom Stoppard",
+    "de": "Tom Stoppard wird geboren"
+   },
+   "text": {
+    "it": "Il drammaturgo britannico, autore di Rosencrantz e Guildenstern sono morti, nasce a Zlín, in Cecoslovacchia.",
+    "en": "The British playwright, author of Rosencrantz and Guildenstern Are Dead, is born in Zlín, Czechoslovakia.",
+    "es": "El dramaturgo británico, autor de Rosencrantz y Guildenstern han muerto, nace en Zlín, Checoslovaquia.",
+    "fr": "Le dramaturge britannique, auteur de Rosencrantz et Guildenstern sont morts, naît à Zlín, en Tchécoslovaquie.",
+    "de": "Der britische Dramatiker, Autor von Rosenkranz und Güldenstern sind tot, wird in Zlín in der Tschechoslowakei geboren."
+   }
+  },
+  {
+   "year": 1804,
+   "md": "07-04",
+   "title": {
+    "it": "Nasce Nathaniel Hawthorne",
+    "en": "Nathaniel Hawthorne is born",
+    "es": "Nace Nathaniel Hawthorne",
+    "fr": "Naissance de Nathaniel Hawthorne",
+    "de": "Nathaniel Hawthorne wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore americano, autore de La lettera scarlatta, nasce a Salem, nel Massachusetts.",
+    "en": "The American writer, author of The Scarlet Letter, is born in Salem, Massachusetts.",
+    "es": "El escritor estadounidense, autor de La letra escarlata, nace en Salem, Massachusetts.",
+    "fr": "L’écrivain américain, auteur de La Lettre écarlate, naît à Salem, dans le Massachusetts.",
+    "de": "Der amerikanische Schriftsteller, Autor von Der scharlachrote Buchstabe, wird in Salem, Massachusetts, geboren."
+   }
+  },
+  {
+   "year": 1855,
+   "md": "07-04",
+   "title": {
+    "it": "Esce Foglie d’erba",
+    "en": "Leaves of Grass is published",
+    "es": "Se publica Hojas de hierba",
+    "fr": "Parution de Feuilles d’herbe",
+    "de": "Grashalme erscheint"
+   },
+   "text": {
+    "it": "Walt Whitman pubblica a Brooklyn, a proprie spese, la prima edizione della raccolta che cambierà la poesia americana.",
+    "en": "Walt Whitman publishes at his own expense in Brooklyn the first edition of the collection that will change American poetry.",
+    "es": "Walt Whitman publica en Brooklyn, por su cuenta, la primera edición del poemario que cambiará la poesía estadounidense.",
+    "fr": "Walt Whitman publie à compte d’auteur, à Brooklyn, la première édition du recueil qui changera la poésie américaine.",
+    "de": "Walt Whitman veröffentlicht in Brooklyn auf eigene Kosten die erste Ausgabe der Sammlung, die die amerikanische Lyrik verändern wird."
+   }
+  },
+  {
+   "year": 1862,
+   "md": "07-04",
+   "title": {
+    "it": "Nasce la storia di Alice",
+    "en": "The story of Alice is born",
+    "es": "Nace la historia de Alicia",
+    "fr": "Naissance de l’histoire d’Alice",
+    "de": "Die Geschichte von Alice entsteht"
+   },
+   "text": {
+    "it": "Durante una gita in barca sul Tamigi, Lewis Carroll racconta alle sorelle Liddell la storia che diventerà Alice nel Paese delle Meraviglie.",
+    "en": "On a boat trip on the Thames, Lewis Carroll tells the Liddell sisters the story that will become Alice’s Adventures in Wonderland.",
+    "es": "En un paseo en barca por el Támesis, Lewis Carroll cuenta a las hermanas Liddell la historia que será Alicia en el país de las maravillas.",
+    "fr": "Lors d’une promenade en barque sur la Tamise, Lewis Carroll raconte aux sœurs Liddell l’histoire qui deviendra Alice au pays des merveilles.",
+    "de": "Auf einer Bootsfahrt auf der Themse erzählt Lewis Carroll den Liddell-Schwestern die Geschichte, aus der Alice im Wunderland wird."
+   }
+  },
+  {
+   "year": 1889,
+   "md": "07-05",
+   "title": {
+    "it": "Nasce Jean Cocteau",
+    "en": "Jean Cocteau is born",
+    "es": "Nace Jean Cocteau",
+    "fr": "Naissance de Jean Cocteau",
+    "de": "Jean Cocteau wird geboren"
+   },
+   "text": {
+    "it": "Il poeta, romanziere e regista francese, autore di I ragazzi terribili, nasce a Maisons-Laffitte.",
+    "en": "The French poet, novelist and filmmaker, author of Les Enfants terribles, is born at Maisons-Laffitte.",
+    "es": "El poeta, novelista y cineasta francés, autor de Los niños terribles, nace en Maisons-Laffitte.",
+    "fr": "Le poète, romancier et cinéaste français, auteur des Enfants terribles, naît à Maisons-Laffitte.",
+    "de": "Der französische Dichter, Romanautor und Filmemacher, Autor von Kinder der Nacht, wird in Maisons-Laffitte geboren."
+   }
+  },
+  {
+   "year": 1927,
+   "md": "07-05",
+   "title": {
+    "it": "Joyce pubblica Pomes Penyeach",
+    "en": "Joyce publishes Pomes Penyeach",
+    "es": "Joyce publica Pomes Penyeach",
+    "fr": "Joyce publie Pomes Penyeach",
+    "de": "Joyce veröffentlicht Pomes Penyeach"
+   },
+   "text": {
+    "it": "A Parigi esce la breve raccolta di tredici poesie di James Joyce, il cui titolo gioca su a penny each.",
+    "en": "In Paris appears James Joyce’s slim collection of thirteen poems, whose title plays on a penny each.",
+    "es": "En París sale el breve poemario de trece poemas de James Joyce, cuyo título juega con a penny each.",
+    "fr": "À Paris paraît le mince recueil de treize poèmes de James Joyce, dont le titre joue sur a penny each.",
+    "de": "In Paris erscheint James Joyces schmaler Band mit dreizehn Gedichten, dessen Titel mit a penny each spielt."
+   }
+  },
+  {
+   "year": 1535,
+   "md": "07-06",
+   "title": {
+    "it": "Muore Thomas More",
+    "en": "Thomas More dies",
+    "es": "Muere Thomas More",
+    "fr": "Mort de Thomas More",
+    "de": "Thomas More stirbt"
+   },
+   "text": {
+    "it": "L’umanista inglese, autore di Utopia, viene giustiziato a Londra dopo essersi opposto a Enrico VIII.",
+    "en": "The English humanist, author of Utopia, is executed in London after defying Henry VIII.",
+    "es": "El humanista inglés, autor de Utopía, es ejecutado en Londres tras oponerse a Enrique VIII.",
+    "fr": "L’humaniste anglais, auteur de L’Utopie, est exécuté à Londres après s’être opposé à Henri VIII.",
+    "de": "Der englische Humanist, Autor von Utopia, wird in London hingerichtet, nachdem er sich Heinrich VIII. widersetzt hat."
+   }
+  },
+  {
+   "year": 1893,
+   "md": "07-06",
+   "title": {
+    "it": "Muore Guy de Maupassant",
+    "en": "Guy de Maupassant dies",
+    "es": "Muere Guy de Maupassant",
+    "fr": "Mort de Guy de Maupassant",
+    "de": "Guy de Maupassant stirbt"
+   },
+   "text": {
+    "it": "Lo scrittore francese, maestro del racconto e autore di Bel Ami, muore a Parigi.",
+    "en": "The French writer, master of the short story and author of Bel-Ami, dies in Paris.",
+    "es": "El escritor francés, maestro del cuento y autor de Bel Ami, muere en París.",
+    "fr": "L’écrivain français, maître de la nouvelle et auteur de Bel-Ami, meurt à Paris.",
+    "de": "Der französische Schriftsteller, Meister der Novelle und Autor von Bel Ami, stirbt in Paris."
    }
   },
   {
@@ -5707,6 +5977,492 @@
    }
   },
   {
+   "year": 1915,
+   "md": "07-07",
+   "title": {
+    "it": "Nasce Margaret Walker",
+    "en": "Margaret Walker is born",
+    "es": "Nace Margaret Walker",
+    "fr": "Naissance de Margaret Walker",
+    "de": "Margaret Walker wird geboren"
+   },
+   "text": {
+    "it": "La poetessa e romanziera afroamericana, autrice del romanzo storico Jubilee, nasce a Birmingham, in Alabama.",
+    "en": "The African American poet and novelist, author of the historical novel Jubilee, is born in Birmingham, Alabama.",
+    "es": "La poeta y novelista afroamericana, autora de la novela histórica Jubilee, nace en Birmingham, Alabama.",
+    "fr": "La poétesse et romancière afro-américaine, autrice du roman historique Jubilee, naît à Birmingham, en Alabama.",
+    "de": "Die afroamerikanische Dichterin und Romanautorin, Autorin des historischen Romans Jubilee, wird in Birmingham, Alabama, geboren."
+   }
+  },
+  {
+   "year": 1930,
+   "md": "07-07",
+   "title": {
+    "it": "Muore Arthur Conan Doyle",
+    "en": "Arthur Conan Doyle dies",
+    "es": "Muere Arthur Conan Doyle",
+    "fr": "Mort d’Arthur Conan Doyle",
+    "de": "Arthur Conan Doyle stirbt"
+   },
+   "text": {
+    "it": "Il creatore di Sherlock Holmes muore a Crowborough, nel Sussex.",
+    "en": "The creator of Sherlock Holmes dies at Crowborough, Sussex.",
+    "es": "El creador de Sherlock Holmes muere en Crowborough, Sussex.",
+    "fr": "Le créateur de Sherlock Holmes meurt à Crowborough, dans le Sussex.",
+    "de": "Der Schöpfer von Sherlock Holmes stirbt in Crowborough, Sussex."
+   }
+  },
+  {
+   "year": 1621,
+   "md": "07-08",
+   "title": {
+    "it": "Nasce Jean de La Fontaine",
+    "en": "Jean de La Fontaine is born",
+    "es": "Nace Jean de La Fontaine",
+    "fr": "Naissance de Jean de La Fontaine",
+    "de": "Jean de La Fontaine wird geboren"
+   },
+   "text": {
+    "it": "Il favolista francese, autore delle Favole, nasce a Château-Thierry.",
+    "en": "The French fabulist, author of the Fables, is born at Château-Thierry.",
+    "es": "El fabulista francés, autor de las Fábulas, nace en Château-Thierry.",
+    "fr": "Le fabuliste français, auteur des Fables, naît à Château-Thierry.",
+    "de": "Der französische Fabeldichter, Autor der Fabeln, wird in Château-Thierry geboren."
+   }
+  },
+  {
+   "year": 1822,
+   "md": "07-08",
+   "title": {
+    "it": "Muore Percy Bysshe Shelley",
+    "en": "Percy Bysshe Shelley dies",
+    "es": "Muere Percy Bysshe Shelley",
+    "fr": "Mort de Percy Bysshe Shelley",
+    "de": "Percy Bysshe Shelley stirbt"
+   },
+   "text": {
+    "it": "Il poeta romantico inglese, autore di Ode al vento occidentale, annega nel golfo della Spezia.",
+    "en": "The English Romantic poet, author of Ode to the West Wind, drowns in the Gulf of La Spezia.",
+    "es": "El poeta romántico inglés, autor de Oda al viento del oeste, se ahoga en el golfo de La Spezia.",
+    "fr": "Le poète romantique anglais, auteur de l’Ode au vent d’ouest, se noie dans le golfe de La Spezia.",
+    "de": "Der englische Romantiker, Autor von Ode an den Westwind, ertrinkt im Golf von La Spezia."
+   }
+  },
+  {
+   "year": 1764,
+   "md": "07-09",
+   "title": {
+    "it": "Nasce Ann Radcliffe",
+    "en": "Ann Radcliffe is born",
+    "es": "Nace Ann Radcliffe",
+    "fr": "Naissance d’Ann Radcliffe",
+    "de": "Ann Radcliffe wird geboren"
+   },
+   "text": {
+    "it": "La scrittrice inglese, regina del romanzo gotico e autrice di I misteri di Udolpho, nasce a Londra.",
+    "en": "The English writer, queen of the Gothic novel and author of The Mysteries of Udolpho, is born in London.",
+    "es": "La escritora inglesa, reina de la novela gótica y autora de Los misterios de Udolfo, nace en Londres.",
+    "fr": "L’écrivaine anglaise, reine du roman gothique et autrice des Mystères d’Udolphe, naît à Londres.",
+    "de": "Die englische Schriftstellerin, Königin des Schauerromans und Autorin von Udolphos Geheimnisse, wird in London geboren."
+   }
+  },
+  {
+   "year": 1911,
+   "md": "07-09",
+   "title": {
+    "it": "Nasce Mervyn Peake",
+    "en": "Mervyn Peake is born",
+    "es": "Nace Mervyn Peake",
+    "fr": "Naissance de Mervyn Peake",
+    "de": "Mervyn Peake wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore e illustratore britannico, autore del ciclo di Gormenghast, nasce a Kuling, in Cina.",
+    "en": "The British writer and illustrator, author of the Gormenghast cycle, is born in Kuling, China.",
+    "es": "El escritor e ilustrador británico, autor del ciclo de Gormenghast, nace en Kuling, China.",
+    "fr": "L’écrivain et illustrateur britannique, auteur du cycle de Gormenghast, naît à Kuling, en Chine.",
+    "de": "Der britische Schriftsteller und Illustrator, Autor des Gormenghast-Zyklus, wird in Kuling in China geboren."
+   }
+  },
+  {
+   "year": 1871,
+   "md": "07-10",
+   "title": {
+    "it": "Nasce Marcel Proust",
+    "en": "Marcel Proust is born",
+    "es": "Nace Marcel Proust",
+    "fr": "Naissance de Marcel Proust",
+    "de": "Marcel Proust wird geboren"
+   },
+   "text": {
+    "it": "Il romanziere francese, autore di Alla ricerca del tempo perduto, nasce a Parigi.",
+    "en": "The French novelist, author of In Search of Lost Time, is born in Paris.",
+    "es": "El novelista francés, autor de En busca del tiempo perdido, nace en París.",
+    "fr": "Le romancier français, auteur d’À la recherche du temps perdu, naît à Paris.",
+    "de": "Der französische Romanautor, Autor von Auf der Suche nach der verlorenen Zeit, wird in Paris geboren."
+   }
+  },
+  {
+   "year": 1931,
+   "md": "07-10",
+   "title": {
+    "it": "Nasce Alice Munro",
+    "en": "Alice Munro is born",
+    "es": "Nace Alice Munro",
+    "fr": "Naissance d’Alice Munro",
+    "de": "Alice Munro wird geboren"
+   },
+   "text": {
+    "it": "La scrittrice canadese, maestra del racconto e Nobel 2013, nasce a Wingham, in Ontario.",
+    "en": "The Canadian writer, master of the short story and Nobel laureate in 2013, is born in Wingham, Ontario.",
+    "es": "La escritora canadiense, maestra del relato y premio Nobel 2013, nace en Wingham, Ontario.",
+    "fr": "L’écrivaine canadienne, maîtresse de la nouvelle et prix Nobel 2013, naît à Wingham, en Ontario.",
+    "de": "Die kanadische Schriftstellerin, Meisterin der Kurzgeschichte und Nobelpreisträgerin 2013, wird in Wingham, Ontario, geboren."
+   }
+  },
+  {
+   "year": 1899,
+   "md": "07-11",
+   "title": {
+    "it": "Nasce E.B. White",
+    "en": "E.B. White is born",
+    "es": "Nace E.B. White",
+    "fr": "Naissance d’E.B. White",
+    "de": "E.B. White wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore americano, autore di La tela di Carlotta e Stuart Little, nasce a Mount Vernon, a New York.",
+    "en": "The American writer, author of Charlotte’s Web and Stuart Little, is born in Mount Vernon, New York.",
+    "es": "El escritor estadounidense, autor de La telaraña de Carlota y Stuart Little, nace en Mount Vernon, Nueva York.",
+    "fr": "L’écrivain américain, auteur de La Toile de Charlotte et de Stuart Little, naît à Mount Vernon, dans l’État de New York.",
+    "de": "Der amerikanische Schriftsteller, Autor von Wilbur und Charlotte und Stuart Little, wird in Mount Vernon, New York, geboren."
+   }
+  },
+  {
+   "year": 1903,
+   "md": "07-11",
+   "title": {
+    "it": "Muore William Ernest Henley",
+    "en": "William Ernest Henley dies",
+    "es": "Muere William Ernest Henley",
+    "fr": "Mort de William Ernest Henley",
+    "de": "William Ernest Henley stirbt"
+   },
+   "text": {
+    "it": "Il poeta inglese, autore di Invictus, muore a Woking.",
+    "en": "The English poet, author of Invictus, dies at Woking.",
+    "es": "El poeta inglés, autor de Invictus, muere en Woking.",
+    "fr": "Le poète anglais, auteur d’Invictus, meurt à Woking.",
+    "de": "Der englische Dichter, Autor von Invictus, stirbt in Woking."
+   }
+  },
+  {
+   "year": 1960,
+   "md": "07-11",
+   "title": {
+    "it": "Esce Il buio oltre la siepe",
+    "en": "To Kill a Mockingbird is published",
+    "es": "Se publica Matar a un ruiseñor",
+    "fr": "Parution de Ne tirez pas sur l’oiseau moqueur",
+    "de": "Wer die Nachtigall stört erscheint"
+   },
+   "text": {
+    "it": "Harper Lee pubblica il romanzo sul razzismo nel Sud americano, che otterrà il Pulitzer e diventerà un classico.",
+    "en": "Harper Lee publishes her novel about racism in the American South, which will win the Pulitzer and become a classic.",
+    "es": "Harper Lee publica su novela sobre el racismo en el Sur estadounidense, que ganará el Pulitzer y será un clásico.",
+    "fr": "Harper Lee publie son roman sur le racisme dans le Sud américain, qui obtiendra le Pulitzer et deviendra un classique.",
+    "de": "Harper Lee veröffentlicht ihren Roman über Rassismus im amerikanischen Süden, der den Pulitzer-Preis gewinnt und zum Klassiker wird."
+   }
+  },
+  {
+   "year": 1817,
+   "md": "07-12",
+   "title": {
+    "it": "Nasce Henry David Thoreau",
+    "en": "Henry David Thoreau is born",
+    "es": "Nace Henry David Thoreau",
+    "fr": "Naissance d’Henry David Thoreau",
+    "de": "Henry David Thoreau wird geboren"
+   },
+   "text": {
+    "it": "L’autore di Walden e Disobbedienza civile nasce a Concord, nel Massachusetts.",
+    "en": "The author of Walden and Civil Disobedience is born in Concord, Massachusetts.",
+    "es": "El autor de Walden y Desobediencia civil nace en Concord, Massachusetts.",
+    "fr": "L’auteur de Walden et de La Désobéissance civile naît à Concord, dans le Massachusetts.",
+    "de": "Der Autor von Walden und Über die Pflicht zum Ungehorsam gegen den Staat wird in Concord, Massachusetts, geboren."
+   }
+  },
+  {
+   "year": 1904,
+   "md": "07-12",
+   "title": {
+    "it": "Nasce Pablo Neruda",
+    "en": "Pablo Neruda is born",
+    "es": "Nace Pablo Neruda",
+    "fr": "Naissance de Pablo Neruda",
+    "de": "Pablo Neruda wird geboren"
+   },
+   "text": {
+    "it": "Il poeta cileno, Nobel 1971 e autore di Venti poesie d’amore e una canzone disperata, nasce a Parral.",
+    "en": "The Chilean poet, Nobel laureate in 1971 and author of Twenty Love Poems and a Song of Despair, is born in Parral.",
+    "es": "El poeta chileno, premio Nobel 1971 y autor de Veinte poemas de amor y una canción desesperada, nace en Parral.",
+    "fr": "Le poète chilien, prix Nobel 1971 et auteur de Vingt poèmes d’amour et une chanson désespérée, naît à Parral.",
+    "de": "Der chilenische Dichter, Nobelpreisträger 1971 und Autor von Zwanzig Liebesgedichte und ein Lied der Verzweiflung, wird in Parral geboren."
+   }
+  },
+  {
+   "year": 1793,
+   "md": "07-13",
+   "title": {
+    "it": "Nasce John Clare",
+    "en": "John Clare is born",
+    "es": "Nace John Clare",
+    "fr": "Naissance de John Clare",
+    "de": "John Clare wird geboren"
+   },
+   "text": {
+    "it": "Il poeta inglese di origine contadina, cantore della natura e della vita rurale, nasce a Helpston.",
+    "en": "The English peasant poet, bard of nature and rural life, is born at Helpston.",
+    "es": "El poeta inglés de origen campesino, cantor de la naturaleza y la vida rural, nace en Helpston.",
+    "fr": "Le poète anglais d’origine paysanne, chantre de la nature et de la vie rurale, naît à Helpston.",
+    "de": "Der englische Bauerndichter, Sänger von Natur und Landleben, wird in Helpston geboren."
+   }
+  },
+  {
+   "year": 1798,
+   "md": "07-13",
+   "title": {
+    "it": "Wordsworth compone Tintern Abbey",
+    "en": "Wordsworth composes Tintern Abbey",
+    "es": "Wordsworth compone Tintern Abbey",
+    "fr": "Wordsworth compose Tintern Abbey",
+    "de": "Wordsworth schreibt Tintern Abbey"
+   },
+   "text": {
+    "it": "Durante una camminata nella valle del Wye, il poeta compone i versi sul ricordo, la natura e la crescita interiore.",
+    "en": "On a walk in the Wye valley the poet composes the verses on memory, nature and inner growth.",
+    "es": "En un paseo por el valle del Wye, el poeta compone los versos sobre la memoria, la naturaleza y el crecimiento interior.",
+    "fr": "Lors d’une marche dans la vallée de la Wye, le poète compose les vers sur la mémoire, la nature et la croissance intérieure.",
+    "de": "Auf einer Wanderung durch das Wye-Tal schreibt der Dichter die Verse über Erinnerung, Natur und innere Reifung."
+   }
+  },
+  {
+   "year": 1934,
+   "md": "07-13",
+   "title": {
+    "it": "Nasce Wole Soyinka",
+    "en": "Wole Soyinka is born",
+    "es": "Nace Wole Soyinka",
+    "fr": "Naissance de Wole Soyinka",
+    "de": "Wole Soyinka wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore nigeriano, primo africano a vincere il Nobel per la letteratura, nel 1986, nasce ad Abeokuta.",
+    "en": "The Nigerian writer, the first African to win the Nobel Prize in Literature, in 1986, is born in Abeokuta.",
+    "es": "El escritor nigeriano, primer africano en ganar el Nobel de Literatura, en 1986, nace en Abeokuta.",
+    "fr": "L’écrivain nigérian, premier Africain à recevoir le prix Nobel de littérature, en 1986, naît à Abeokuta.",
+    "de": "Der nigerianische Schriftsteller, 1986 erster Afrikaner mit dem Literaturnobelpreis, wird in Abeokuta geboren."
+   }
+  },
+  {
+   "year": 1919,
+   "md": "07-15",
+   "title": {
+    "it": "Nasce Iris Murdoch",
+    "en": "Iris Murdoch is born",
+    "es": "Nace Iris Murdoch",
+    "fr": "Naissance d’Iris Murdoch",
+    "de": "Iris Murdoch wird geboren"
+   },
+   "text": {
+    "it": "La scrittrice e filosofa britannica, Booker Prize 1978 con Il mare, il mare, nasce a Dublino.",
+    "en": "The British writer and philosopher, Booker Prize winner in 1978 for The Sea, the Sea, is born in Dublin.",
+    "es": "La escritora y filósofa británica, premio Booker 1978 por El mar, el mar, nace en Dublín.",
+    "fr": "L’écrivaine et philosophe britannique, prix Booker 1978 pour La Mer, la Mer, naît à Dublin.",
+    "de": "Die britische Schriftstellerin und Philosophin, Booker-Preisträgerin 1978 für Das Meer, das Meer, wird in Dublin geboren."
+   }
+  },
+  {
+   "year": 1928,
+   "md": "07-16",
+   "title": {
+    "it": "Nasce Anita Brookner",
+    "en": "Anita Brookner is born",
+    "es": "Nace Anita Brookner",
+    "fr": "Naissance d’Anita Brookner",
+    "de": "Anita Brookner wird geboren"
+   },
+   "text": {
+    "it": "La scrittrice britannica, Booker Prize 1984 con Hotel du Lac, nasce a Londra.",
+    "en": "The British writer, Booker Prize winner in 1984 for Hotel du Lac, is born in London.",
+    "es": "La escritora británica, premio Booker 1984 por Hotel du Lac, nace en Londres.",
+    "fr": "L’écrivaine britannique, prix Booker 1984 pour Hôtel du Lac, naît à Londres.",
+    "de": "Die britische Schriftstellerin, Booker-Preisträgerin 1984 für Hotel du Lac, wird in London geboren."
+   }
+  },
+  {
+   "year": 1995,
+   "md": "07-16",
+   "title": {
+    "it": "Muore May Sarton",
+    "en": "May Sarton dies",
+    "es": "Muere May Sarton",
+    "fr": "Mort de May Sarton",
+    "de": "May Sarton stirbt"
+   },
+   "text": {
+    "it": "La poetessa e romanziera americana, nota per i diari su solitudine e creatività, muore a York, nel Maine.",
+    "en": "The American poet and novelist, known for journals on solitude and creativity, dies at York, Maine.",
+    "es": "La poeta y novelista estadounidense, conocida por sus diarios sobre la soledad y la creatividad, muere en York, Maine.",
+    "fr": "La poétesse et romancière américaine, connue pour ses journaux sur la solitude et la création, meurt à York, dans le Maine.",
+    "de": "Die amerikanische Dichterin und Romanautorin, bekannt für ihre Tagebücher über Einsamkeit und Kreativität, stirbt in York, Maine."
+   }
+  },
+  {
+   "year": 1902,
+   "md": "07-17",
+   "title": {
+    "it": "Nasce Christina Stead",
+    "en": "Christina Stead is born",
+    "es": "Nace Christina Stead",
+    "fr": "Naissance de Christina Stead",
+    "de": "Christina Stead wird geboren"
+   },
+   "text": {
+    "it": "La scrittrice australiana, autrice di L’uomo che amava i bambini, nasce a Sydney.",
+    "en": "The Australian writer, author of The Man Who Loved Children, is born in Sydney.",
+    "es": "La escritora australiana, autora de El hombre que amaba a los niños, nace en Sídney.",
+    "fr": "L’écrivaine australienne, autrice de L’Homme qui aimait les enfants, naît à Sydney.",
+    "de": "Die australische Schriftstellerin, Autorin von Der Mann, der die Kinder liebte, wird in Sydney geboren."
+   }
+  },
+  {
+   "year": 1811,
+   "md": "07-18",
+   "title": {
+    "it": "Nasce William Makepeace Thackeray",
+    "en": "William Makepeace Thackeray is born",
+    "es": "Nace William Makepeace Thackeray",
+    "fr": "Naissance de William Makepeace Thackeray",
+    "de": "William Makepeace Thackeray wird geboren"
+   },
+   "text": {
+    "it": "Il romanziere inglese, autore de La fiera delle vanità, nasce a Calcutta.",
+    "en": "The English novelist, author of Vanity Fair, is born in Calcutta.",
+    "es": "El novelista inglés, autor de La feria de las vanidades, nace en Calcuta.",
+    "fr": "Le romancier anglais, auteur de La Foire aux vanités, naît à Calcutta.",
+    "de": "Der englische Romanautor, Autor von Jahrmarkt der Eitelkeiten, wird in Kalkutta geboren."
+   }
+  },
+  {
+   "year": 1817,
+   "md": "07-18",
+   "title": {
+    "it": "Muore Jane Austen",
+    "en": "Jane Austen dies",
+    "es": "Muere Jane Austen",
+    "fr": "Mort de Jane Austen",
+    "de": "Jane Austen stirbt"
+   },
+   "text": {
+    "it": "L’autrice di Orgoglio e pregiudizio muore a Winchester a 41 anni.",
+    "en": "The author of Pride and Prejudice dies in Winchester aged 41.",
+    "es": "La autora de Orgullo y prejuicio muere en Winchester a los 41 años.",
+    "fr": "L’autrice d’Orgueil et Préjugés meurt à Winchester à 41 ans.",
+    "de": "Die Autorin von Stolz und Vorurteil stirbt mit 41 Jahren in Winchester."
+   }
+  },
+  {
+   "year": 1893,
+   "md": "07-19",
+   "title": {
+    "it": "Nasce Vladimir Majakovskij",
+    "en": "Vladimir Majakovskij is born",
+    "es": "Nace Vladimir Majakovskij",
+    "fr": "Naissance de Vladimir Majakovskij",
+    "de": "Vladimir Majakovskij wird geboren"
+   },
+   "text": {
+    "it": "Il poeta russo, voce dell’avanguardia futurista, nasce a Baghdati, in Georgia.",
+    "en": "The Russian poet, voice of the Futurist avant-garde, is born at Baghdati, Georgia.",
+    "es": "El poeta ruso, voz de la vanguardia futurista, nace en Baghdati, Georgia.",
+    "fr": "Le poète russe, voix de l’avant-garde futuriste, naît à Baghdati, en Géorgie.",
+    "de": "Der russische Dichter, Stimme der futuristischen Avantgarde, wird in Baghdati in Georgien geboren."
+   }
+  },
+  {
+   "year": 1304,
+   "md": "07-20",
+   "title": {
+    "it": "Nasce Francesco Petrarca",
+    "en": "Francesco Petrarca is born",
+    "es": "Nace Francesco Petrarca",
+    "fr": "Naissance de Francesco Petrarca",
+    "de": "Francesco Petrarca wird geboren"
+   },
+   "text": {
+    "it": "Il poeta italiano, autore del Canzoniere, nasce ad Arezzo.",
+    "en": "The Italian poet, author of the Canzoniere, is born in Arezzo.",
+    "es": "El poeta italiano, autor del Cancionero, nace en Arezzo.",
+    "fr": "Le poète italien, auteur du Canzoniere, naît à Arezzo.",
+    "de": "Der italienische Dichter, Autor des Canzoniere, wird in Arezzo geboren."
+   }
+  },
+  {
+   "year": 1912,
+   "md": "07-20",
+   "title": {
+    "it": "Muore Andrew Lang",
+    "en": "Andrew Lang dies",
+    "es": "Muere Andrew Lang",
+    "fr": "Mort d’Andrew Lang",
+    "de": "Andrew Lang stirbt"
+   },
+   "text": {
+    "it": "Lo scrittore scozzese, raccoglitore dei Libri delle fate dai diversi colori, muore a Banchory.",
+    "en": "The Scottish writer, compiler of the Coloured Fairy Books, dies at Banchory.",
+    "es": "El escritor escocés, recopilador de los Libros de las hadas de colores, muere en Banchory.",
+    "fr": "L’écrivain écossais, collecteur des Livres de contes de fées de toutes les couleurs, meurt à Banchory.",
+    "de": "Der schottische Schriftsteller, Sammler der farbigen Märchenbücher, stirbt in Banchory."
+   }
+  },
+  {
+   "year": 1933,
+   "md": "07-20",
+   "title": {
+    "it": "Nasce Cormac McCarthy",
+    "en": "Cormac McCarthy is born",
+    "es": "Nace Cormac McCarthy",
+    "fr": "Naissance de Cormac McCarthy",
+    "de": "Cormac McCarthy wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore americano, autore di La strada e Meridiano di sangue, nasce a Providence.",
+    "en": "The American writer, author of The Road and Blood Meridian, is born in Providence.",
+    "es": "El escritor estadounidense, autor de La carretera y Meridiano de sangre, nace en Providence.",
+    "fr": "L’écrivain américain, auteur de La Route et de Méridien de sang, naît à Providence.",
+    "de": "Der amerikanische Schriftsteller, Autor von Die Straße und Die Abendröte im Westen, wird in Providence geboren."
+   }
+  },
+  {
+   "year": 1796,
+   "md": "07-21",
+   "title": {
+    "it": "Muore Robert Burns",
+    "en": "Robert Burns dies",
+    "es": "Muere Robert Burns",
+    "fr": "Mort de Robert Burns",
+    "de": "Robert Burns stirbt"
+   },
+   "text": {
+    "it": "Il poeta scozzese, autore di Auld Lang Syne, muore a Dumfries a 37 anni.",
+    "en": "The Scottish poet, author of Auld Lang Syne, dies in Dumfries aged 37.",
+    "es": "El poeta escocés, autor de Auld Lang Syne, muere en Dumfries a los 37 años.",
+    "fr": "Le poète écossais, auteur d’Auld Lang Syne, meurt à Dumfries à 37 ans.",
+    "de": "Der schottische Dichter, Autor von Auld Lang Syne, stirbt mit 37 Jahren in Dumfries."
+   }
+  },
+  {
    "year": 1899,
    "md": "07-21",
    "title": {
@@ -5722,6 +6478,330 @@
     "es": "El 21 de julio de 1899 nace en Oak Park, Illinois, Ernest Hemingway, autor de El viejo y el mar y Premio Nobel de Literatura en 1954.",
     "fr": "Le 21 juillet 1899 naît à Oak Park, dans l’Illinois, Ernest Hemingway, auteur du Vieil Homme et la Mer et prix Nobel de littérature en 1954.",
     "de": "Am 21. Juli 1899 wird in Oak Park, Illinois, Ernest Hemingway geboren, Autor von Der alte Mann und das Meer und Literaturnobelpreisträger von 1954."
+   }
+  },
+  {
+   "year": 1849,
+   "md": "07-22",
+   "title": {
+    "it": "Nasce Emma Lazarus",
+    "en": "Emma Lazarus is born",
+    "es": "Nace Emma Lazarus",
+    "fr": "Naissance d’Emma Lazarus",
+    "de": "Emma Lazarus wird geboren"
+   },
+   "text": {
+    "it": "La poetessa americana, autrice del sonetto The New Colossus inciso sulla Statua della Libertà, nasce a New York.",
+    "en": "The American poet, author of the sonnet The New Colossus inscribed on the Statue of Liberty, is born in New York.",
+    "es": "La poeta estadounidense, autora del soneto The New Colossus grabado en la Estatua de la Libertad, nace en Nueva York.",
+    "fr": "La poétesse américaine, autrice du sonnet The New Colossus gravé sur la statue de la Liberté, naît à New York.",
+    "de": "Die amerikanische Dichterin, Verfasserin des Sonetts The New Colossus an der Freiheitsstatue, wird in New York geboren."
+   }
+  },
+  {
+   "year": 1898,
+   "md": "07-22",
+   "title": {
+    "it": "Nasce Stephen Vincent Benét",
+    "en": "Stephen Vincent Benét is born",
+    "es": "Nace Stephen Vincent Benét",
+    "fr": "Naissance de Stephen Vincent Benét",
+    "de": "Stephen Vincent Benét wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore e poeta americano, due volte Pulitzer per la poesia, nasce a Bethlehem, in Pennsylvania.",
+    "en": "The American writer and poet, two-time Pulitzer winner for poetry, is born in Bethlehem, Pennsylvania.",
+    "es": "El escritor y poeta estadounidense, dos veces premio Pulitzer de poesía, nace en Bethlehem, Pensilvania.",
+    "fr": "L’écrivain et poète américain, deux fois prix Pulitzer de poésie, naît à Bethlehem, en Pennsylvanie.",
+    "de": "Der amerikanische Schriftsteller und Dichter, zweifacher Pulitzer-Preisträger für Lyrik, wird in Bethlehem, Pennsylvania, geboren."
+   }
+  },
+  {
+   "year": 1967,
+   "md": "07-22",
+   "title": {
+    "it": "Muore Carl Sandburg",
+    "en": "Carl Sandburg dies",
+    "es": "Muere Carl Sandburg",
+    "fr": "Mort de Carl Sandburg",
+    "de": "Carl Sandburg stirbt"
+   },
+   "text": {
+    "it": "Il poeta e biografo americano, tre volte Pulitzer, muore a Flat Rock, nella Carolina del Nord.",
+    "en": "The American poet and biographer, three-time Pulitzer winner, dies at Flat Rock, North Carolina.",
+    "es": "El poeta y biógrafo estadounidense, tres veces premio Pulitzer, muere en Flat Rock, Carolina del Norte.",
+    "fr": "Le poète et biographe américain, trois fois prix Pulitzer, meurt à Flat Rock, en Caroline du Nord.",
+    "de": "Der amerikanische Dichter und Biograf, dreifacher Pulitzer-Preisträger, stirbt in Flat Rock, North Carolina."
+   }
+  },
+  {
+   "year": 1888,
+   "md": "07-23",
+   "title": {
+    "it": "Nasce Raymond Chandler",
+    "en": "Raymond Chandler is born",
+    "es": "Nace Raymond Chandler",
+    "fr": "Naissance de Raymond Chandler",
+    "de": "Raymond Chandler wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore americano, maestro del romanzo hard-boiled e creatore di Philip Marlowe, nasce a Chicago.",
+    "en": "The American writer, master of hard-boiled fiction and creator of Philip Marlowe, is born in Chicago.",
+    "es": "El escritor estadounidense, maestro de la novela negra dura y creador de Philip Marlowe, nace en Chicago.",
+    "fr": "L’écrivain américain, maître du roman noir et créateur de Philip Marlowe, naît à Chicago.",
+    "de": "Der amerikanische Schriftsteller, Meister des Hardboiled-Krimis und Schöpfer von Philip Marlowe, wird in Chicago geboren."
+   }
+  },
+  {
+   "year": 1802,
+   "md": "07-24",
+   "title": {
+    "it": "Nasce Alexandre Dumas",
+    "en": "Alexandre Dumas is born",
+    "es": "Nace Alexandre Dumas",
+    "fr": "Naissance d’Alexandre Dumas",
+    "de": "Alexandre Dumas wird geboren"
+   },
+   "text": {
+    "it": "Il romanziere francese, autore de I tre moschettieri e Il conte di Montecristo, nasce a Villers-Cotterêts.",
+    "en": "The French novelist, author of The Three Musketeers and The Count of Monte Cristo, is born at Villers-Cotterêts.",
+    "es": "El novelista francés, autor de Los tres mosqueteros y El conde de Montecristo, nace en Villers-Cotterêts.",
+    "fr": "Le romancier français, auteur des Trois Mousquetaires et du Comte de Monte-Cristo, naît à Villers-Cotterêts.",
+    "de": "Der französische Romanautor, Autor von Die drei Musketiere und Der Graf von Monte Christo, wird in Villers-Cotterêts geboren."
+   }
+  },
+  {
+   "year": 1857,
+   "md": "07-24",
+   "title": {
+    "it": "Nasce Henrik Pontoppidan",
+    "en": "Henrik Pontoppidan is born",
+    "es": "Nace Henrik Pontoppidan",
+    "fr": "Naissance d’Henrik Pontoppidan",
+    "de": "Henrik Pontoppidan wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore danese, Nobel 1917 e autore del romanzo Per il fortunato, nasce a Fredericia.",
+    "en": "The Danish writer, Nobel laureate in 1917 and author of the novel Lucky Per, is born in Fredericia.",
+    "es": "El escritor danés, premio Nobel 1917 y autor de la novela Pedro el afortunado, nace en Fredericia.",
+    "fr": "L’écrivain danois, prix Nobel 1917 et auteur du roman Pierre le chanceux, naît à Fredericia.",
+    "de": "Der dänische Schriftsteller, Nobelpreisträger 1917 und Autor des Romans Hans im Glück, wird in Fredericia geboren."
+   }
+  },
+  {
+   "year": 1895,
+   "md": "07-24",
+   "title": {
+    "it": "Nasce Robert Graves",
+    "en": "Robert Graves is born",
+    "es": "Nace Robert Graves",
+    "fr": "Naissance de Robert Graves",
+    "de": "Robert Graves wird geboren"
+   },
+   "text": {
+    "it": "Il poeta e romanziere britannico, autore di Io, Claudio, nasce a Wimbledon.",
+    "en": "The British poet and novelist, author of I, Claudius, is born in Wimbledon.",
+    "es": "El poeta y novelista británico, autor de Yo, Claudio, nace en Wimbledon.",
+    "fr": "Le poète et romancier britannique, auteur de Moi, Claude empereur, naît à Wimbledon.",
+    "de": "Der britische Dichter und Romanautor, Autor von Ich, Claudius, Kaiser und Gott, wird in Wimbledon geboren."
+   }
+  },
+  {
+   "year": 1834,
+   "md": "07-25",
+   "title": {
+    "it": "Muore Samuel Taylor Coleridge",
+    "en": "Samuel Taylor Coleridge dies",
+    "es": "Muere Samuel Taylor Coleridge",
+    "fr": "Mort de Samuel Taylor Coleridge",
+    "de": "Samuel Taylor Coleridge stirbt"
+   },
+   "text": {
+    "it": "Il poeta romantico inglese, autore di La ballata del vecchio marinaio e Kubla Khan, muore a Highgate.",
+    "en": "The English Romantic poet, author of The Rime of the Ancient Mariner and Kubla Khan, dies at Highgate.",
+    "es": "El poeta romántico inglés, autor de La balada del viejo marinero y Kubla Khan, muere en Highgate.",
+    "fr": "Le poète romantique anglais, auteur de La Complainte du vieux marin et de Kubla Khan, meurt à Highgate.",
+    "de": "Der englische Romantiker, Autor von Der alte Seemann und Kubla Khan, stirbt in Highgate."
+   }
+  },
+  {
+   "year": 1966,
+   "md": "07-25",
+   "title": {
+    "it": "Muore Frank O’Hara",
+    "en": "Frank O’Hara dies",
+    "es": "Muere Frank O’Hara",
+    "fr": "Mort de Frank O’Hara",
+    "de": "Frank O’Hara stirbt"
+   },
+   "text": {
+    "it": "Il poeta americano della New York School, autore di Lunch Poems, muore a Long Island.",
+    "en": "The American poet of the New York School, author of Lunch Poems, dies on Long Island.",
+    "es": "El poeta estadounidense de la New York School, autor de Lunch Poems, muere en Long Island.",
+    "fr": "Le poète américain de la New York School, auteur de Lunch Poems, meurt à Long Island.",
+    "de": "Der amerikanische Dichter der New York School, Autor von Lunch Poems, stirbt auf Long Island."
+   }
+  },
+  {
+   "year": 1856,
+   "md": "07-26",
+   "title": {
+    "it": "Nasce George Bernard Shaw",
+    "en": "George Bernard Shaw is born",
+    "es": "Nace George Bernard Shaw",
+    "fr": "Naissance de George Bernard Shaw",
+    "de": "George Bernard Shaw wird geboren"
+   },
+   "text": {
+    "it": "Il drammaturgo irlandese, Nobel 1925 e autore di Pigmalione, nasce a Dublino.",
+    "en": "The Irish playwright, Nobel laureate in 1925 and author of Pygmalion, is born in Dublin.",
+    "es": "El dramaturgo irlandés, premio Nobel 1925 y autor de Pigmalión, nace en Dublín.",
+    "fr": "Le dramaturge irlandais, prix Nobel 1925 et auteur de Pygmalion, naît à Dublin.",
+    "de": "Der irische Dramatiker, Nobelpreisträger 1925 und Autor von Pygmalion, wird in Dublin geboren."
+   }
+  },
+  {
+   "year": 1894,
+   "md": "07-26",
+   "title": {
+    "it": "Nasce Aldous Huxley",
+    "en": "Aldous Huxley is born",
+    "es": "Nace Aldous Huxley",
+    "fr": "Naissance d’Aldous Huxley",
+    "de": "Aldous Huxley wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore britannico, autore del romanzo distopico Il mondo nuovo, nasce a Godalming.",
+    "en": "The British writer, author of the dystopian novel Brave New World, is born at Godalming.",
+    "es": "El escritor británico, autor de la novela distópica Un mundo feliz, nace en Godalming.",
+    "fr": "L’écrivain britannique, auteur du roman dystopique Le Meilleur des mondes, naît à Godalming.",
+    "de": "Der britische Schriftsteller, Autor des dystopischen Romans Schöne neue Welt, wird in Godalming geboren."
+   }
+  },
+  {
+   "year": 1835,
+   "md": "07-27",
+   "title": {
+    "it": "Nasce Giosuè Carducci",
+    "en": "Giosuè Carducci is born",
+    "es": "Nace Giosuè Carducci",
+    "fr": "Naissance de Giosuè Carducci",
+    "de": "Giosuè Carducci wird geboren"
+   },
+   "text": {
+    "it": "Il poeta italiano, Nobel 1906 e autore di Odi barbare, nasce a Valdicastello, in Toscana.",
+    "en": "The Italian poet, Nobel laureate in 1906 and author of Barbarian Odes, is born at Valdicastello, Tuscany.",
+    "es": "El poeta italiano, premio Nobel 1906 y autor de Odas bárbaras, nace en Valdicastello, Toscana.",
+    "fr": "Le poète italien, prix Nobel 1906 et auteur des Odes barbares, naît à Valdicastello, en Toscane.",
+    "de": "Der italienische Dichter, Nobelpreisträger 1906 und Autor der Odi barbare, wird in Valdicastello in der Toskana geboren."
+   }
+  },
+  {
+   "year": 1870,
+   "md": "07-27",
+   "title": {
+    "it": "Nasce Hilaire Belloc",
+    "en": "Hilaire Belloc is born",
+    "es": "Nace Hilaire Belloc",
+    "fr": "Naissance d’Hilaire Belloc",
+    "de": "Hilaire Belloc wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore britannico di origine francese, autore di saggi, poesie e versi umoristici, nasce a La Celle-Saint-Cloud.",
+    "en": "The British writer of French origin, author of essays, poems and comic verse, is born at La Celle-Saint-Cloud.",
+    "es": "El escritor británico de origen francés, autor de ensayos, poemas y versos humorísticos, nace en La Celle-Saint-Cloud.",
+    "fr": "L’écrivain britannique d’origine française, auteur d’essais, de poèmes et de vers humoristiques, naît à La Celle-Saint-Cloud.",
+    "de": "Der britische Schriftsteller französischer Herkunft, Autor von Essays, Gedichten und humoristischen Versen, wird in La Celle-Saint-Cloud geboren."
+   }
+  },
+  {
+   "year": 1946,
+   "md": "07-27",
+   "title": {
+    "it": "Muore Gertrude Stein",
+    "en": "Gertrude Stein dies",
+    "es": "Muere Gertrude Stein",
+    "fr": "Mort de Gertrude Stein",
+    "de": "Gertrude Stein stirbt"
+   },
+   "text": {
+    "it": "La scrittrice americana, anima dell’avanguardia a Parigi, muore a Neuilly-sur-Seine.",
+    "en": "The American writer, hub of the avant-garde in Paris, dies at Neuilly-sur-Seine.",
+    "es": "La escritora estadounidense, alma de la vanguardia en París, muere en Neuilly-sur-Seine.",
+    "fr": "L’écrivaine américaine, âme de l’avant-garde à Paris, meurt à Neuilly-sur-Seine.",
+    "de": "Die amerikanische Schriftstellerin, Seele der Pariser Avantgarde, stirbt in Neuilly-sur-Seine."
+   }
+  },
+  {
+   "year": 1844,
+   "md": "07-28",
+   "title": {
+    "it": "Nasce Gerard Manley Hopkins",
+    "en": "Gerard Manley Hopkins is born",
+    "es": "Nace Gerard Manley Hopkins",
+    "fr": "Naissance de Gerard Manley Hopkins",
+    "de": "Gerard Manley Hopkins wird geboren"
+   },
+   "text": {
+    "it": "Il poeta gesuita inglese, innovatore del ritmo poetico, nasce a Stratford, nell’Essex.",
+    "en": "The English Jesuit poet, an innovator of poetic rhythm, is born at Stratford, Essex.",
+    "es": "El poeta jesuita inglés, innovador del ritmo poético, nace en Stratford, Essex.",
+    "fr": "Le poète jésuite anglais, novateur du rythme poétique, naît à Stratford, dans l’Essex.",
+    "de": "Der englische Jesuitendichter, Erneuerer des poetischen Rhythmus, wird in Stratford, Essex, geboren."
+   }
+  },
+  {
+   "year": 1866,
+   "md": "07-28",
+   "title": {
+    "it": "Nasce Beatrix Potter",
+    "en": "Beatrix Potter is born",
+    "es": "Nace Beatrix Potter",
+    "fr": "Naissance de Beatrix Potter",
+    "de": "Beatrix Potter wird geboren"
+   },
+   "text": {
+    "it": "L’autrice e illustratrice britannica, creatrice di Peter Coniglio, nasce a Londra.",
+    "en": "The British author and illustrator, creator of Peter Rabbit, is born in London.",
+    "es": "La autora e ilustradora británica, creadora de Peter Rabbit, nace en Londres.",
+    "fr": "L’autrice et illustratrice britannique, créatrice de Pierre Lapin, naît à Londres.",
+    "de": "Die britische Autorin und Illustratorin, Schöpferin von Peter Hase, wird in London geboren."
+   }
+  },
+  {
+   "year": 1927,
+   "md": "07-28",
+   "title": {
+    "it": "Nasce John Ashbery",
+    "en": "John Ashbery is born",
+    "es": "Nace John Ashbery",
+    "fr": "Naissance de John Ashbery",
+    "de": "John Ashbery wird geboren"
+   },
+   "text": {
+    "it": "Il poeta americano, Pulitzer 1976 con Self-Portrait in a Convex Mirror, nasce a Rochester, a New York.",
+    "en": "The American poet, Pulitzer winner in 1976 for Self-Portrait in a Convex Mirror, is born in Rochester, New York.",
+    "es": "El poeta estadounidense, premio Pulitzer 1976 por Self-Portrait in a Convex Mirror, nace en Rochester, Nueva York.",
+    "fr": "Le poète américain, prix Pulitzer 1976 pour Self-Portrait in a Convex Mirror, naît à Rochester, dans l’État de New York.",
+    "de": "Der amerikanische Dichter, Pulitzer-Preisträger 1976 für Self-Portrait in a Convex Mirror, wird in Rochester, New York, geboren."
+   }
+  },
+  {
+   "year": 1905,
+   "md": "07-29",
+   "title": {
+    "it": "Nasce Stanley Kunitz",
+    "en": "Stanley Kunitz is born",
+    "es": "Nace Stanley Kunitz",
+    "fr": "Naissance de Stanley Kunitz",
+    "de": "Stanley Kunitz wird geboren"
+   },
+   "text": {
+    "it": "Il poeta americano, Pulitzer 1959 e poeta laureato degli Stati Uniti, nasce a Worcester, nel Massachusetts.",
+    "en": "The American poet, Pulitzer winner in 1959 and US poet laureate, is born in Worcester, Massachusetts.",
+    "es": "El poeta estadounidense, premio Pulitzer 1959 y poeta laureado de Estados Unidos, nace en Worcester, Massachusetts.",
+    "fr": "Le poète américain, prix Pulitzer 1959 et poète lauréat des États-Unis, naît à Worcester, dans le Massachusetts.",
+    "de": "Der amerikanische Dichter, Pulitzer-Preisträger 1959 und US-Poet-Laureate, wird in Worcester, Massachusetts, geboren."
    }
   },
   {
@@ -5743,6 +6823,1824 @@
    }
   },
   {
+   "year": 1771,
+   "md": "07-30",
+   "title": {
+    "it": "Muore Thomas Gray",
+    "en": "Thomas Gray dies",
+    "es": "Muere Thomas Gray",
+    "fr": "Mort de Thomas Gray",
+    "de": "Thomas Gray stirbt"
+   },
+   "text": {
+    "it": "Il poeta inglese, autore di Elegia scritta in un cimitero di campagna, muore a Cambridge.",
+    "en": "The English poet, author of Elegy Written in a Country Churchyard, dies in Cambridge.",
+    "es": "El poeta inglés, autor de Elegía escrita en un cementerio de aldea, muere en Cambridge.",
+    "fr": "Le poète anglais, auteur de l’Élégie écrite dans un cimetière de campagne, meurt à Cambridge.",
+    "de": "Der englische Dichter, Autor der Elegie auf einem Dorfkirchhof, stirbt in Cambridge."
+   }
+  },
+  {
+   "year": 1818,
+   "md": "07-30",
+   "title": {
+    "it": "Nasce Emily Brontë",
+    "en": "Emily Brontë is born",
+    "es": "Nace Emily Brontë",
+    "fr": "Naissance d’Emily Brontë",
+    "de": "Emily Brontë wird geboren"
+   },
+   "text": {
+    "it": "L’autrice di Cime tempestose nasce a Thornton, nello Yorkshire.",
+    "en": "The author of Wuthering Heights is born at Thornton, Yorkshire.",
+    "es": "La autora de Cumbres borrascosas nace en Thornton, Yorkshire.",
+    "fr": "L’autrice des Hauts de Hurlevent naît à Thornton, dans le Yorkshire.",
+    "de": "Die Autorin von Sturmhöhe wird in Thornton, Yorkshire, geboren."
+   }
+  },
+  {
+   "year": 1894,
+   "md": "07-30",
+   "title": {
+    "it": "Muore Walter Pater",
+    "en": "Walter Pater dies",
+    "es": "Muere Walter Pater",
+    "fr": "Mort de Walter Pater",
+    "de": "Walter Pater stirbt"
+   },
+   "text": {
+    "it": "Il critico inglese dell’estetismo, autore de Il Rinascimento, muore a Oxford.",
+    "en": "The English critic of aestheticism, author of The Renaissance, dies in Oxford.",
+    "es": "El crítico inglés del esteticismo, autor de El Renacimiento, muere en Oxford.",
+    "fr": "Le critique anglais de l’esthétisme, auteur de La Renaissance, meurt à Oxford.",
+    "de": "Der englische Kritiker des Ästhetizismus, Autor von Die Renaissance, stirbt in Oxford."
+   }
+  },
+  {
+   "year": 1786,
+   "md": "07-31",
+   "title": {
+    "it": "Esce l’edizione Kilmarnock di Burns",
+    "en": "Burns’s Kilmarnock edition is published",
+    "es": "Sale la edición de Kilmarnock de Burns",
+    "fr": "Parution de l’édition de Kilmarnock de Burns",
+    "de": "Burns’ Kilmarnock-Ausgabe erscheint"
+   },
+   "text": {
+    "it": "Esce Poems, Chiefly in the Scottish Dialect, la raccolta che rende famoso Robert Burns.",
+    "en": "Poems, Chiefly in the Scottish Dialect appears, the collection that makes Robert Burns famous.",
+    "es": "Sale Poems, Chiefly in the Scottish Dialect, el poemario que hace famoso a Robert Burns.",
+    "fr": "Paraît Poems, Chiefly in the Scottish Dialect, le recueil qui rend Robert Burns célèbre.",
+    "de": "Poems, Chiefly in the Scottish Dialect erscheint, der Band, der Robert Burns berühmt macht."
+   }
+  },
+  {
+   "year": 1944,
+   "md": "07-31",
+   "title": {
+    "it": "Scompare Saint-Exupéry",
+    "en": "Saint-Exupéry disappears",
+    "es": "Desaparece Saint-Exupéry",
+    "fr": "Disparition de Saint-Exupéry",
+    "de": "Saint-Exupéry verschwindet"
+   },
+   "text": {
+    "it": "L’autore de Il piccolo principe parte per una missione di ricognizione sul Mediterraneo e non torna più.",
+    "en": "The author of The Little Prince leaves on a reconnaissance mission over the Mediterranean and never returns.",
+    "es": "El autor de El principito parte en una misión de reconocimiento sobre el Mediterráneo y no regresa.",
+    "fr": "L’auteur du Petit Prince part en mission de reconnaissance au-dessus de la Méditerranée et ne revient pas.",
+    "de": "Der Autor von Der kleine Prinz startet zu einem Aufklärungsflug über dem Mittelmeer und kehrt nie zurück."
+   }
+  },
+  {
+   "year": 1965,
+   "md": "07-31",
+   "title": {
+    "it": "Nasce J.K. Rowling",
+    "en": "J.K. Rowling is born",
+    "es": "Nace J.K. Rowling",
+    "fr": "Naissance de J.K. Rowling",
+    "de": "J.K. Rowling wird geboren"
+   },
+   "text": {
+    "it": "L’autrice della saga di Harry Potter nasce a Yate, in Inghilterra.",
+    "en": "The author of the Harry Potter saga is born at Yate, England.",
+    "es": "La autora de la saga de Harry Potter nace en Yate, Inglaterra.",
+    "fr": "L’autrice de la saga Harry Potter naît à Yate, en Angleterre.",
+    "de": "Die Autorin der Harry-Potter-Reihe wird in Yate, England, geboren."
+   }
+  },
+  {
+   "year": 1819,
+   "md": "08-01",
+   "title": {
+    "it": "Nasce Herman Melville",
+    "en": "Herman Melville is born",
+    "es": "Nace Herman Melville",
+    "fr": "Naissance d’Herman Melville",
+    "de": "Herman Melville wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore americano, autore di Moby Dick, nasce a New York.",
+    "en": "The American writer, author of Moby-Dick, is born in New York.",
+    "es": "El escritor estadounidense, autor de Moby Dick, nace en Nueva York.",
+    "fr": "L’écrivain américain, auteur de Moby Dick, naît à New York.",
+    "de": "Der amerikanische Schriftsteller, Autor von Moby Dick, wird in New York geboren."
+   }
+  },
+  {
+   "year": 1963,
+   "md": "08-01",
+   "title": {
+    "it": "Muore Theodore Roethke",
+    "en": "Theodore Roethke dies",
+    "es": "Muere Theodore Roethke",
+    "fr": "Mort de Theodore Roethke",
+    "de": "Theodore Roethke stirbt"
+   },
+   "text": {
+    "it": "Il poeta americano, Pulitzer 1954 con The Waking, muore a Bainbridge Island, nello stato di Washington.",
+    "en": "The American poet, Pulitzer winner in 1954 for The Waking, dies on Bainbridge Island, Washington.",
+    "es": "El poeta estadounidense, premio Pulitzer 1954 por The Waking, muere en Bainbridge Island, estado de Washington.",
+    "fr": "Le poète américain, prix Pulitzer 1954 pour The Waking, meurt à Bainbridge Island, dans l’État de Washington.",
+    "de": "Der amerikanische Dichter, Pulitzer-Preisträger 1954 für The Waking, stirbt auf Bainbridge Island, Washington."
+   }
+  },
+  {
+   "year": 1924,
+   "md": "08-02",
+   "title": {
+    "it": "Nasce James Baldwin",
+    "en": "James Baldwin is born",
+    "es": "Nace James Baldwin",
+    "fr": "Naissance de James Baldwin",
+    "de": "James Baldwin wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore afroamericano, autore di La prossima volta il fuoco e La stanza di Giovanni, nasce a Harlem.",
+    "en": "The African American writer, author of The Fire Next Time and Giovanni’s Room, is born in Harlem.",
+    "es": "El escritor afroamericano, autor de La próxima vez el fuego y La habitación de Giovanni, nace en Harlem.",
+    "fr": "L’écrivain afro-américain, auteur de La prochaine fois, le feu et de La Chambre de Giovanni, naît à Harlem.",
+    "de": "Der afroamerikanische Schriftsteller, Autor von Nach der Flut das Feuer und Giovannis Zimmer, wird in Harlem geboren."
+   }
+  },
+  {
+   "year": 1942,
+   "md": "08-02",
+   "title": {
+    "it": "Nasce Isabel Allende",
+    "en": "Isabel Allende is born",
+    "es": "Nace Isabel Allende",
+    "fr": "Naissance d’Isabel Allende",
+    "de": "Isabel Allende wird geboren"
+   },
+   "text": {
+    "it": "La scrittrice cilena, autrice de La casa degli spiriti, nasce a Lima, in Perù.",
+    "en": "The Chilean writer, author of The House of the Spirits, is born in Lima, Peru.",
+    "es": "La escritora chilena, autora de La casa de los espíritus, nace en Lima, Perú.",
+    "fr": "L’écrivaine chilienne, autrice de La Maison aux esprits, naît à Lima, au Pérou.",
+    "de": "Die chilenische Schriftstellerin, Autorin von Das Geisterhaus, wird in Lima, Peru, geboren."
+   }
+  },
+  {
+   "year": 1955,
+   "md": "08-02",
+   "title": {
+    "it": "Muore Wallace Stevens",
+    "en": "Wallace Stevens dies",
+    "es": "Muere Wallace Stevens",
+    "fr": "Mort de Wallace Stevens",
+    "de": "Wallace Stevens stirbt"
+   },
+   "text": {
+    "it": "Il poeta americano, maestro del modernismo e Pulitzer 1955, muore a Hartford, nel Connecticut.",
+    "en": "The American poet, master of modernism and Pulitzer winner in 1955, dies in Hartford, Connecticut.",
+    "es": "El poeta estadounidense, maestro del modernismo y premio Pulitzer 1955, muere en Hartford, Connecticut.",
+    "fr": "Le poète américain, maître du modernisme et prix Pulitzer 1955, meurt à Hartford, dans le Connecticut.",
+    "de": "Der amerikanische Dichter, Meister der Moderne und Pulitzer-Preisträger 1955, stirbt in Hartford, Connecticut."
+   }
+  },
+  {
+   "year": 1887,
+   "md": "08-03",
+   "title": {
+    "it": "Nasce Rupert Brooke",
+    "en": "Rupert Brooke is born",
+    "es": "Nace Rupert Brooke",
+    "fr": "Naissance de Rupert Brooke",
+    "de": "Rupert Brooke wird geboren"
+   },
+   "text": {
+    "it": "Il poeta inglese dei sonetti di guerra, tra cui The Soldier, nasce a Rugby.",
+    "en": "The English poet of the war sonnets, among them The Soldier, is born in Rugby.",
+    "es": "El poeta inglés de los sonetos de guerra, entre ellos The Soldier, nace en Rugby.",
+    "fr": "Le poète anglais des sonnets de guerre, dont The Soldier, naît à Rugby.",
+    "de": "Der englische Dichter der Kriegssonette, darunter The Soldier, wird in Rugby geboren."
+   }
+  },
+  {
+   "year": 1924,
+   "md": "08-03",
+   "title": {
+    "it": "Muore Joseph Conrad",
+    "en": "Joseph Conrad dies",
+    "es": "Muere Joseph Conrad",
+    "fr": "Mort de Joseph Conrad",
+    "de": "Joseph Conrad stirbt"
+   },
+   "text": {
+    "it": "Lo scrittore polacco-britannico, autore di Cuore di tenebra e Lord Jim, muore a Bishopsbourne, nel Kent.",
+    "en": "The Polish-British writer, author of Heart of Darkness and Lord Jim, dies at Bishopsbourne, Kent.",
+    "es": "El escritor polaco-británico, autor de El corazón de las tinieblas y Lord Jim, muere en Bishopsbourne, Kent.",
+    "fr": "L’écrivain polono-britannique, auteur d’Au cœur des ténèbres et de Lord Jim, meurt à Bishopsbourne, dans le Kent.",
+    "de": "Der polnisch-britische Schriftsteller, Autor von Herz der Finsternis und Lord Jim, stirbt in Bishopsbourne, Kent."
+   }
+  },
+  {
+   "year": 1792,
+   "md": "08-04",
+   "title": {
+    "it": "Nasce Percy Bysshe Shelley",
+    "en": "Percy Bysshe Shelley is born",
+    "es": "Nace Percy Bysshe Shelley",
+    "fr": "Naissance de Percy Bysshe Shelley",
+    "de": "Percy Bysshe Shelley wird geboren"
+   },
+   "text": {
+    "it": "Il poeta romantico inglese, autore di Prometeo liberato e Adonais, nasce a Field Place, nel Sussex.",
+    "en": "The English Romantic poet, author of Prometheus Unbound and Adonais, is born at Field Place, Sussex.",
+    "es": "El poeta romántico inglés, autor de Prometeo liberado y Adonais, nace en Field Place, Sussex.",
+    "fr": "Le poète romantique anglais, auteur de Prométhée délivré et d’Adonaïs, naît à Field Place, dans le Sussex.",
+    "de": "Der englische Romantiker, Autor von Der entfesselte Prometheus und Adonais, wird in Field Place, Sussex, geboren."
+   }
+  },
+  {
+   "year": 1875,
+   "md": "08-04",
+   "title": {
+    "it": "Muore Hans Christian Andersen",
+    "en": "Hans Christian Andersen dies",
+    "es": "Muere Hans Christian Andersen",
+    "fr": "Mort d’Hans Christian Andersen",
+    "de": "Hans Christian Andersen stirbt"
+   },
+   "text": {
+    "it": "Il narratore danese delle fiabe muore a Copenaghen.",
+    "en": "The Danish storyteller of fairy tales dies in Copenhagen.",
+    "es": "El narrador danés de cuentos de hadas muere en Copenhague.",
+    "fr": "Le conteur danois des contes de fées meurt à Copenhague.",
+    "de": "Der dänische Märchenerzähler stirbt in Kopenhagen."
+   }
+  },
+  {
+   "year": 1913,
+   "md": "08-04",
+   "title": {
+    "it": "Nasce Robert Hayden",
+    "en": "Robert Hayden is born",
+    "es": "Nace Robert Hayden",
+    "fr": "Naissance de Robert Hayden",
+    "de": "Robert Hayden wird geboren"
+   },
+   "text": {
+    "it": "Il poeta americano, primo afroamericano consulente di poesia della Biblioteca del Congresso, nasce a Detroit.",
+    "en": "The American poet, the first African American Consultant in Poetry to the Library of Congress, is born in Detroit.",
+    "es": "El poeta estadounidense, primer afroamericano consultor de poesía de la Biblioteca del Congreso, nace en Detroit.",
+    "fr": "Le poète américain, premier Afro-Américain consultant en poésie de la Bibliothèque du Congrès, naît à Détroit.",
+    "de": "Der amerikanische Dichter, erster afroamerikanischer Poetry Consultant der Library of Congress, wird in Detroit geboren."
+   }
+  },
+  {
+   "year": 1850,
+   "md": "08-05",
+   "title": {
+    "it": "Nasce Guy de Maupassant",
+    "en": "Guy de Maupassant is born",
+    "es": "Nace Guy de Maupassant",
+    "fr": "Naissance de Guy de Maupassant",
+    "de": "Guy de Maupassant wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore francese, maestro del racconto e autore di Bel Ami, nasce vicino a Dieppe.",
+    "en": "The French writer, master of the short story and author of Bel-Ami, is born near Dieppe.",
+    "es": "El escritor francés, maestro del cuento y autor de Bel Ami, nace cerca de Dieppe.",
+    "fr": "L’écrivain français, maître de la nouvelle et auteur de Bel-Ami, naît près de Dieppe.",
+    "de": "Der französische Schriftsteller, Meister der Novelle und Autor von Bel Ami, wird bei Dieppe geboren."
+   }
+  },
+  {
+   "year": 1889,
+   "md": "08-05",
+   "title": {
+    "it": "Nasce Conrad Aiken",
+    "en": "Conrad Aiken is born",
+    "es": "Nace Conrad Aiken",
+    "fr": "Naissance de Conrad Aiken",
+    "de": "Conrad Aiken wird geboren"
+   },
+   "text": {
+    "it": "Il poeta e scrittore americano, Pulitzer 1930 per Selected Poems, nasce a Savannah.",
+    "en": "The American poet and writer, Pulitzer winner in 1930 for Selected Poems, is born in Savannah.",
+    "es": "El poeta y escritor estadounidense, premio Pulitzer 1930 por Selected Poems, nace en Savannah.",
+    "fr": "Le poète et écrivain américain, prix Pulitzer 1930 pour Selected Poems, naît à Savannah.",
+    "de": "Der amerikanische Dichter und Schriftsteller, Pulitzer-Preisträger 1930 für Selected Poems, wird in Savannah geboren."
+   }
+  },
+  {
+   "year": 1637,
+   "md": "08-06",
+   "title": {
+    "it": "Muore Ben Jonson",
+    "en": "Ben Jonson dies",
+    "es": "Muere Ben Jonson",
+    "fr": "Mort de Ben Jonson",
+    "de": "Ben Jonson stirbt"
+   },
+   "text": {
+    "it": "Il drammaturgo e poeta inglese, autore di Volpone, muore a Londra.",
+    "en": "The English playwright and poet, author of Volpone, dies in London.",
+    "es": "El dramaturgo y poeta inglés, autor de Volpone, muere en Londres.",
+    "fr": "Le dramaturge et poète anglais, auteur de Volpone, meurt à Londres.",
+    "de": "Der englische Dramatiker und Dichter, Autor von Volpone, stirbt in London."
+   }
+  },
+  {
+   "year": 1809,
+   "md": "08-06",
+   "title": {
+    "it": "Nasce Alfred Tennyson",
+    "en": "Alfred Tennyson is born",
+    "es": "Nace Alfred Tennyson",
+    "fr": "Naissance d’Alfred Tennyson",
+    "de": "Alfred Tennyson wird geboren"
+   },
+   "text": {
+    "it": "Il poeta britannico, poeta laureato per oltre quarant’anni e autore di In Memoriam, nasce a Somersby.",
+    "en": "The British poet, poet laureate for over forty years and author of In Memoriam, is born at Somersby.",
+    "es": "El poeta británico, poeta laureado durante más de cuarenta años y autor de In Memoriam, nace en Somersby.",
+    "fr": "Le poète britannique, poète lauréat pendant plus de quarante ans et auteur d’In Memoriam, naît à Somersby.",
+    "de": "Der britische Dichter, über vierzig Jahre Poet Laureate und Autor von In Memoriam, wird in Somersby geboren."
+   }
+  },
+  {
+   "year": 1941,
+   "md": "08-07",
+   "title": {
+    "it": "Muore Rabindranath Tagore",
+    "en": "Rabindranath Tagore dies",
+    "es": "Muere Rabindranath Tagore",
+    "fr": "Mort de Rabindranath Tagore",
+    "de": "Rabindranath Tagore stirbt"
+   },
+   "text": {
+    "it": "Il poeta bengalese, primo non europeo a ricevere il Nobel per la letteratura, muore a Calcutta.",
+    "en": "The Bengali poet, the first non-European to receive the Nobel Prize in Literature, dies in Calcutta.",
+    "es": "El poeta bengalí, primer no europeo en recibir el Nobel de Literatura, muere en Calcuta.",
+    "fr": "Le poète bengali, premier non-Européen à recevoir le prix Nobel de littérature, meurt à Calcutta.",
+    "de": "Der bengalische Dichter, erster Nichteuropäer mit dem Literaturnobelpreis, stirbt in Kalkutta."
+   }
+  },
+  {
+   "year": 1884,
+   "md": "08-08",
+   "title": {
+    "it": "Nasce Sara Teasdale",
+    "en": "Sara Teasdale is born",
+    "es": "Nace Sara Teasdale",
+    "fr": "Naissance de Sara Teasdale",
+    "de": "Sara Teasdale wird geboren"
+   },
+   "text": {
+    "it": "La poetessa americana, Pulitzer 1918 con Love Songs, nasce a Saint Louis.",
+    "en": "The American poet, Pulitzer winner in 1918 for Love Songs, is born in St. Louis.",
+    "es": "La poeta estadounidense, premio Pulitzer 1918 por Love Songs, nace en San Luis.",
+    "fr": "La poétesse américaine, prix Pulitzer 1918 pour Love Songs, naît à Saint-Louis.",
+    "de": "Die amerikanische Dichterin, Pulitzer-Preisträgerin 1918 für Love Songs, wird in St. Louis geboren."
+   }
+  },
+  {
+   "year": 1631,
+   "md": "08-09",
+   "title": {
+    "it": "Nasce John Dryden",
+    "en": "John Dryden is born",
+    "es": "Nace John Dryden",
+    "fr": "Naissance de John Dryden",
+    "de": "John Dryden wird geboren"
+   },
+   "text": {
+    "it": "Il poeta e drammaturgo inglese, primo poeta laureato ufficiale, nasce ad Aldwincle.",
+    "en": "The English poet and playwright, the first official poet laureate, is born at Aldwincle.",
+    "es": "El poeta y dramaturgo inglés, primer poeta laureado oficial, nace en Aldwincle.",
+    "fr": "Le poète et dramaturge anglais, premier poète lauréat officiel, naît à Aldwincle.",
+    "de": "Der englische Dichter und Dramatiker, erster offizieller Poet Laureate, wird in Aldwincle geboren."
+   }
+  },
+  {
+   "year": 1914,
+   "md": "08-09",
+   "title": {
+    "it": "Nasce Tove Jansson",
+    "en": "Tove Jansson is born",
+    "es": "Nace Tove Jansson",
+    "fr": "Naissance de Tove Jansson",
+    "de": "Tove Jansson wird geboren"
+   },
+   "text": {
+    "it": "La scrittrice e illustratrice finlandese, creatrice dei Mumin, nasce a Helsinki.",
+    "en": "The Finnish writer and illustrator, creator of the Moomins, is born in Helsinki.",
+    "es": "La escritora e ilustradora finlandesa, creadora de los Mumin, nace en Helsinki.",
+    "fr": "L’écrivaine et illustratrice finlandaise, créatrice des Moumines, naît à Helsinki.",
+    "de": "Die finnische Schriftstellerin und Illustratorin, Schöpferin der Mumins, wird in Helsinki geboren."
+   }
+  },
+  {
+   "year": 1922,
+   "md": "08-09",
+   "title": {
+    "it": "Nasce Philip Larkin",
+    "en": "Philip Larkin is born",
+    "es": "Nace Philip Larkin",
+    "fr": "Naissance de Philip Larkin",
+    "de": "Philip Larkin wird geboren"
+   },
+   "text": {
+    "it": "Il poeta britannico, voce centrale del secondo Novecento e autore di The Whitsun Weddings, nasce a Coventry.",
+    "en": "The British poet, a central voice of the later 20th century and author of The Whitsun Weddings, is born in Coventry.",
+    "es": "El poeta británico, voz central de la segunda mitad del siglo XX y autor de The Whitsun Weddings, nace en Coventry.",
+    "fr": "Le poète britannique, voix centrale de la seconde moitié du XXe siècle et auteur de The Whitsun Weddings, naît à Coventry.",
+    "de": "Der britische Dichter, zentrale Stimme der zweiten Hälfte des 20. Jahrhunderts und Autor von The Whitsun Weddings, wird in Coventry geboren."
+   }
+  },
+  {
+   "year": 1637,
+   "md": "08-10",
+   "title": {
+    "it": "Naufragio di Edward King, nasce Lycidas",
+    "en": "Edward King drowns, inspiring Lycidas",
+    "es": "Naufraga Edward King e nace Lycidas",
+    "fr": "Naufrage d’Edward King, source de Lycidas",
+    "de": "Edward King ertrinkt, Anlass für Lycidas"
+   },
+   "text": {
+    "it": "La morte in mare dell’amico di Milton ispira l’elegia Lycidas, tra i vertici della poesia inglese.",
+    "en": "The death at sea of Milton’s friend inspires the elegy Lycidas, a peak of English poetry.",
+    "es": "La muerte en el mar del amigo de Milton inspira la elegía Lycidas, cumbre de la poesía inglesa.",
+    "fr": "La mort en mer de l’ami de Milton inspire l’élégie Lycidas, sommet de la poésie anglaise.",
+    "de": "Der Tod von Miltons Freund auf See inspiriert die Elegie Lycidas, einen Höhepunkt der englischen Dichtung."
+   }
+  },
+  {
+   "year": 1912,
+   "md": "08-10",
+   "title": {
+    "it": "Nasce Jorge Amado",
+    "en": "Jorge Amado is born",
+    "es": "Nace Jorge Amado",
+    "fr": "Naissance de Jorge Amado",
+    "de": "Jorge Amado wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore brasiliano, autore di Gabriella garofano e cannella, nasce a Itabuna.",
+    "en": "The Brazilian writer, author of Gabriela, Clove and Cinnamon, is born in Itabuna.",
+    "es": "El escritor brasileño, autor de Gabriela, clavo y canela, nace en Itabuna.",
+    "fr": "L’écrivain brésilien, auteur de Gabriela, girofle et cannelle, naît à Itabuna.",
+    "de": "Der brasilianische Schriftsteller, Autor von Gabriela wie Zimt und Nelken, wird in Itabuna geboren."
+   }
+  },
+  {
+   "year": 1892,
+   "md": "08-11",
+   "title": {
+    "it": "Nasce Hugh MacDiarmid",
+    "en": "Hugh MacDiarmid is born",
+    "es": "Nace Hugh MacDiarmid",
+    "fr": "Naissance d’Hugh MacDiarmid",
+    "de": "Hugh MacDiarmid wird geboren"
+   },
+   "text": {
+    "it": "Il poeta scozzese, protagonista della rinascita letteraria scozzese, nasce a Langholm.",
+    "en": "The Scottish poet, a leader of the Scottish literary renaissance, is born at Langholm.",
+    "es": "El poeta escocés, protagonista del renacimiento literario escocés, nace en Langholm.",
+    "fr": "Le poète écossais, figure de la renaissance littéraire écossaise, naît à Langholm.",
+    "de": "Der schottische Dichter, Protagonist der schottischen literarischen Erneuerung, wird in Langholm geboren."
+   }
+  },
+  {
+   "year": 1897,
+   "md": "08-11",
+   "title": {
+    "it": "Nasce Enid Blyton",
+    "en": "Enid Blyton is born",
+    "es": "Nace Enid Blyton",
+    "fr": "Naissance d’Enid Blyton",
+    "de": "Enid Blyton wird geboren"
+   },
+   "text": {
+    "it": "L’autrice britannica per ragazzi, creatrice di serie come I cinque, nasce a Londra.",
+    "en": "The British children’s author, creator of series such as The Famous Five, is born in London.",
+    "es": "La autora británica de libros infantiles, creadora de series como Los Cinco, nace en Londres.",
+    "fr": "L’autrice britannique pour la jeunesse, créatrice de séries comme Le Club des Cinq, naît à Londres.",
+    "de": "Die britische Kinderbuchautorin, Schöpferin von Reihen wie Fünf Freunde, wird in London geboren."
+   }
+  },
+  {
+   "year": 1921,
+   "md": "08-11",
+   "title": {
+    "it": "Nasce Alex Haley",
+    "en": "Alex Haley is born",
+    "es": "Nace Alex Haley",
+    "fr": "Naissance d’Alex Haley",
+    "de": "Alex Haley wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore americano, autore di Radici, saga familiare afroamericana, nasce a Ithaca, a New York.",
+    "en": "The American writer, author of Roots, an African American family saga, is born in Ithaca, New York.",
+    "es": "El escritor estadounidense, autor de Raíces, saga familiar afroamericana, nace en Ithaca, Nueva York.",
+    "fr": "L’écrivain américain, auteur de Racines, saga familiale afro-américaine, naît à Ithaca, dans l’État de New York.",
+    "de": "Der amerikanische Schriftsteller, Autor von Roots, einer afroamerikanischen Familiensaga, wird in Ithaca, New York, geboren."
+   }
+  },
+  {
+   "year": 1774,
+   "md": "08-12",
+   "title": {
+    "it": "Nasce Robert Southey",
+    "en": "Robert Southey is born",
+    "es": "Nace Robert Southey",
+    "fr": "Naissance de Robert Southey",
+    "de": "Robert Southey wird geboren"
+   },
+   "text": {
+    "it": "Il poeta inglese, poeta laureato dal 1813, nasce a Bristol.",
+    "en": "The English poet, poet laureate from 1813, is born in Bristol.",
+    "es": "El poeta inglés, poeta laureado desde 1813, nace en Bristol.",
+    "fr": "Le poète anglais, poète lauréat dès 1813, naît à Bristol.",
+    "de": "Der englische Dichter, seit 1813 Poet Laureate, wird in Bristol geboren."
+   }
+  },
+  {
+   "year": 1827,
+   "md": "08-12",
+   "title": {
+    "it": "Muore William Blake",
+    "en": "William Blake dies",
+    "es": "Muere William Blake",
+    "fr": "Mort de William Blake",
+    "de": "William Blake stirbt"
+   },
+   "text": {
+    "it": "Il poeta e incisore inglese, autore dei Canti dell’innocenza e dell’esperienza, muore a Londra.",
+    "en": "The English poet and engraver, author of Songs of Innocence and of Experience, dies in London.",
+    "es": "El poeta y grabador inglés, autor de Cantos de inocencia y de experiencia, muere en Londres.",
+    "fr": "Le poète et graveur anglais, auteur des Chants d’innocence et d’expérience, meurt à Londres.",
+    "de": "Der englische Dichter und Kupferstecher, Autor von Lieder der Unschuld und der Erfahrung, stirbt in London."
+   }
+  },
+  {
+   "year": 1955,
+   "md": "08-12",
+   "title": {
+    "it": "Muore Thomas Mann",
+    "en": "Thomas Mann dies",
+    "es": "Muere Thomas Mann",
+    "fr": "Mort de Thomas Mann",
+    "de": "Thomas Mann stirbt"
+   },
+   "text": {
+    "it": "Il romanziere tedesco, Nobel 1929, muore a Zurigo.",
+    "en": "The German novelist, Nobel laureate in 1929, dies in Zurich.",
+    "es": "El novelista alemán, premio Nobel 1929, muere en Zúrich.",
+    "fr": "Le romancier allemand, prix Nobel 1929, meurt à Zurich.",
+    "de": "Der deutsche Romanautor, Nobelpreisträger 1929, stirbt in Zürich."
+   }
+  },
+  {
+   "year": 1946,
+   "md": "08-13",
+   "title": {
+    "it": "Muore H.G. Wells",
+    "en": "H.G. Wells dies",
+    "es": "Muere H.G. Wells",
+    "fr": "Mort d’H.G. Wells",
+    "de": "H.G. Wells stirbt"
+   },
+   "text": {
+    "it": "Lo scrittore britannico, padre della fantascienza moderna e autore de La macchina del tempo, muore a Londra.",
+    "en": "The British writer, father of modern science fiction and author of The Time Machine, dies in London.",
+    "es": "El escritor británico, padre de la ciencia ficción moderna y autor de La máquina del tiempo, muere en Londres.",
+    "fr": "L’écrivain britannique, père de la science-fiction moderne et auteur de La Machine à explorer le temps, meurt à Londres.",
+    "de": "Der britische Schriftsteller, Vater der modernen Science-Fiction und Autor von Die Zeitmaschine, stirbt in London."
+   }
+  },
+  {
+   "year": 1802,
+   "md": "08-14",
+   "title": {
+    "it": "Nasce Letitia Elizabeth Landon",
+    "en": "Letitia Elizabeth Landon is born",
+    "es": "Nace Letitia Elizabeth Landon",
+    "fr": "Naissance de Letitia Elizabeth Landon",
+    "de": "Letitia Elizabeth Landon wird geboren"
+   },
+   "text": {
+    "it": "La poetessa inglese, nota con la sigla L.E.L., tra le autrici più popolari del Romanticismo, nasce a Londra.",
+    "en": "The English poet known as L.E.L., among the most popular authors of the Romantic age, is born in London.",
+    "es": "La poeta inglesa, conocida como L.E.L., una de las autoras más populares del Romanticismo, nace en Londres.",
+    "fr": "La poétesse anglaise connue sous les initiales L.E.L., parmi les autrices les plus populaires du romantisme, naît à Londres.",
+    "de": "Die englische Dichterin, als L.E.L. bekannt und eine der beliebtesten Autorinnen der Romantik, wird in London geboren."
+   }
+  },
+  {
+   "year": 1956,
+   "md": "08-14",
+   "title": {
+    "it": "Muore Bertolt Brecht",
+    "en": "Bertolt Brecht dies",
+    "es": "Muere Bertolt Brecht",
+    "fr": "Mort de Bertolt Brecht",
+    "de": "Bertolt Brecht stirbt"
+   },
+   "text": {
+    "it": "Il drammaturgo e poeta tedesco, autore di L’opera da tre soldi e Madre Courage, muore a Berlino Est.",
+    "en": "The German playwright and poet, author of The Threepenny Opera and Mother Courage, dies in East Berlin.",
+    "es": "El dramaturgo y poeta alemán, autor de La ópera de los tres centavos y Madre Coraje, muere en Berlín Este.",
+    "fr": "Le dramaturge et poète allemand, auteur de L’Opéra de quat’sous et de Mère Courage, meurt à Berlin-Est.",
+    "de": "Der deutsche Dramatiker und Dichter, Autor von Die Dreigroschenoper und Mutter Courage, stirbt in Ost-Berlin."
+   }
+  },
+  {
+   "year": 1771,
+   "md": "08-15",
+   "title": {
+    "it": "Nasce Walter Scott",
+    "en": "Walter Scott is born",
+    "es": "Nace Walter Scott",
+    "fr": "Naissance de Walter Scott",
+    "de": "Walter Scott wird geboren"
+   },
+   "text": {
+    "it": "Il romanziere e poeta scozzese, maestro del romanzo storico e autore di Ivanhoe, nasce a Edimburgo.",
+    "en": "The Scottish novelist and poet, master of the historical novel and author of Ivanhoe, is born in Edinburgh.",
+    "es": "El novelista y poeta escocés, maestro de la novela histórica y autor de Ivanhoe, nace en Edimburgo.",
+    "fr": "Le romancier et poète écossais, maître du roman historique et auteur d’Ivanhoé, naît à Édimbourg.",
+    "de": "Der schottische Romanautor und Dichter, Meister des historischen Romans und Autor von Ivanhoe, wird in Edinburgh geboren."
+   }
+  },
+  {
+   "year": 1858,
+   "md": "08-15",
+   "title": {
+    "it": "Nasce Edith Nesbit",
+    "en": "Edith Nesbit is born",
+    "es": "Nace Edith Nesbit",
+    "fr": "Naissance d’Edith Nesbit",
+    "de": "Edith Nesbit wird geboren"
+   },
+   "text": {
+    "it": "L’autrice britannica de I bambini della ferrovia, pioniera della letteratura per ragazzi, nasce a Londra.",
+    "en": "The British author of The Railway Children, a pioneer of modern children’s literature, is born in London.",
+    "es": "La autora británica de Los niños del ferrocarril, pionera de la literatura infantil moderna, nace en Londres.",
+    "fr": "L’autrice britannique des Enfants du chemin de fer, pionnière de la littérature de jeunesse moderne, naît à Londres.",
+    "de": "Die britische Autorin von Die Eisenbahnkinder, Pionierin der modernen Kinderliteratur, wird in London geboren."
+   }
+  },
+  {
+   "year": 1678,
+   "md": "08-16",
+   "title": {
+    "it": "Muore Andrew Marvell",
+    "en": "Andrew Marvell dies",
+    "es": "Muere Andrew Marvell",
+    "fr": "Mort d’Andrew Marvell",
+    "de": "Andrew Marvell stirbt"
+   },
+   "text": {
+    "it": "Il poeta metafisico inglese, autore di To His Coy Mistress, muore a Londra.",
+    "en": "The English metaphysical poet, author of To His Coy Mistress, dies in London.",
+    "es": "El poeta metafísico inglés, autor de A su tímida amada, muere en Londres.",
+    "fr": "Le poète métaphysique anglais, auteur de À sa Coquette, meurt à Londres.",
+    "de": "Der englische metaphysische Dichter, Autor von An seine spröde Geliebte, stirbt in London."
+   }
+  },
+  {
+   "year": 1888,
+   "md": "08-16",
+   "title": {
+    "it": "Nasce T.E. Lawrence",
+    "en": "T.E. Lawrence is born",
+    "es": "Nace T.E. Lawrence",
+    "fr": "Naissance de T.E. Lawrence",
+    "de": "T.E. Lawrence wird geboren"
+   },
+   "text": {
+    "it": "Lawrence d’Arabia, autore di I sette pilastri della saggezza, nasce a Tremadog, in Galles.",
+    "en": "Lawrence of Arabia, author of Seven Pillars of Wisdom, is born at Tremadog, Wales.",
+    "es": "Lawrence de Arabia, autor de Los siete pilares de la sabiduría, nace en Tremadog, Gales.",
+    "fr": "Lawrence d’Arabie, auteur des Sept Piliers de la sagesse, naît à Tremadog, au pays de Galles.",
+    "de": "Lawrence von Arabien, Autor von Die sieben Säulen der Weisheit, wird in Tremadog in Wales geboren."
+   }
+  },
+  {
+   "year": 1920,
+   "md": "08-16",
+   "title": {
+    "it": "Nasce Charles Bukowski",
+    "en": "Charles Bukowski is born",
+    "es": "Nace Charles Bukowski",
+    "fr": "Naissance de Charles Bukowski",
+    "de": "Charles Bukowski wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore e poeta americano di origine tedesca, cantore dei margini di Los Angeles, nasce ad Andernach, in Germania.",
+    "en": "The German-born American writer and poet, chronicler of Los Angeles’s margins, is born at Andernach, Germany.",
+    "es": "El escritor y poeta estadounidense de origen alemán, cronista de los márgenes de Los Ángeles, nace en Andernach, Alemania.",
+    "fr": "L’écrivain et poète américain d’origine allemande, chroniqueur des marges de Los Angeles, naît à Andernach, en Allemagne.",
+    "de": "Der in Deutschland geborene amerikanische Schriftsteller und Dichter, Chronist der Ränder von Los Angeles, wird in Andernach geboren."
+   }
+  },
+  {
+   "year": 1930,
+   "md": "08-17",
+   "title": {
+    "it": "Nasce Ted Hughes",
+    "en": "Ted Hughes is born",
+    "es": "Nace Ted Hughes",
+    "fr": "Naissance de Ted Hughes",
+    "de": "Ted Hughes wird geboren"
+   },
+   "text": {
+    "it": "Il poeta britannico, poeta laureato dal 1984 al 1998, nasce a Mytholmroyd.",
+    "en": "The British poet, poet laureate from 1984 to 1998, is born at Mytholmroyd.",
+    "es": "El poeta británico, poeta laureado de 1984 a 1998, nace en Mytholmroyd.",
+    "fr": "Le poète britannique, poète lauréat de 1984 à 1998, naît à Mytholmroyd.",
+    "de": "Der britische Dichter, von 1984 bis 1998 Poet Laureate, wird in Mytholmroyd geboren."
+   }
+  },
+  {
+   "year": 1935,
+   "md": "08-17",
+   "title": {
+    "it": "Muore Charlotte Perkins Gilman",
+    "en": "Charlotte Perkins Gilman dies",
+    "es": "Muere Charlotte Perkins Gilman",
+    "fr": "Mort de Charlotte Perkins Gilman",
+    "de": "Charlotte Perkins Gilman stirbt"
+   },
+   "text": {
+    "it": "La scrittrice femminista americana, autrice di La carta da parati gialla, muore a Pasadena.",
+    "en": "The American feminist writer, author of The Yellow Wallpaper, dies in Pasadena.",
+    "es": "La escritora feminista estadounidense, autora de El papel pintado amarillo, muere en Pasadena.",
+    "fr": "L’écrivaine féministe américaine, autrice du Papier peint jaune, meurt à Pasadena.",
+    "de": "Die amerikanische Feministin und Schriftstellerin, Autorin von Die gelbe Tapete, stirbt in Pasadena."
+   }
+  },
+  {
+   "year": 1973,
+   "md": "08-17",
+   "title": {
+    "it": "Muore Conrad Aiken",
+    "en": "Conrad Aiken dies",
+    "es": "Muere Conrad Aiken",
+    "fr": "Mort de Conrad Aiken",
+    "de": "Conrad Aiken stirbt"
+   },
+   "text": {
+    "it": "Il poeta e narratore americano, Pulitzer 1930, muore a Savannah.",
+    "en": "The American poet and novelist, Pulitzer winner in 1930, dies in Savannah.",
+    "es": "El poeta y narrador estadounidense, premio Pulitzer 1930, muere en Savannah.",
+    "fr": "Le poète et romancier américain, prix Pulitzer 1930, meurt à Savannah.",
+    "de": "Der amerikanische Dichter und Erzähler, Pulitzer-Preisträger 1930, stirbt in Savannah."
+   }
+  },
+  {
+   "year": 1662,
+   "md": "08-19",
+   "title": {
+    "it": "Muore Blaise Pascal",
+    "en": "Blaise Pascal dies",
+    "es": "Muere Blaise Pascal",
+    "fr": "Mort de Blaise Pascal",
+    "de": "Blaise Pascal stirbt"
+   },
+   "text": {
+    "it": "Il filosofo e scrittore francese, autore dei Pensieri e delle Provinciali, muore a Parigi.",
+    "en": "The French philosopher and writer, author of the Pensées and the Provincial Letters, dies in Paris.",
+    "es": "El filósofo y escritor francés, autor de los Pensamientos y las Provinciales, muere en París.",
+    "fr": "Le philosophe et écrivain français, auteur des Pensées et des Provinciales, meurt à Paris.",
+    "de": "Der französische Philosoph und Schriftsteller, Autor der Pensées und der Provinciales, stirbt in Paris."
+   }
+  },
+  {
+   "year": 1902,
+   "md": "08-19",
+   "title": {
+    "it": "Nasce Ogden Nash",
+    "en": "Ogden Nash is born",
+    "es": "Nace Ogden Nash",
+    "fr": "Naissance d’Ogden Nash",
+    "de": "Ogden Nash wird geboren"
+   },
+   "text": {
+    "it": "Il poeta umoristico americano, famoso per le rime stravaganti, nasce a Rye, a New York.",
+    "en": "The American humorous poet, famous for his quirky rhymes, is born in Rye, New York.",
+    "es": "El poeta humorístico estadounidense, famoso por sus rimas extravagantes, nace en Rye, Nueva York.",
+    "fr": "Le poète humoriste américain, célèbre pour ses rimes extravagantes, naît à Rye, dans l’État de New York.",
+    "de": "Der amerikanische Humorlyriker, berühmt für skurrile Reime, wird in Rye, New York, geboren."
+   }
+  },
+  {
+   "year": 1890,
+   "md": "08-20",
+   "title": {
+    "it": "Nasce H.P. Lovecraft",
+    "en": "H.P. Lovecraft is born",
+    "es": "Nace H.P. Lovecraft",
+    "fr": "Naissance d’H.P. Lovecraft",
+    "de": "H.P. Lovecraft wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore americano di horror cosmico, creatore del ciclo di Cthulhu, nasce a Providence.",
+    "en": "The American writer of cosmic horror, creator of the Cthulhu Mythos, is born in Providence.",
+    "es": "El escritor estadounidense de horror cósmico, creador del ciclo de Cthulhu, nace en Providence.",
+    "fr": "L’écrivain américain d’horreur cosmique, créateur du cycle de Cthulhu, naît à Providence.",
+    "de": "Der amerikanische Autor kosmischen Horrors, Schöpfer des Cthulhu-Mythos, wird in Providence geboren."
+   }
+  },
+  {
+   "year": 1893,
+   "md": "08-22",
+   "title": {
+    "it": "Nasce Dorothy Parker",
+    "en": "Dorothy Parker is born",
+    "es": "Nace Dorothy Parker",
+    "fr": "Naissance de Dorothy Parker",
+    "de": "Dorothy Parker wird geboren"
+   },
+   "text": {
+    "it": "La scrittrice e umorista americana, tra le anime dell’Algonquin Round Table, nasce a Long Branch, nel New Jersey.",
+    "en": "The American writer and wit, a star of the Algonquin Round Table, is born at Long Branch, New Jersey.",
+    "es": "La escritora y humorista estadounidense, una de las almas de la Algonquin Round Table, nace en Long Branch, Nueva Jersey.",
+    "fr": "L’écrivaine et humoriste américaine, âme de l’Algonquin Round Table, naît à Long Branch, dans le New Jersey.",
+    "de": "Die amerikanische Schriftstellerin und Humoristin, Seele der Algonquin Round Table, wird in Long Branch, New Jersey, geboren."
+   }
+  },
+  {
+   "year": 1920,
+   "md": "08-22",
+   "title": {
+    "it": "Nasce Ray Bradbury",
+    "en": "Ray Bradbury is born",
+    "es": "Nace Ray Bradbury",
+    "fr": "Naissance de Ray Bradbury",
+    "de": "Ray Bradbury wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore americano, autore di Fahrenheit 451 e Cronache marziane, nasce a Waukegan, in Illinois.",
+    "en": "The American writer, author of Fahrenheit 451 and The Martian Chronicles, is born in Waukegan, Illinois.",
+    "es": "El escritor estadounidense, autor de Fahrenheit 451 y Crónicas marcianas, nace en Waukegan, Illinois.",
+    "fr": "L’écrivain américain, auteur de Fahrenheit 451 et des Chroniques martiennes, naît à Waukegan, dans l’Illinois.",
+    "de": "Der amerikanische Schriftsteller, Autor von Fahrenheit 451 und Die Mars-Chroniken, wird in Waukegan, Illinois, geboren."
+   }
+  },
+  {
+   "year": 1849,
+   "md": "08-23",
+   "title": {
+    "it": "Nasce William Ernest Henley",
+    "en": "William Ernest Henley is born",
+    "es": "Nace William Ernest Henley",
+    "fr": "Naissance de William Ernest Henley",
+    "de": "William Ernest Henley wird geboren"
+   },
+   "text": {
+    "it": "Il poeta inglese, autore di Invictus, nasce a Gloucester.",
+    "en": "The English poet, author of Invictus, is born in Gloucester.",
+    "es": "El poeta inglés, autor de Invictus, nace en Gloucester.",
+    "fr": "Le poète anglais, auteur d’Invictus, naît à Gloucester.",
+    "de": "Der englische Dichter, Autor von Invictus, wird in Gloucester geboren."
+   }
+  },
+  {
+   "year": 1868,
+   "md": "08-23",
+   "title": {
+    "it": "Nasce Edgar Lee Masters",
+    "en": "Edgar Lee Masters is born",
+    "es": "Nace Edgar Lee Masters",
+    "fr": "Naissance d’Edgar Lee Masters",
+    "de": "Edgar Lee Masters wird geboren"
+   },
+   "text": {
+    "it": "Il poeta americano, autore di Antologia di Spoon River, nasce a Garnett, nel Kansas.",
+    "en": "The American poet, author of Spoon River Anthology, is born at Garnett, Kansas.",
+    "es": "El poeta estadounidense, autor de Antología de Spoon River, nace en Garnett, Kansas.",
+    "fr": "Le poète américain, auteur de L’Anthologie de Spoon River, naît à Garnett, au Kansas.",
+    "de": "Der amerikanische Dichter, Autor der Spoon River Anthology, wird in Garnett, Kansas, geboren."
+   }
+  },
+  {
+   "year": 1899,
+   "md": "08-24",
+   "title": {
+    "it": "Nasce Jorge Luis Borges",
+    "en": "Jorge Luis Borges is born",
+    "es": "Nace Jorge Luis Borges",
+    "fr": "Naissance de Jorge Luis Borges",
+    "de": "Jorge Luis Borges wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore e poeta argentino, autore di Finzioni e L’Aleph, nasce a Buenos Aires.",
+    "en": "The Argentine writer and poet, author of Ficciones and The Aleph, is born in Buenos Aires.",
+    "es": "El escritor y poeta argentino, autor de Ficciones y El Aleph, nace en Buenos Aires.",
+    "fr": "L’écrivain et poète argentin, auteur de Fictions et de L’Aleph, naît à Buenos Aires.",
+    "de": "Der argentinische Schriftsteller und Dichter, Autor von Fiktionen und Das Aleph, wird in Buenos Aires geboren."
+   }
+  },
+  {
+   "year": 1977,
+   "md": "08-24",
+   "title": {
+    "it": "Nasce John Green",
+    "en": "John Green is born",
+    "es": "Nace John Green",
+    "fr": "Naissance de John Green",
+    "de": "John Green wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore americano di romanzi per giovani adulti, autore di Colpa delle stelle, nasce a Indianapolis.",
+    "en": "The American young-adult novelist, author of The Fault in Our Stars, is born in Indianapolis.",
+    "es": "El escritor estadounidense de novelas juveniles, autor de Bajo la misma estrella, nace en Indianápolis.",
+    "fr": "L’écrivain américain de romans pour jeunes adultes, auteur de Nos étoiles contraires, naît à Indianapolis.",
+    "de": "Der amerikanische Jugendromanautor, Autor von Das Schicksal ist ein mieser Verräter, wird in Indianapolis geboren."
+   }
+  },
+  {
+   "year": 1836,
+   "md": "08-25",
+   "title": {
+    "it": "Nasce Bret Harte",
+    "en": "Bret Harte is born",
+    "es": "Nace Bret Harte",
+    "fr": "Naissance de Bret Harte",
+    "de": "Bret Harte wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore americano dei racconti della corsa all’oro in California nasce ad Albany, a New York.",
+    "en": "The American writer of California Gold Rush stories is born in Albany, New York.",
+    "es": "El escritor estadounidense de relatos de la fiebre del oro en California nace en Albany, Nueva York.",
+    "fr": "L’écrivain américain des récits de la ruée vers l’or en Californie naît à Albany, dans l’État de New York.",
+    "de": "Der amerikanische Autor der kalifornischen Goldrausch-Erzählungen wird in Albany, New York, geboren."
+   }
+  },
+  {
+   "year": 1875,
+   "md": "08-26",
+   "title": {
+    "it": "Nasce John Buchan",
+    "en": "John Buchan is born",
+    "es": "Nace John Buchan",
+    "fr": "Naissance de John Buchan",
+    "de": "John Buchan wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore scozzese, autore del thriller I trentanove scalini, nasce a Perth.",
+    "en": "The Scottish writer, author of the thriller The Thirty-Nine Steps, is born in Perth.",
+    "es": "El escritor escocés, autor del thriller Los treinta y nueve escalones, nace en Perth.",
+    "fr": "L’écrivain écossais, auteur du thriller Les Trente-neuf Marches, naît à Perth.",
+    "de": "Der schottische Schriftsteller, Autor des Thrillers Die neununddreißig Stufen, wird in Perth geboren."
+   }
+  },
+  {
+   "year": 1904,
+   "md": "08-26",
+   "title": {
+    "it": "Nasce Christopher Isherwood",
+    "en": "Christopher Isherwood is born",
+    "es": "Nace Christopher Isherwood",
+    "fr": "Naissance de Christopher Isherwood",
+    "de": "Christopher Isherwood wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore britannico naturalizzato americano, autore di Addio a Berlino, nasce nel Cheshire.",
+    "en": "The British-born American writer, author of Goodbye to Berlin, is born in Cheshire.",
+    "es": "El escritor británico nacionalizado estadounidense, autor de Adiós a Berlín, nace en Cheshire.",
+    "fr": "L’écrivain britannique naturalisé américain, auteur d’Adieu à Berlin, naît dans le Cheshire.",
+    "de": "Der britisch-amerikanische Schriftsteller, Autor von Goodbye to Berlin, wird in Cheshire geboren."
+   }
+  },
+  {
+   "year": 1914,
+   "md": "08-26",
+   "title": {
+    "it": "Nasce Julio Cortázar",
+    "en": "Julio Cortázar is born",
+    "es": "Nace Julio Cortázar",
+    "fr": "Naissance de Julio Cortázar",
+    "de": "Julio Cortázar wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore argentino, autore di Il gioco del mondo, nasce a Bruxelles.",
+    "en": "The Argentine writer, author of Hopscotch, is born in Brussels.",
+    "es": "El escritor argentino, autor de Rayuela, nace en Bruselas.",
+    "fr": "L’écrivain argentin, auteur de Marelle, naît à Bruxelles.",
+    "de": "Der argentinische Schriftsteller, Autor von Rayuela, wird in Brüssel geboren."
+   }
+  },
+  {
+   "year": 1748,
+   "md": "08-27",
+   "title": {
+    "it": "Muore James Thomson",
+    "en": "James Thomson dies",
+    "es": "Muere James Thomson",
+    "fr": "Mort de James Thomson",
+    "de": "James Thomson stirbt"
+   },
+   "text": {
+    "it": "Il poeta scozzese, autore di Le stagioni, muore a Richmond.",
+    "en": "The Scottish poet, author of The Seasons, dies at Richmond.",
+    "es": "El poeta escocés, autor de Las estaciones, muere en Richmond.",
+    "fr": "Le poète écossais, auteur des Saisons, meurt à Richmond.",
+    "de": "Der schottische Dichter, Autor von Die Jahreszeiten, stirbt in Richmond."
+   }
+  },
+  {
+   "year": 1871,
+   "md": "08-27",
+   "title": {
+    "it": "Nasce Theodore Dreiser",
+    "en": "Theodore Dreiser is born",
+    "es": "Nace Theodore Dreiser",
+    "fr": "Naissance de Theodore Dreiser",
+    "de": "Theodore Dreiser wird geboren"
+   },
+   "text": {
+    "it": "Il romanziere americano del naturalismo, autore di Una tragedia americana, nasce a Terre Haute, nell’Indiana.",
+    "en": "The American naturalist novelist, author of An American Tragedy, is born in Terre Haute, Indiana.",
+    "es": "El novelista naturalista estadounidense, autor de Una tragedia americana, nace en Terre Haute, Indiana.",
+    "fr": "Le romancier naturaliste américain, auteur d’Une tragédie américaine, naît à Terre Haute, dans l’Indiana.",
+    "de": "Der amerikanische Naturalist, Autor von Eine amerikanische Tragödie, wird in Terre Haute, Indiana, geboren."
+   }
+  },
+  {
+   "year": 1749,
+   "md": "08-28",
+   "title": {
+    "it": "Nasce Johann Wolfgang von Goethe",
+    "en": "Johann Wolfgang von Goethe is born",
+    "es": "Nace Johann Wolfgang von Goethe",
+    "fr": "Naissance de Johann Wolfgang von Goethe",
+    "de": "Johann Wolfgang von Goethe wird geboren"
+   },
+   "text": {
+    "it": "Il poeta e scrittore tedesco, autore del Faust e de I dolori del giovane Werther, nasce a Francoforte.",
+    "en": "The German poet and writer, author of Faust and The Sorrows of Young Werther, is born in Frankfurt.",
+    "es": "El poeta y escritor alemán, autor de Fausto y Las penas del joven Werther, nace en Fráncfort.",
+    "fr": "Le poète et écrivain allemand, auteur de Faust et des Souffrances du jeune Werther, naît à Francfort.",
+    "de": "Der deutsche Dichter und Schriftsteller, Autor von Faust und Die Leiden des jungen Werthers, wird in Frankfurt geboren."
+   }
+  },
+  {
+   "year": 1906,
+   "md": "08-28",
+   "title": {
+    "it": "Nasce John Betjeman",
+    "en": "John Betjeman is born",
+    "es": "Nace John Betjeman",
+    "fr": "Naissance de John Betjeman",
+    "de": "John Betjeman wird geboren"
+   },
+   "text": {
+    "it": "Il poeta britannico, poeta laureato dal 1972, nasce a Londra.",
+    "en": "The British poet, poet laureate from 1972, is born in London.",
+    "es": "El poeta británico, poeta laureado desde 1972, nace en Londres.",
+    "fr": "Le poète britannique, poète lauréat dès 1972, naît à Londres.",
+    "de": "Der britische Dichter, seit 1972 Poet Laureate, wird in London geboren."
+   }
+  },
+  {
+   "year": 1952,
+   "md": "08-28",
+   "title": {
+    "it": "Nasce Rita Dove",
+    "en": "Rita Dove is born",
+    "es": "Nace Rita Dove",
+    "fr": "Naissance de Rita Dove",
+    "de": "Rita Dove wird geboren"
+   },
+   "text": {
+    "it": "La poetessa americana, Pulitzer 1987 con Thomas and Beulah, nasce ad Akron, nell’Ohio.",
+    "en": "The American poet, Pulitzer winner in 1987 for Thomas and Beulah, is born in Akron, Ohio.",
+    "es": "La poeta estadounidense, premio Pulitzer 1987 por Thomas and Beulah, nace en Akron, Ohio.",
+    "fr": "La poétesse américaine, prix Pulitzer 1987 pour Thomas and Beulah, naît à Akron, dans l’Ohio.",
+    "de": "Die amerikanische Dichterin, Pulitzer-Preisträgerin 1987 für Thomas and Beulah, wird in Akron, Ohio, geboren."
+   }
+  },
+  {
+   "year": 1809,
+   "md": "08-29",
+   "title": {
+    "it": "Nasce Oliver Wendell Holmes",
+    "en": "Oliver Wendell Holmes is born",
+    "es": "Nace Oliver Wendell Holmes",
+    "fr": "Naissance d’Oliver Wendell Holmes",
+    "de": "Oliver Wendell Holmes wird geboren"
+   },
+   "text": {
+    "it": "Il medico, poeta e saggista americano, tra i Fireside Poets, nasce a Cambridge, nel Massachusetts.",
+    "en": "The American physician, poet and essayist, one of the Fireside Poets, is born in Cambridge, Massachusetts.",
+    "es": "El médico, poeta y ensayista estadounidense, uno de los Fireside Poets, nace en Cambridge, Massachusetts.",
+    "fr": "Le médecin, poète et essayiste américain, l’un des Fireside Poets, naît à Cambridge, dans le Massachusetts.",
+    "de": "Der amerikanische Arzt, Dichter und Essayist, einer der Fireside Poets, wird in Cambridge, Massachusetts, geboren."
+   }
+  },
+  {
+   "year": 1862,
+   "md": "08-29",
+   "title": {
+    "it": "Nasce Maurice Maeterlinck",
+    "en": "Maurice Maeterlinck is born",
+    "es": "Nace Maurice Maeterlinck",
+    "fr": "Naissance de Maurice Maeterlinck",
+    "de": "Maurice Maeterlinck wird geboren"
+   },
+   "text": {
+    "it": "Il drammaturgo belga, Nobel 1911 e autore de L’uccellino azzurro, nasce a Gand.",
+    "en": "The Belgian playwright, Nobel laureate in 1911 and author of The Blue Bird, is born in Ghent.",
+    "es": "El dramaturgo belga, premio Nobel 1911 y autor de El pájaro azul, nace en Gante.",
+    "fr": "Le dramaturge belge, prix Nobel 1911 et auteur de L’Oiseau bleu, naît à Gand.",
+    "de": "Der belgische Dramatiker, Nobelpreisträger 1911 und Autor von Der blaue Vogel, wird in Gent geboren."
+   }
+  },
+  {
+   "year": 1797,
+   "md": "08-30",
+   "title": {
+    "it": "Nasce Mary Shelley",
+    "en": "Mary Shelley is born",
+    "es": "Nace Mary Shelley",
+    "fr": "Naissance de Mary Shelley",
+    "de": "Mary Shelley wird geboren"
+   },
+   "text": {
+    "it": "L’autrice di Frankenstein nasce a Londra.",
+    "en": "The author of Frankenstein is born in London.",
+    "es": "La autora de Frankenstein nace en Londres.",
+    "fr": "L’autrice de Frankenstein naît à Londres.",
+    "de": "Die Autorin von Frankenstein wird in London geboren."
+   }
+  },
+  {
+   "year": 1877,
+   "md": "08-30",
+   "title": {
+    "it": "Muore Toru Dutt",
+    "en": "Toru Dutt dies",
+    "es": "Muere Toru Dutt",
+    "fr": "Mort de Toru Dutt",
+    "de": "Toru Dutt stirbt"
+   },
+   "text": {
+    "it": "La poetessa indiana, che scrisse in inglese e francese, muore a Calcutta a soli 21 anni.",
+    "en": "The Indian poet, who wrote in English and French, dies in Calcutta aged just 21.",
+    "es": "La poeta india, que escribió en inglés y francés, muere en Calcuta con solo 21 años.",
+    "fr": "La poétesse indienne, qui écrivit en anglais et en français, meurt à Calcutta à seulement 21 ans.",
+    "de": "Die indische Dichterin, die auf Englisch und Französisch schrieb, stirbt mit nur 21 Jahren in Kalkutta."
+   }
+  },
+  {
+   "year": 1688,
+   "md": "08-31",
+   "title": {
+    "it": "Muore John Bunyan",
+    "en": "John Bunyan dies",
+    "es": "Muere John Bunyan",
+    "fr": "Mort de John Bunyan",
+    "de": "John Bunyan stirbt"
+   },
+   "text": {
+    "it": "Lo scrittore e predicatore inglese, autore de Il pellegrinaggio del cristiano, muore a Londra.",
+    "en": "The English writer and preacher, author of The Pilgrim’s Progress, dies in London.",
+    "es": "El escritor y predicador inglés, autor de El progreso del peregrino, muere en Londres.",
+    "fr": "L’écrivain et prédicateur anglais, auteur du Voyage du pèlerin, meurt à Londres.",
+    "de": "Der englische Schriftsteller und Prediger, Autor von Die Pilgerreise, stirbt in London."
+   }
+  },
+  {
+   "year": 1867,
+   "md": "08-31",
+   "title": {
+    "it": "Muore Charles Baudelaire",
+    "en": "Charles Baudelaire dies",
+    "es": "Muere Charles Baudelaire",
+    "fr": "Mort de Charles Baudelaire",
+    "de": "Charles Baudelaire stirbt"
+   },
+   "text": {
+    "it": "Il poeta francese, autore de I fiori del male, muore a Parigi.",
+    "en": "The French poet, author of The Flowers of Evil, dies in Paris.",
+    "es": "El poeta francés, autor de Las flores del mal, muere en París.",
+    "fr": "Le poète français, auteur des Fleurs du mal, meurt à Paris.",
+    "de": "Der französische Dichter, Autor von Die Blumen des Bösen, stirbt in Paris."
+   }
+  },
+  {
+   "year": 1919,
+   "md": "08-31",
+   "title": {
+    "it": "Nasce Amrita Pritam",
+    "en": "Amrita Pritam is born",
+    "es": "Nace Amrita Pritam",
+    "fr": "Naissance d’Amrita Pritam",
+    "de": "Amrita Pritam wird geboren"
+   },
+   "text": {
+    "it": "La poetessa e romanziera indiana che scrisse in punjabi, voce dell’Asia meridionale, nasce a Gujranwala.",
+    "en": "The Indian poet and novelist who wrote in Punjabi, a voice of South Asia, is born in Gujranwala.",
+    "es": "La poeta y novelista india que escribió en punyabí, voz del sur de Asia, nace en Gujranwala.",
+    "fr": "La poétesse et romancière indienne qui écrivit en pendjabi, voix de l’Asie du Sud, naît à Gujranwala.",
+    "de": "Die indische Dichterin und Romanautorin, die auf Punjabi schrieb und eine Stimme Südasiens war, wird in Gujranwala geboren."
+   }
+  },
+  {
+   "year": 1773,
+   "md": "09-01",
+   "title": {
+    "it": "Esce il libro di Phillis Wheatley",
+    "en": "Phillis Wheatley’s book is published",
+    "es": "Se publica el libro de Phillis Wheatley",
+    "fr": "Parution du recueil de Phillis Wheatley",
+    "de": "Phillis Wheatleys Buch erscheint"
+   },
+   "text": {
+    "it": "A Londra esce Poems on Various Subjects, Religious and Moral, primo libro di poesie di un’autrice afroamericana.",
+    "en": "In London appears Poems on Various Subjects, Religious and Moral, the first poetry book by an African American woman.",
+    "es": "En Londres sale Poems on Various Subjects, Religious and Moral, el primer libro de poemas de una autora afroamericana.",
+    "fr": "À Londres paraît Poems on Various Subjects, Religious and Moral, premier recueil de poèmes d’une autrice afro-américaine.",
+    "de": "In London erscheint Poems on Various Subjects, Religious and Moral, der erste Gedichtband einer afroamerikanischen Autorin."
+   }
+  },
+  {
+   "year": 1875,
+   "md": "09-01",
+   "title": {
+    "it": "Nasce Edgar Rice Burroughs",
+    "en": "Edgar Rice Burroughs is born",
+    "es": "Nace Edgar Rice Burroughs",
+    "fr": "Naissance d’Edgar Rice Burroughs",
+    "de": "Edgar Rice Burroughs wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore americano, creatore di Tarzan e di John Carter, nasce a Chicago.",
+    "en": "The American writer, creator of Tarzan and John Carter, is born in Chicago.",
+    "es": "El escritor estadounidense, creador de Tarzán y John Carter, nace en Chicago.",
+    "fr": "L’écrivain américain, créateur de Tarzan et de John Carter, naît à Chicago.",
+    "de": "Der amerikanische Schriftsteller, Schöpfer von Tarzan und John Carter, wird in Chicago geboren."
+   }
+  },
+  {
+   "year": 1894,
+   "md": "09-02",
+   "title": {
+    "it": "Nasce Joseph Roth",
+    "en": "Joseph Roth is born",
+    "es": "Nace Joseph Roth",
+    "fr": "Naissance de Joseph Roth",
+    "de": "Joseph Roth wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore austriaco, autore di La marcia di Radetzky e Giobbe, nasce a Brody.",
+    "en": "The Austrian writer, author of The Radetzky March and Job, is born in Brody.",
+    "es": "El escritor austriaco, autor de La marcha de Radetzky y Job, nace en Brody.",
+    "fr": "L’écrivain autrichien, auteur de La Marche de Radetzky et de Job, naît à Brody.",
+    "de": "Der österreichische Schriftsteller, Autor von Radetzkymarsch und Hiob, wird in Brody geboren."
+   }
+  },
+  {
+   "year": 1973,
+   "md": "09-02",
+   "title": {
+    "it": "Muore J.R.R. Tolkien",
+    "en": "J.R.R. Tolkien dies",
+    "es": "Muere J.R.R. Tolkien",
+    "fr": "Mort de J.R.R. Tolkien",
+    "de": "J.R.R. Tolkien stirbt"
+   },
+   "text": {
+    "it": "L’autore de Lo Hobbit e Il Signore degli Anelli muore a Bournemouth.",
+    "en": "The author of The Hobbit and The Lord of the Rings dies in Bournemouth.",
+    "es": "El autor de El hobbit y El Señor de los Anillos muere en Bournemouth.",
+    "fr": "L’auteur du Hobbit et du Seigneur des anneaux meurt à Bournemouth.",
+    "de": "Der Autor von Der Hobbit und Der Herr der Ringe stirbt in Bournemouth."
+   }
+  },
+  {
+   "year": 1592,
+   "md": "09-03",
+   "title": {
+    "it": "Muore Robert Greene",
+    "en": "Robert Greene dies",
+    "es": "Muere Robert Greene",
+    "fr": "Mort de Robert Greene",
+    "de": "Robert Greene stirbt"
+   },
+   "text": {
+    "it": "Il drammaturgo e pamphlettista inglese dell’età elisabettiana, tra i primi a nominare Shakespeare, muore a Londra.",
+    "en": "The Elizabethan English playwright and pamphleteer, among the first to mention Shakespeare, dies in London.",
+    "es": "El dramaturgo y panfletista inglés de la era isabelina, de los primeros en mencionar a Shakespeare, muere en Londres.",
+    "fr": "Le dramaturge et pamphlétaire anglais de l’époque élisabéthaine, l’un des premiers à mentionner Shakespeare, meurt à Londres.",
+    "de": "Der elisabethanische Dramatiker und Pamphletist, einer der Ersten, die Shakespeare erwähnen, stirbt in London."
+   }
+  },
+  {
+   "year": 1802,
+   "md": "09-03",
+   "title": {
+    "it": "Wordsworth e il ponte di Westminster",
+    "en": "Wordsworth on Westminster Bridge",
+    "es": "Wordsworth en el puente de Westminster",
+    "fr": "Wordsworth sur le pont de Westminster",
+    "de": "Wordsworth auf der Westminster Bridge"
+   },
+   "text": {
+    "it": "Dalla carrozza, all’alba, il poeta guarda Londra dal ponte: ne nascerà il sonetto Composed upon Westminster Bridge.",
+    "en": "From a coach at dawn, the poet looks at London from the bridge: the sonnet Composed upon Westminster Bridge will follow.",
+    "es": "Desde un carruaje, al amanecer, el poeta contempla Londres desde el puente: nacerá el soneto Composed upon Westminster Bridge.",
+    "fr": "Depuis une voiture, à l’aube, le poète contemple Londres du haut du pont : naîtra le sonnet Composed upon Westminster Bridge.",
+    "de": "Aus der Kutsche betrachtet der Dichter im Morgengrauen London von der Brücke; daraus entsteht das Sonett Composed upon Westminster Bridge."
+   }
+  },
+  {
+   "year": 1962,
+   "md": "09-03",
+   "title": {
+    "it": "Muore E.E. Cummings",
+    "en": "E.E. Cummings dies",
+    "es": "Muere E.E. Cummings",
+    "fr": "Mort d’E.E. Cummings",
+    "de": "E.E. Cummings stirbt"
+   },
+   "text": {
+    "it": "Il poeta americano, famoso per la punteggiatura e la tipografia sperimentali, muore a North Conway, nel New Hampshire.",
+    "en": "The American poet, famed for experimental punctuation and typography, dies at North Conway, New Hampshire.",
+    "es": "El poeta estadounidense, famoso por su puntuación y tipografía experimentales, muere en North Conway, Nuevo Hampshire.",
+    "fr": "Le poète américain, célèbre pour sa ponctuation et sa typographie expérimentales, meurt à North Conway, dans le New Hampshire.",
+    "de": "Der amerikanische Dichter, berühmt für experimentelle Zeichensetzung und Typografie, stirbt in North Conway, New Hampshire."
+   }
+  },
+  {
+   "year": 1768,
+   "md": "09-04",
+   "title": {
+    "it": "Nasce François-René de Chateaubriand",
+    "en": "François-René de Chateaubriand is born",
+    "es": "Nace François-René de Chateaubriand",
+    "fr": "Naissance de François-René de Chateaubriand",
+    "de": "François-René de Chateaubriand wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore francese, pioniere del Romanticismo e autore di Memorie d’oltretomba, nasce a Saint-Malo.",
+    "en": "The French writer, a pioneer of Romanticism and author of Memoirs from Beyond the Grave, is born in Saint-Malo.",
+    "es": "El escritor francés, pionero del Romanticismo y autor de Memorias de ultratumba, nace en Saint-Malo.",
+    "fr": "L’écrivain français, pionnier du romantisme et auteur des Mémoires d’outre-tombe, naît à Saint-Malo.",
+    "de": "Der französische Schriftsteller, Pionier der Romantik und Autor der Erinnerungen von jenseits des Grabes, wird in Saint-Malo geboren."
+   }
+  },
+  {
+   "year": 1908,
+   "md": "09-04",
+   "title": {
+    "it": "Nasce Richard Wright",
+    "en": "Richard Wright is born",
+    "es": "Nace Richard Wright",
+    "fr": "Naissance de Richard Wright",
+    "de": "Richard Wright wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore afroamericano, autore di Paura (Native Son) e Black Boy, nasce vicino a Natchez, nel Mississippi.",
+    "en": "The African American writer, author of Native Son and Black Boy, is born near Natchez, Mississippi.",
+    "es": "El escritor afroamericano, autor de Hijo nativo y Black Boy, nace cerca de Natchez, Misisipi.",
+    "fr": "L’écrivain afro-américain, auteur d’Un enfant du pays et de Black Boy, naît près de Natchez, dans le Mississippi.",
+    "de": "Der afroamerikanische Schriftsteller, Autor von Native Son und Black Boy, wird bei Natchez, Mississippi, geboren."
+   }
+  },
+  {
+   "year": 1938,
+   "md": "09-04",
+   "title": {
+    "it": "Yeats completa Under Ben Bulben",
+    "en": "Yeats completes Under Ben Bulben",
+    "es": "Yeats termina Under Ben Bulben",
+    "fr": "Yeats achève Under Ben Bulben",
+    "de": "Yeats vollendet Under Ben Bulben"
+   },
+   "text": {
+    "it": "Pochi mesi prima di morire, il poeta irlandese termina la poesia che comprende il suo epitaffio.",
+    "en": "A few months before his death, the Irish poet finishes the poem that contains his epitaph.",
+    "es": "Pocos meses antes de morir, el poeta irlandés termina el poema que contiene su epitafio.",
+    "fr": "Quelques mois avant sa mort, le poète irlandais achève le poème qui contient son épitaphe.",
+    "de": "Wenige Monate vor seinem Tod vollendet der irische Dichter das Gedicht, das seine Grabinschrift enthält."
+   }
+  },
+  {
+   "year": 1750,
+   "md": "09-05",
+   "title": {
+    "it": "Nasce Robert Fergusson",
+    "en": "Robert Fergusson is born",
+    "es": "Nace Robert Fergusson",
+    "fr": "Naissance de Robert Fergusson",
+    "de": "Robert Fergusson wird geboren"
+   },
+   "text": {
+    "it": "Il poeta scozzese di versi in scots, modello per il giovane Burns, nasce a Edimburgo.",
+    "en": "The Scottish poet of verse in Scots, a model for the young Burns, is born in Edinburgh.",
+    "es": "El poeta escocés de versos en scots, modelo para el joven Burns, nace en Edimburgo.",
+    "fr": "Le poète écossais de vers en scots, modèle du jeune Burns, naît à Édimbourg.",
+    "de": "Der schottische Dichter von Versen in Scots, Vorbild des jungen Burns, wird in Edinburgh geboren."
+   }
+  },
+  {
+   "year": 1905,
+   "md": "09-05",
+   "title": {
+    "it": "Nasce Arthur Koestler",
+    "en": "Arthur Koestler is born",
+    "es": "Nace Arthur Koestler",
+    "fr": "Naissance d’Arthur Koestler",
+    "de": "Arthur Koestler wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore ungherese, autore di Buio a mezzogiorno, nasce a Budapest.",
+    "en": "The Hungarian writer, author of Darkness at Noon, is born in Budapest.",
+    "es": "El escritor húngaro, autor de El cero y el infinito, nace en Budapest.",
+    "fr": "L’écrivain hongrois, auteur du Zéro et l’Infini, naît à Budapest.",
+    "de": "Der ungarische Schriftsteller, Autor von Sonnenfinsternis, wird in Budapest geboren."
+   }
+  },
+  {
+   "year": 1925,
+   "md": "09-06",
+   "title": {
+    "it": "Nasce Andrea Camilleri",
+    "en": "Andrea Camilleri is born",
+    "es": "Nace Andrea Camilleri",
+    "fr": "Naissance d’Andrea Camilleri",
+    "de": "Andrea Camilleri wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore siciliano, creatore del commissario Montalbano, nasce a Porto Empedocle.",
+    "en": "The Sicilian writer, creator of Inspector Montalbano, is born at Porto Empedocle.",
+    "es": "El escritor siciliano, creador del comisario Montalbano, nace en Porto Empedocle.",
+    "fr": "L’écrivain sicilien, créateur du commissaire Montalbano, naît à Porto Empedocle.",
+    "de": "Der sizilianische Schriftsteller, Schöpfer von Commissario Montalbano, wird in Porto Empedocle geboren."
+   }
+  },
+  {
+   "year": 1963,
+   "md": "09-06",
+   "title": {
+    "it": "Nasce Alice Sebold",
+    "en": "Alice Sebold is born",
+    "es": "Nace Alice Sebold",
+    "fr": "Naissance d’Alice Sebold",
+    "de": "Alice Sebold wird geboren"
+   },
+   "text": {
+    "it": "La scrittrice americana, autrice di Amabili resti, nasce a Madison, nel Wisconsin.",
+    "en": "The American writer, author of The Lovely Bones, is born in Madison, Wisconsin.",
+    "es": "La escritora estadounidense, autora de Desde mi cielo, nace en Madison, Wisconsin.",
+    "fr": "L’écrivaine américaine, autrice de La Nostalgie de l’ange, naît à Madison, dans le Wisconsin.",
+    "de": "Die amerikanische Schriftstellerin, Autorin von In meinem Himmel, wird in Madison, Wisconsin, geboren."
+   }
+  },
+  {
+   "year": 1887,
+   "md": "09-07",
+   "title": {
+    "it": "Nasce Edith Sitwell",
+    "en": "Edith Sitwell is born",
+    "es": "Nace Edith Sitwell",
+    "fr": "Naissance d’Edith Sitwell",
+    "de": "Edith Sitwell wird geboren"
+   },
+   "text": {
+    "it": "La poetessa e critica inglese, voce originale del modernismo britannico, nasce a Scarborough.",
+    "en": "The English poet and critic, an original voice of British modernism, is born in Scarborough.",
+    "es": "La poeta y crítica inglesa, voz original del modernismo británico, nace en Scarborough.",
+    "fr": "La poétesse et critique anglaise, voix originale du modernisme britannique, naît à Scarborough.",
+    "de": "Die englische Dichterin und Kritikerin, originelle Stimme der britischen Moderne, wird in Scarborough geboren."
+   }
+  },
+  {
+   "year": 1474,
+   "md": "09-08",
+   "title": {
+    "it": "Nasce Ludovico Ariosto",
+    "en": "Ludovico Ariosto is born",
+    "es": "Nace Ludovico Ariosto",
+    "fr": "Naissance de Ludovico Ariosto",
+    "de": "Ludovico Ariosto wird geboren"
+   },
+   "text": {
+    "it": "Il poeta italiano, autore dell’Orlando furioso, nasce a Reggio Emilia.",
+    "en": "The Italian poet, author of Orlando Furioso, is born in Reggio Emilia.",
+    "es": "El poeta italiano, autor del Orlando furioso, nace en Reggio Emilia.",
+    "fr": "Le poète italien, auteur du Roland furieux, naît à Reggio d’Émilie.",
+    "de": "Der italienische Dichter, Autor des Rasenden Roland, wird in Reggio Emilia geboren."
+   }
+  },
+  {
+   "year": 1830,
+   "md": "09-08",
+   "title": {
+    "it": "Nasce Frédéric Mistral",
+    "en": "Frédéric Mistral is born",
+    "es": "Nace Frédéric Mistral",
+    "fr": "Naissance de Frédéric Mistral",
+    "de": "Frédéric Mistral wird geboren"
+   },
+   "text": {
+    "it": "Il poeta provenzale, Nobel 1904 e autore di Mirèio, nasce a Maillane.",
+    "en": "The Provençal poet, Nobel laureate in 1904 and author of Mirèio, is born at Maillane.",
+    "es": "El poeta provenzal, premio Nobel 1904 y autor de Mireya, nace en Maillane.",
+    "fr": "Le poète provençal, prix Nobel 1904 et auteur de Mirèio, naît à Maillane.",
+    "de": "Der provenzalische Dichter, Nobelpreisträger 1904 und Autor von Mirèio, wird in Maillane geboren."
+   }
+  },
+  {
+   "year": 1886,
+   "md": "09-08",
+   "title": {
+    "it": "Nasce Siegfried Sassoon",
+    "en": "Siegfried Sassoon is born",
+    "es": "Nace Siegfried Sassoon",
+    "fr": "Naissance de Siegfried Sassoon",
+    "de": "Siegfried Sassoon wird geboren"
+   },
+   "text": {
+    "it": "Il poeta e memorialista britannico dei versi antimilitaristi della Grande Guerra nasce a Matfield, nel Kent.",
+    "en": "The British poet and memoirist of the Great War’s anti-war verse is born at Matfield, Kent.",
+    "es": "El poeta y memorialista británico de los versos antibelicistas de la Gran Guerra nace en Matfield, Kent.",
+    "fr": "Le poète et mémorialiste britannique des vers antimilitaristes de la Grande Guerre naît à Matfield, dans le Kent.",
+    "de": "Der britische Dichter und Memoirenschreiber der pazifistischen Verse des Ersten Weltkriegs wird in Matfield, Kent, geboren."
+   }
+  },
+  {
+   "year": 1828,
+   "md": "09-09",
+   "title": {
+    "it": "Nasce Lev Tolstoj",
+    "en": "Lev Tolstoj is born",
+    "es": "Nace Lev Tolstoj",
+    "fr": "Naissance de Lev Tolstoj",
+    "de": "Lev Tolstoj wird geboren"
+   },
+   "text": {
+    "it": "Il romanziere russo, autore di Guerra e pace e Anna Karenina, nasce a Jasnaja Poljana.",
+    "en": "The Russian novelist, author of War and Peace and Anna Karenina, is born at Yasnaya Polyana.",
+    "es": "El novelista ruso, autor de Guerra y paz y Anna Karénina, nace en Yásnaia Poliana.",
+    "fr": "Le romancier russe, auteur de Guerre et Paix et d’Anna Karénine, naît à Iasnaïa Poliana.",
+    "de": "Der russische Romanautor, Autor von Krieg und Frieden und Anna Karenina, wird in Jasnaja Poljana geboren."
+   }
+  },
+  {
+   "year": 1908,
+   "md": "09-09",
+   "title": {
+    "it": "Nasce Cesare Pavese",
+    "en": "Cesare Pavese is born",
+    "es": "Nace Cesare Pavese",
+    "fr": "Naissance de Cesare Pavese",
+    "de": "Cesare Pavese wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore e poeta piemontese, autore di La luna e i falò, nasce a Santo Stefano Belbo.",
+    "en": "The Piedmontese writer and poet, author of The Moon and the Bonfires, is born at Santo Stefano Belbo.",
+    "es": "El escritor y poeta piamontés, autor de La luna y las hogueras, nace en Santo Stefano Belbo.",
+    "fr": "L’écrivain et poète piémontais, auteur de La Lune et les Feux, naît à Santo Stefano Belbo.",
+    "de": "Der piemontesische Schriftsteller und Dichter, Autor von Der Mond und die Feuer, wird in Santo Stefano Belbo geboren."
+   }
+  },
+  {
+   "year": 1978,
+   "md": "09-09",
+   "title": {
+    "it": "Muore Hugh MacDiarmid",
+    "en": "Hugh MacDiarmid dies",
+    "es": "Muere Hugh MacDiarmid",
+    "fr": "Mort d’Hugh MacDiarmid",
+    "de": "Hugh MacDiarmid stirbt"
+   },
+   "text": {
+    "it": "Il poeta scozzese, protagonista della rinascita letteraria scozzese, muore a Biggar.",
+    "en": "The Scottish poet, a leader of the Scottish literary renaissance, dies at Biggar.",
+    "es": "El poeta escocés, protagonista del renacimiento literario escocés, muere en Biggar.",
+    "fr": "Le poète écossais, figure de la renaissance littéraire écossaise, meurt à Biggar.",
+    "de": "Der schottische Dichter, Protagonist der schottischen literarischen Erneuerung, stirbt in Biggar."
+   }
+  },
+  {
+   "year": 1886,
+   "md": "09-10",
+   "title": {
+    "it": "Nasce H.D.",
+    "en": "H.D. is born",
+    "es": "Nace H.D.",
+    "fr": "Naissance d’H.D.",
+    "de": "H.D. wird geboren"
+   },
+   "text": {
+    "it": "Hilda Doolittle, poetessa americana, tra le voci centrali dell’Imagismo, nasce a Bethlehem, in Pennsylvania.",
+    "en": "Hilda Doolittle, the American poet and a central voice of Imagism, is born in Bethlehem, Pennsylvania.",
+    "es": "Hilda Doolittle, poeta estadounidense y voz central del imagismo, nace en Bethlehem, Pensilvania.",
+    "fr": "Hilda Doolittle, poétesse américaine et voix centrale de l’imagisme, naît à Bethlehem, en Pennsylvanie.",
+    "de": "Hilda Doolittle, amerikanische Dichterin und zentrale Stimme des Imagismus, wird in Bethlehem, Pennsylvania, geboren."
+   }
+  },
+  {
+   "year": 1889,
+   "md": "09-10",
+   "title": {
+    "it": "Muore Amy Levy",
+    "en": "Amy Levy dies",
+    "es": "Muere Amy Levy",
+    "fr": "Mort d’Amy Levy",
+    "de": "Amy Levy stirbt"
+   },
+   "text": {
+    "it": "La poetessa e scrittrice britannica, voce dell’identità ebraica e dell’indipendenza femminile, muore a Londra a 27 anni.",
+    "en": "The British poet and writer, a voice on Jewish identity and women’s independence, dies in London aged 27.",
+    "es": "La poeta y escritora británica, voz de la identidad judía y la independencia femenina, muere en Londres a los 27 años.",
+    "fr": "La poétesse et écrivaine britannique, voix de l’identité juive et de l’indépendance féminine, meurt à Londres à 27 ans.",
+    "de": "Die britische Dichterin und Schriftstellerin, Stimme jüdischer Identität und weiblicher Unabhängigkeit, stirbt mit 27 Jahren in London."
+   }
+  },
+  {
+   "year": 1935,
+   "md": "09-10",
+   "title": {
+    "it": "Nasce Mary Oliver",
+    "en": "Mary Oliver is born",
+    "es": "Nace Mary Oliver",
+    "fr": "Naissance de Mary Oliver",
+    "de": "Mary Oliver wird geboren"
+   },
+   "text": {
+    "it": "La poetessa americana, Pulitzer 1984, cantrice della natura, nasce a Maple Heights, nell’Ohio.",
+    "en": "The American poet, Pulitzer winner in 1984 and singer of the natural world, is born in Maple Heights, Ohio.",
+    "es": "La poeta estadounidense, premio Pulitzer 1984 y cantora de la naturaleza, nace en Maple Heights, Ohio.",
+    "fr": "La poétesse américaine, prix Pulitzer 1984 et chantre de la nature, naît à Maple Heights, dans l’Ohio.",
+    "de": "Die amerikanische Dichterin, Pulitzer-Preisträgerin 1984 und Sängerin der Natur, wird in Maple Heights, Ohio, geboren."
+   }
+  },
+  {
+   "year": 1862,
+   "md": "09-11",
+   "title": {
+    "it": "Nasce O. Henry",
+    "en": "O. Henry is born",
+    "es": "Nace O. Henry",
+    "fr": "Naissance d’O. Henry",
+    "de": "O. Henry wird geboren"
+   },
+   "text": {
+    "it": "William Sydney Porter, maestro del racconto americano e dei finali a sorpresa, nasce a Greensboro, nella Carolina del Nord.",
+    "en": "William Sydney Porter, master of the American short story and the twist ending, is born in Greensboro, North Carolina.",
+    "es": "William Sydney Porter, maestro del cuento estadounidense y de los finales sorpresa, nace en Greensboro, Carolina del Norte.",
+    "fr": "William Sydney Porter, maître de la nouvelle américaine et des chutes inattendues, naît à Greensboro, en Caroline du Nord.",
+    "de": "William Sydney Porter, Meister der amerikanischen Kurzgeschichte und der überraschenden Pointe, wird in Greensboro, North Carolina, geboren."
+   }
+  },
+  {
+   "year": 1885,
+   "md": "09-11",
+   "title": {
+    "it": "Nasce D.H. Lawrence",
+    "en": "D.H. Lawrence is born",
+    "es": "Nace D.H. Lawrence",
+    "fr": "Naissance de D.H. Lawrence",
+    "de": "D.H. Lawrence wird geboren"
+   },
+   "text": {
+    "it": "Il romanziere e poeta inglese, autore di Figli e amanti, nasce a Eastwood, nel Nottinghamshire.",
+    "en": "The English novelist and poet, author of Sons and Lovers, is born at Eastwood, Nottinghamshire.",
+    "es": "El novelista y poeta inglés, autor de Hijos y amantes, nace en Eastwood, Nottinghamshire.",
+    "fr": "Le romancier et poète anglais, auteur de Fils et amants, naît à Eastwood, dans le Nottinghamshire.",
+    "de": "Der englische Romanautor und Dichter, Autor von Söhne und Liebhaber, wird in Eastwood, Nottinghamshire, geboren."
+   }
+  },
+  {
+   "year": 1846,
+   "md": "09-12",
+   "title": {
+    "it": "Si sposano Elizabeth Barrett e Robert Browning",
+    "en": "Elizabeth Barrett and Robert Browning marry",
+    "es": "Se casan Elizabeth Barrett y Robert Browning",
+    "fr": "Mariage d’Elizabeth Barrett et de Robert Browning",
+    "de": "Elizabeth Barrett und Robert Browning heiraten"
+   },
+   "text": {
+    "it": "I due poeti si sposano di nascosto a Londra, contro la volontà del padre di lei, e partono per l’Italia.",
+    "en": "The two poets marry in secret in London, against her father’s wishes, and leave for Italy.",
+    "es": "Los dos poetas se casan en secreto en Londres, contra la voluntad del padre de ella, y parten hacia Italia.",
+    "fr": "Les deux poètes se marient en secret à Londres, contre la volonté du père de la jeune femme, et partent pour l’Italie.",
+    "de": "Die beiden Dichter heiraten heimlich in London, gegen den Willen ihres Vaters, und reisen nach Italien."
+   }
+  },
+  {
+   "year": 1943,
+   "md": "09-12",
+   "title": {
+    "it": "Nasce Michael Ondaatje",
+    "en": "Michael Ondaatje is born",
+    "es": "Nace Michael Ondaatje",
+    "fr": "Naissance de Michael Ondaatje",
+    "de": "Michael Ondaatje wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore canadese, autore de Il paziente inglese, nasce a Colombo, in Sri Lanka.",
+    "en": "The Canadian writer, author of The English Patient, is born in Colombo, Sri Lanka.",
+    "es": "El escritor canadiense, autor de El paciente inglés, nace en Colombo, Sri Lanka.",
+    "fr": "L’écrivain canadien, auteur du Patient anglais, naît à Colombo, au Sri Lanka.",
+    "de": "Der kanadische Schriftsteller, Autor von Der englische Patient, wird in Colombo, Sri Lanka, geboren."
+   }
+  },
+  {
+   "year": 1977,
+   "md": "09-12",
+   "title": {
+    "it": "Muore Robert Lowell",
+    "en": "Robert Lowell dies",
+    "es": "Muere Robert Lowell",
+    "fr": "Mort de Robert Lowell",
+    "de": "Robert Lowell stirbt"
+   },
+   "text": {
+    "it": "Il poeta americano, figura centrale della poesia confessionale, muore a New York.",
+    "en": "The American poet, a central figure of confessional poetry, dies in New York.",
+    "es": "El poeta estadounidense, figura central de la poesía confesional, muere en Nueva York.",
+    "fr": "Le poète américain, figure centrale de la poésie confessionnelle, meurt à New York.",
+    "de": "Der amerikanische Dichter, zentrale Gestalt der Bekenntnislyrik, stirbt in New York."
+   }
+  },
+  {
+   "year": 1876,
+   "md": "09-13",
+   "title": {
+    "it": "Nasce Sherwood Anderson",
+    "en": "Sherwood Anderson is born",
+    "es": "Nace Sherwood Anderson",
+    "fr": "Naissance de Sherwood Anderson",
+    "de": "Sherwood Anderson wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore americano, autore di Winesburg, Ohio, nasce a Camden, nell’Ohio.",
+    "en": "The American writer, author of Winesburg, Ohio, is born in Camden, Ohio.",
+    "es": "El escritor estadounidense, autor de Winesburg, Ohio, nace en Camden, Ohio.",
+    "fr": "L’écrivain américain, auteur de Winesburg, Ohio, naît à Camden, dans l’Ohio.",
+    "de": "Der amerikanische Schriftsteller, Autor von Winesburg, Ohio, wird in Camden, Ohio, geboren."
+   }
+  },
+  {
+   "year": 1894,
+   "md": "09-13",
+   "title": {
+    "it": "Nasce J.B. Priestley",
+    "en": "J.B. Priestley is born",
+    "es": "Nace J.B. Priestley",
+    "fr": "Naissance de J.B. Priestley",
+    "de": "J.B. Priestley wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore e drammaturgo britannico, autore di Un ispettore in casa Birling, nasce a Bradford.",
+    "en": "The British writer and playwright, author of An Inspector Calls, is born in Bradford.",
+    "es": "El escritor y dramaturgo británico, autor de Un inspector llama, nace en Bradford.",
+    "fr": "L’écrivain et dramaturge britannique, auteur d’Un inspecteur vous demande, naît à Bradford.",
+    "de": "Der britische Schriftsteller und Dramatiker, Autor von Ein Inspektor kommt, wird in Bradford geboren."
+   }
+  },
+  {
+   "year": 1916,
+   "md": "09-13",
+   "title": {
+    "it": "Nasce Roald Dahl",
+    "en": "Roald Dahl is born",
+    "es": "Nace Roald Dahl",
+    "fr": "Naissance de Roald Dahl",
+    "de": "Roald Dahl wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore britannico, autore di Matilde e La fabbrica di cioccolato, nasce a Llandaff, in Galles.",
+    "en": "The British writer, author of Matilda and Charlie and the Chocolate Factory, is born at Llandaff, Wales.",
+    "es": "El escritor británico, autor de Matilda y Charlie y la fábrica de chocolate, nace en Llandaff, Gales.",
+    "fr": "L’écrivain britannique, auteur de Matilda et de Charlie et la Chocolaterie, naît à Llandaff, au pays de Galles.",
+    "de": "Der britische Schriftsteller, Autor von Matilda und Charlie und die Schokoladenfabrik, wird in Llandaff in Wales geboren."
+   }
+  },
+  {
    "year": 1321,
    "md": "09-14",
    "title": {
@@ -5761,6 +8659,276 @@
    }
   },
   {
+   "year": 1814,
+   "md": "09-14",
+   "title": {
+    "it": "Francis Scott Key scrive The Star-Spangled Banner",
+    "en": "Francis Scott Key writes The Star-Spangled Banner",
+    "es": "Francis Scott Key escribe The Star-Spangled Banner",
+    "fr": "Francis Scott Key écrit The Star-Spangled Banner",
+    "de": "Francis Scott Key schreibt The Star-Spangled Banner"
+   },
+   "text": {
+    "it": "Dopo aver visto la bandiera sventolare su Fort McHenry all’alba, Key compone il testo del futuro inno americano.",
+    "en": "After seeing the flag still flying over Fort McHenry at dawn, Key writes the words of the future American anthem.",
+    "es": "Tras ver la bandera aún ondeando sobre Fort McHenry al amanecer, Key compone la letra del futuro himno estadounidense.",
+    "fr": "Après avoir vu le drapeau flotter encore sur Fort McHenry à l’aube, Key compose les paroles du futur hymne américain.",
+    "de": "Nachdem er im Morgengrauen die Flagge noch über Fort McHenry wehen sieht, schreibt Key den Text der späteren amerikanischen Hymne."
+   }
+  },
+  {
+   "year": 1613,
+   "md": "09-15",
+   "title": {
+    "it": "Muore Thomas Overbury",
+    "en": "Thomas Overbury dies",
+    "es": "Muere Thomas Overbury",
+    "fr": "Mort de Thomas Overbury",
+    "de": "Thomas Overbury stirbt"
+   },
+   "text": {
+    "it": "Il poeta e saggista inglese muore avvelenato nella Torre di Londra in un caso che scandalizza il paese.",
+    "en": "The English poet and essayist dies poisoned in the Tower of London in a case that scandalises the country.",
+    "es": "El poeta y ensayista inglés muere envenenado en la Torre de Londres en un caso que escandaliza al país.",
+    "fr": "Le poète et essayiste anglais meurt empoisonné à la Tour de Londres dans une affaire qui scandalise le pays.",
+    "de": "Der englische Dichter und Essayist stirbt vergiftet im Tower von London, ein Fall, der das Land erschüttert."
+   }
+  },
+  {
+   "year": 1789,
+   "md": "09-15",
+   "title": {
+    "it": "Nasce James Fenimore Cooper",
+    "en": "James Fenimore Cooper is born",
+    "es": "Nace James Fenimore Cooper",
+    "fr": "Naissance de James Fenimore Cooper",
+    "de": "James Fenimore Cooper wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore americano, autore de L’ultimo dei Mohicani, nasce a Burlington, nel New Jersey.",
+    "en": "The American writer, author of The Last of the Mohicans, is born in Burlington, New Jersey.",
+    "es": "El escritor estadounidense, autor de El último mohicano, nace en Burlington, Nueva Jersey.",
+    "fr": "L’écrivain américain, auteur du Dernier des Mohicans, naît à Burlington, dans le New Jersey.",
+    "de": "Der amerikanische Schriftsteller, Autor von Der letzte Mohikaner, wird in Burlington, New Jersey, geboren."
+   }
+  },
+  {
+   "year": 1890,
+   "md": "09-15",
+   "title": {
+    "it": "Nasce Agatha Christie",
+    "en": "Agatha Christie is born",
+    "es": "Nace Agatha Christie",
+    "fr": "Naissance d’Agatha Christie",
+    "de": "Agatha Christie wird geboren"
+   },
+   "text": {
+    "it": "La scrittrice britannica, creatrice di Hercule Poirot e Miss Marple, nasce a Torquay.",
+    "en": "The British writer, creator of Hercule Poirot and Miss Marple, is born in Torquay.",
+    "es": "La escritora británica, creadora de Hercule Poirot y Miss Marple, nace en Torquay.",
+    "fr": "L’écrivaine britannique, créatrice d’Hercule Poirot et de Miss Marple, naît à Torquay.",
+    "de": "Die britische Schriftstellerin, Schöpferin von Hercule Poirot und Miss Marple, wird in Torquay geboren."
+   }
+  },
+  {
+   "year": 1672,
+   "md": "09-16",
+   "title": {
+    "it": "Muore Anne Bradstreet",
+    "en": "Anne Bradstreet dies",
+    "es": "Muere Anne Bradstreet",
+    "fr": "Mort d’Anne Bradstreet",
+    "de": "Anne Bradstreet stirbt"
+   },
+   "text": {
+    "it": "La poetessa puritana, tra le prime autrici della letteratura coloniale americana, muore a North Andover, nel Massachusetts.",
+    "en": "The Puritan poet, among the first authors of colonial American literature, dies at North Andover, Massachusetts.",
+    "es": "La poeta puritana, una de las primeras autoras de la literatura colonial estadounidense, muere en North Andover, Massachusetts.",
+    "fr": "La poétesse puritaine, parmi les premières autrices de la littérature coloniale américaine, meurt à North Andover, dans le Massachusetts.",
+    "de": "Die puritanische Dichterin, eine der ersten Autorinnen der kolonialamerikanischen Literatur, stirbt in North Andover, Massachusetts."
+   }
+  },
+  {
+   "year": 1883,
+   "md": "09-17",
+   "title": {
+    "it": "Nasce William Carlos Williams",
+    "en": "William Carlos Williams is born",
+    "es": "Nace William Carlos Williams",
+    "fr": "Naissance de William Carlos Williams",
+    "de": "William Carlos Williams wird geboren"
+   },
+   "text": {
+    "it": "Il poeta e medico americano, innovatore del modernismo, nasce a Rutherford, nel New Jersey.",
+    "en": "The American poet and physician, an innovator of modernism, is born in Rutherford, New Jersey.",
+    "es": "El poeta y médico estadounidense, innovador del modernismo, nace en Rutherford, Nueva Jersey.",
+    "fr": "Le poète et médecin américain, novateur du modernisme, naît à Rutherford, dans le New Jersey.",
+    "de": "Der amerikanische Dichter und Arzt, Erneuerer der Moderne, wird in Rutherford, New Jersey, geboren."
+   }
+  },
+  {
+   "year": 1709,
+   "md": "09-18",
+   "title": {
+    "it": "Nasce Samuel Johnson",
+    "en": "Samuel Johnson is born",
+    "es": "Nace Samuel Johnson",
+    "fr": "Naissance de Samuel Johnson",
+    "de": "Samuel Johnson wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore e lessicografo inglese, autore del Dizionario della lingua inglese, nasce a Lichfield.",
+    "en": "The English writer and lexicographer, author of A Dictionary of the English Language, is born in Lichfield.",
+    "es": "El escritor y lexicógrafo inglés, autor del Diccionario de la lengua inglesa, nace en Lichfield.",
+    "fr": "L’écrivain et lexicographe anglais, auteur du Dictionnaire de la langue anglaise, naît à Lichfield.",
+    "de": "Der englische Schriftsteller und Lexikograf, Autor des Dictionary of the English Language, wird in Lichfield geboren."
+   }
+  },
+  {
+   "year": 1905,
+   "md": "09-18",
+   "title": {
+    "it": "Muore George MacDonald",
+    "en": "George MacDonald dies",
+    "es": "Muere George MacDonald",
+    "fr": "Mort de George MacDonald",
+    "de": "George MacDonald stirbt"
+   },
+   "text": {
+    "it": "Lo scrittore scozzese, precursore del fantasy moderno e maestro di Lewis e Tolkien, muore a Ashtead.",
+    "en": "The Scottish writer, a forerunner of modern fantasy and an influence on Lewis and Tolkien, dies at Ashtead.",
+    "es": "El escritor escocés, precursor de la fantasía moderna e influencia de Lewis y Tolkien, muere en Ashtead.",
+    "fr": "L’écrivain écossais, précurseur de la fantasy moderne et influence de Lewis et de Tolkien, meurt à Ashtead.",
+    "de": "Der schottische Schriftsteller, Wegbereiter der modernen Fantasy und Vorbild für Lewis und Tolkien, stirbt in Ashtead."
+   }
+  },
+  {
+   "year": 1819,
+   "md": "09-19",
+   "title": {
+    "it": "Keats scrive All’autunno",
+    "en": "Keats writes To Autumn",
+    "es": "Keats escribe A otoño",
+    "fr": "Keats écrit À l’automne",
+    "de": "Keats schreibt To Autumn"
+   },
+   "text": {
+    "it": "Dopo una passeggiata a Winchester, il poeta compone l’ode all’autunno, ultima grande poesia della sua breve vita.",
+    "en": "After a walk in Winchester, the poet composes his ode to autumn, the last great poem of his short life.",
+    "es": "Tras un paseo por Winchester, el poeta compone su oda al otoño, el último gran poema de su corta vida.",
+    "fr": "Après une promenade à Winchester, le poète compose son ode à l’automne, dernier grand poème de sa courte vie.",
+    "de": "Nach einem Spaziergang in Winchester schreibt der Dichter seine Ode an den Herbst, das letzte große Gedicht seines kurzen Lebens."
+   }
+  },
+  {
+   "year": 1911,
+   "md": "09-19",
+   "title": {
+    "it": "Nasce William Golding",
+    "en": "William Golding is born",
+    "es": "Nace William Golding",
+    "fr": "Naissance de William Golding",
+    "de": "William Golding wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore britannico, Nobel 1983 e autore de Il signore delle mosche, nasce a Newquay, in Cornovaglia.",
+    "en": "The British writer, Nobel laureate in 1983 and author of Lord of the Flies, is born at Newquay, Cornwall.",
+    "es": "El escritor británico, premio Nobel 1983 y autor de El señor de las moscas, nace en Newquay, Cornualles.",
+    "fr": "L’écrivain britannique, prix Nobel 1983 et auteur de Sa Majesté des mouches, naît à Newquay, en Cornouailles.",
+    "de": "Der britische Schriftsteller, Nobelpreisträger 1983 und Autor von Herr der Fliegen, wird in Newquay in Cornwall geboren."
+   }
+  },
+  {
+   "year": 1586,
+   "md": "09-20",
+   "title": {
+    "it": "Muore Chidiock Tichborne",
+    "en": "Chidiock Tichborne dies",
+    "es": "Muere Chidiock Tichborne",
+    "fr": "Mort de Chidiock Tichborne",
+    "de": "Chidiock Tichborne stirbt"
+   },
+   "text": {
+    "it": "Il poeta inglese, giustiziato per la congiura di Babington, lascia l’Elegy scritta in carcere.",
+    "en": "The English poet, executed for the Babington Plot, leaves the Elegy written in prison.",
+    "es": "El poeta inglés, ejecutado por la conspiración de Babington, deja la Elegy escrita en prisión.",
+    "fr": "Le poète anglais, exécuté pour le complot de Babington, laisse l’Elegy écrite en prison.",
+    "de": "Der englische Dichter, wegen der Babington-Verschwörung hingerichtet, hinterlässt die im Gefängnis geschriebene Elegy."
+   }
+  },
+  {
+   "year": 1878,
+   "md": "09-20",
+   "title": {
+    "it": "Nasce Upton Sinclair",
+    "en": "Upton Sinclair is born",
+    "es": "Nace Upton Sinclair",
+    "fr": "Naissance d’Upton Sinclair",
+    "de": "Upton Sinclair wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore americano, autore de La giungla, denuncia dell’industria della carne, nasce a Baltimora.",
+    "en": "The American writer, author of The Jungle, an exposé of the meatpacking industry, is born in Baltimore.",
+    "es": "El escritor estadounidense, autor de La jungla, denuncia de la industria cárnica, nace en Baltimore.",
+    "fr": "L’écrivain américain, auteur de La Jungle, dénonciation de l’industrie de la viande, naît à Baltimore.",
+    "de": "Der amerikanische Schriftsteller, Autor von Der Dschungel, einer Anklage gegen die Fleischindustrie, wird in Baltimore geboren."
+   }
+  },
+  {
+   "year": 1902,
+   "md": "09-20",
+   "title": {
+    "it": "Nasce Stevie Smith",
+    "en": "Stevie Smith is born",
+    "es": "Nace Stevie Smith",
+    "fr": "Naissance de Stevie Smith",
+    "de": "Stevie Smith wird geboren"
+   },
+   "text": {
+    "it": "La poetessa e romanziera inglese, autrice di Not Waving but Drowning, nasce a Kingston upon Hull.",
+    "en": "The English poet and novelist, author of Not Waving but Drowning, is born in Kingston upon Hull.",
+    "es": "La poeta y novelista inglesa, autora de Not Waving but Drowning, nace en Kingston upon Hull.",
+    "fr": "La poétesse et romancière anglaise, autrice de Not Waving but Drowning, naît à Kingston upon Hull.",
+    "de": "Die englische Dichterin und Romanautorin, Autorin von Not Waving but Drowning, wird in Kingston upon Hull geboren."
+   }
+  },
+  {
+   "year": 1832,
+   "md": "09-21",
+   "title": {
+    "it": "Muore Walter Scott",
+    "en": "Walter Scott dies",
+    "es": "Muere Walter Scott",
+    "fr": "Mort de Walter Scott",
+    "de": "Walter Scott stirbt"
+   },
+   "text": {
+    "it": "Il romanziere e poeta scozzese, padre del romanzo storico, muore ad Abbotsford.",
+    "en": "The Scottish novelist and poet, father of the historical novel, dies at Abbotsford.",
+    "es": "El novelista y poeta escocés, padre de la novela histórica, muere en Abbotsford.",
+    "fr": "Le romancier et poète écossais, père du roman historique, meurt à Abbotsford.",
+    "de": "Der schottische Romanautor und Dichter, Vater des historischen Romans, stirbt in Abbotsford."
+   }
+  },
+  {
+   "year": 1866,
+   "md": "09-21",
+   "title": {
+    "it": "Nasce H.G. Wells",
+    "en": "H.G. Wells is born",
+    "es": "Nace H.G. Wells",
+    "fr": "Naissance d’H.G. Wells",
+    "de": "H.G. Wells wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore britannico, autore de La macchina del tempo e La guerra dei mondi, nasce a Bromley.",
+    "en": "The British writer, author of The Time Machine and The War of the Worlds, is born in Bromley.",
+    "es": "El escritor británico, autor de La máquina del tiempo y La guerra de los mundos, nace en Bromley.",
+    "fr": "L’écrivain britannique, auteur de La Machine à explorer le temps et de La Guerre des mondes, naît à Bromley.",
+    "de": "Der britische Schriftsteller, Autor von Die Zeitmaschine und Krieg der Welten, wird in Bromley geboren."
+   }
+  },
+  {
    "year": 1937,
    "md": "09-21",
    "title": {
@@ -5776,6 +8944,348 @@
     "es": "El 21 de septiembre de 1937 J. R. R. Tolkien publica El hobbit: nace así el viaje de Bilbo Bolsón, que abre el camino a El Señor de los Anillos.",
     "fr": "Le 21 septembre 1937, J. R. R. Tolkien publie Le Hobbit : le voyage de Bilbon Sacquet ouvre la voie au Seigneur des anneaux.",
     "de": "Am 21. September 1937 veröffentlicht J. R. R. Tolkien Der Hobbit: Bilbo Beutlins Reise ebnet den Weg für Der Herr der Ringe."
+   }
+  },
+  {
+   "year": 1783,
+   "md": "09-23",
+   "title": {
+    "it": "Nasce Jane Taylor",
+    "en": "Jane Taylor is born",
+    "es": "Nace Jane Taylor",
+    "fr": "Naissance de Jane Taylor",
+    "de": "Jane Taylor wird geboren"
+   },
+   "text": {
+    "it": "La poetessa inglese, autrice della poesia The Star da cui nasce Twinkle, Twinkle, Little Star, nasce a Londra.",
+    "en": "The English poet, author of the poem The Star behind Twinkle, Twinkle, Little Star, is born in London.",
+    "es": "La poeta inglesa, autora del poema The Star del que nace Twinkle, Twinkle, Little Star, nace en Londres.",
+    "fr": "La poétesse anglaise, autrice du poème The Star d’où vient Twinkle, Twinkle, Little Star, naît à Londres.",
+    "de": "Die englische Dichterin, Verfasserin des Gedichts The Star, aus dem Twinkle, Twinkle, Little Star hervorgeht, wird in London geboren."
+   }
+  },
+  {
+   "year": 1825,
+   "md": "09-24",
+   "title": {
+    "it": "Nasce Frances Ellen Watkins Harper",
+    "en": "Frances Ellen Watkins Harper is born",
+    "es": "Nace Frances Ellen Watkins Harper",
+    "fr": "Naissance de Frances Ellen Watkins Harper",
+    "de": "Frances Ellen Watkins Harper wird geboren"
+   },
+   "text": {
+    "it": "La poetessa e attivista afroamericana, voce dell’abolizionismo, nasce a Baltimora.",
+    "en": "The African American poet and activist, an abolitionist voice, is born in Baltimore.",
+    "es": "La poeta y activista afroamericana, voz del abolicionismo, nace en Baltimore.",
+    "fr": "La poétesse et militante afro-américaine, voix de l’abolitionnisme, naît à Baltimore.",
+    "de": "Die afroamerikanische Dichterin und Aktivistin, Stimme des Abolitionismus, wird in Baltimore geboren."
+   }
+  },
+  {
+   "year": 1896,
+   "md": "09-24",
+   "title": {
+    "it": "Nasce F. Scott Fitzgerald",
+    "en": "F. Scott Fitzgerald is born",
+    "es": "Nace F. Scott Fitzgerald",
+    "fr": "Naissance de F. Scott Fitzgerald",
+    "de": "F. Scott Fitzgerald wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore americano, autore de Il grande Gatsby, nasce a Saint Paul, nel Minnesota.",
+    "en": "The American writer, author of The Great Gatsby, is born in St. Paul, Minnesota.",
+    "es": "El escritor estadounidense, autor de El gran Gatsby, nace en Saint Paul, Minnesota.",
+    "fr": "L’écrivain américain, auteur de Gatsby le Magnifique, naît à Saint Paul, dans le Minnesota.",
+    "de": "Der amerikanische Schriftsteller, Autor von Der große Gatsby, wird in Saint Paul, Minnesota, geboren."
+   }
+  },
+  {
+   "year": 1621,
+   "md": "09-25",
+   "title": {
+    "it": "Muore Mary Sidney Herbert",
+    "en": "Mary Sidney Herbert dies",
+    "es": "Muere Mary Sidney Herbert",
+    "fr": "Mort de Mary Sidney Herbert",
+    "de": "Mary Sidney Herbert stirbt"
+   },
+   "text": {
+    "it": "La contessa di Pembroke, poetessa e mecenate, traduttrice dei Salmi, muore a Londra.",
+    "en": "The Countess of Pembroke, poet, patron and translator of the Psalms, dies in London.",
+    "es": "La condesa de Pembroke, poeta, mecenas y traductora de los Salmos, muere en Londres.",
+    "fr": "La comtesse de Pembroke, poétesse, mécène et traductrice des Psaumes, meurt à Londres.",
+    "de": "Die Gräfin von Pembroke, Dichterin, Mäzenin und Übersetzerin der Psalmen, stirbt in London."
+   }
+  },
+  {
+   "year": 1793,
+   "md": "09-25",
+   "title": {
+    "it": "Nasce Felicia Hemans",
+    "en": "Felicia Hemans is born",
+    "es": "Nace Felicia Hemans",
+    "fr": "Naissance de Felicia Hemans",
+    "de": "Felicia Hemans wird geboren"
+   },
+   "text": {
+    "it": "La poetessa britannica, tra le più lette dell’età romantica e autrice di Casabianca, nasce a Liverpool.",
+    "en": "The British poet, among the most widely read of the Romantic age and author of Casabianca, is born in Liverpool.",
+    "es": "La poeta británica, de las más leídas de la era romántica y autora de Casabianca, nace en Liverpool.",
+    "fr": "La poétesse britannique, parmi les plus lues de l’époque romantique et autrice de Casabianca, naît à Liverpool.",
+    "de": "Die britische Dichterin, eine der meistgelesenen der Romantik und Autorin von Casabianca, wird in Liverpool geboren."
+   }
+  },
+  {
+   "year": 1897,
+   "md": "09-25",
+   "title": {
+    "it": "Nasce William Faulkner",
+    "en": "William Faulkner is born",
+    "es": "Nace William Faulkner",
+    "fr": "Naissance de William Faulkner",
+    "de": "William Faulkner wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore americano, Nobel 1949 e autore di L’urlo e il furore, nasce a New Albany, nel Mississippi.",
+    "en": "The American writer, Nobel laureate in 1949 and author of The Sound and the Fury, is born in New Albany, Mississippi.",
+    "es": "El escritor estadounidense, premio Nobel 1949 y autor de El ruido y la furia, nace en New Albany, Misisipi.",
+    "fr": "L’écrivain américain, prix Nobel 1949 et auteur du Bruit et la Fureur, naît à New Albany, dans le Mississippi.",
+    "de": "Der amerikanische Schriftsteller, Nobelpreisträger 1949 und Autor von Schall und Wahn, wird in New Albany, Mississippi, geboren."
+   }
+  },
+  {
+   "year": 1888,
+   "md": "09-26",
+   "title": {
+    "it": "Nasce T.S. Eliot",
+    "en": "T.S. Eliot is born",
+    "es": "Nace T.S. Eliot",
+    "fr": "Naissance de T.S. Eliot",
+    "de": "T.S. Eliot wird geboren"
+   },
+   "text": {
+    "it": "Il poeta e critico angloamericano, Nobel 1948 e autore di La terra desolata, nasce a Saint Louis.",
+    "en": "The Anglo-American poet and critic, Nobel laureate in 1948 and author of The Waste Land, is born in St. Louis.",
+    "es": "El poeta y crítico angloamericano, premio Nobel 1948 y autor de La tierra baldía, nace en San Luis.",
+    "fr": "Le poète et critique anglo-américain, prix Nobel 1948 et auteur de La Terre vaine, naît à Saint-Louis.",
+    "de": "Der angloamerikanische Dichter und Kritiker, Nobelpreisträger 1948 und Autor von Das wüste Land, wird in St. Louis geboren."
+   }
+  },
+  {
+   "year": 1926,
+   "md": "09-26",
+   "title": {
+    "it": "Yeats compone Sailing to Byzantium",
+    "en": "Yeats composes Sailing to Byzantium",
+    "es": "Yeats compone Sailing to Byzantium",
+    "fr": "Yeats compose Sailing to Byzantium",
+    "de": "Yeats schreibt Sailing to Byzantium"
+   },
+   "text": {
+    "it": "Il poeta irlandese data il testo che apre la raccolta The Tower, meditazione sulla vecchiaia e sull’arte.",
+    "en": "The Irish poet dates the poem that opens the collection The Tower, a meditation on old age and art.",
+    "es": "El poeta irlandés fecha el poema que abre el libro The Tower, meditación sobre la vejez y el arte.",
+    "fr": "Le poète irlandais date le poème qui ouvre le recueil The Tower, méditation sur la vieillesse et l’art.",
+    "de": "Der irische Dichter datiert das Gedicht, das den Band The Tower eröffnet, eine Meditation über Alter und Kunst."
+   }
+  },
+  {
+   "year": 1940,
+   "md": "09-26",
+   "title": {
+    "it": "Muore W.H. Davies",
+    "en": "W.H. Davies dies",
+    "es": "Muere W.H. Davies",
+    "fr": "Mort de W.H. Davies",
+    "de": "W.H. Davies stirbt"
+   },
+   "text": {
+    "it": "Il poeta gallese, autore di Leisure e di The Autobiography of a Super-Tramp, muore a Nailsworth.",
+    "en": "The Welsh poet, author of Leisure and The Autobiography of a Super-Tramp, dies at Nailsworth.",
+    "es": "El poeta galés, autor de Leisure y The Autobiography of a Super-Tramp, muere en Nailsworth.",
+    "fr": "Le poète gallois, auteur de Leisure et de The Autobiography of a Super-Tramp, meurt à Nailsworth.",
+    "de": "Der walisische Dichter, Autor von Leisure und The Autobiography of a Super-Tramp, stirbt in Nailsworth."
+   }
+  },
+  {
+   "year": 1906,
+   "md": "09-27",
+   "title": {
+    "it": "Nasce William Empson",
+    "en": "William Empson is born",
+    "es": "Nace William Empson",
+    "fr": "Naissance de William Empson",
+    "de": "William Empson wird geboren"
+   },
+   "text": {
+    "it": "Il poeta e critico inglese, autore di Seven Types of Ambiguity, nasce a Yokefleet.",
+    "en": "The English poet and critic, author of Seven Types of Ambiguity, is born at Yokefleet.",
+    "es": "El poeta y crítico inglés, autor de Seven Types of Ambiguity, nace en Yokefleet.",
+    "fr": "Le poète et critique anglais, auteur de Seven Types of Ambiguity, naît à Yokefleet.",
+    "de": "Der englische Dichter und Kritiker, Autor von Seven Types of Ambiguity, wird in Yokefleet geboren."
+   }
+  },
+  {
+   "year": 1961,
+   "md": "09-27",
+   "title": {
+    "it": "Muore H.D.",
+    "en": "H.D. dies",
+    "es": "Muere H.D.",
+    "fr": "Mort d’H.D.",
+    "de": "H.D. stirbt"
+   },
+   "text": {
+    "it": "Hilda Doolittle, voce centrale dell’Imagismo, muore a Zurigo.",
+    "en": "Hilda Doolittle, a central voice of Imagism, dies in Zurich.",
+    "es": "Hilda Doolittle, voz central del imagismo, muere en Zúrich.",
+    "fr": "Hilda Doolittle, voix centrale de l’imagisme, meurt à Zurich.",
+    "de": "Hilda Doolittle, zentrale Stimme des Imagismus, stirbt in Zürich."
+   }
+  },
+  {
+   "year": 1824,
+   "md": "09-28",
+   "title": {
+    "it": "Nasce Francis Turner Palgrave",
+    "en": "Francis Turner Palgrave is born",
+    "es": "Nace Francis Turner Palgrave",
+    "fr": "Naissance de Francis Turner Palgrave",
+    "de": "Francis Turner Palgrave wird geboren"
+   },
+   "text": {
+    "it": "Il critico e poeta britannico, curatore dell’antologia The Golden Treasury, nasce a Great Yarmouth.",
+    "en": "The British critic and poet, editor of the anthology The Golden Treasury, is born at Great Yarmouth.",
+    "es": "El crítico y poeta británico, compilador de la antología The Golden Treasury, nace en Great Yarmouth.",
+    "fr": "Le critique et poète britannique, compilateur de l’anthologie The Golden Treasury, naît à Great Yarmouth.",
+    "de": "Der britische Kritiker und Dichter, Herausgeber der Anthologie The Golden Treasury, wird in Great Yarmouth geboren."
+   }
+  },
+  {
+   "year": 1891,
+   "md": "09-28",
+   "title": {
+    "it": "Muore Herman Melville",
+    "en": "Herman Melville dies",
+    "es": "Muere Herman Melville",
+    "fr": "Mort d’Herman Melville",
+    "de": "Herman Melville stirbt"
+   },
+   "text": {
+    "it": "L’autore di Moby Dick e Bartleby lo scrivano muore a New York, quasi dimenticato.",
+    "en": "The author of Moby-Dick and Bartleby, the Scrivener dies in New York, almost forgotten.",
+    "es": "El autor de Moby Dick y Bartleby, el escribiente muere en Nueva York, casi olvidado.",
+    "fr": "L’auteur de Moby Dick et de Bartleby le scribe meurt à New York, presque oublié.",
+    "de": "Der Autor von Moby Dick und Bartleby, der Schreiber stirbt fast vergessen in New York."
+   }
+  },
+  {
+   "year": 1547,
+   "md": "09-29",
+   "title": {
+    "it": "Nasce Miguel de Cervantes",
+    "en": "Miguel de Cervantes is born",
+    "es": "Nace Miguel de Cervantes",
+    "fr": "Naissance de Miguel de Cervantes",
+    "de": "Miguel de Cervantes wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore spagnolo, autore del Don Chisciotte, è tradizionalmente nato a Alcalá de Henares.",
+    "en": "The Spanish writer, author of Don Quixote, is traditionally said to have been born in Alcalá de Henares.",
+    "es": "El escritor español, autor del Quijote, nació según la tradición en Alcalá de Henares.",
+    "fr": "L’écrivain espagnol, auteur de Don Quichotte, serait né, selon la tradition, à Alcalá de Henares.",
+    "de": "Der spanische Schriftsteller, Autor des Don Quijote, soll der Überlieferung nach in Alcalá de Henares geboren sein."
+   }
+  },
+  {
+   "year": 1634,
+   "md": "09-29",
+   "title": {
+    "it": "Prima di Comus di Milton",
+    "en": "Milton’s Comus is first performed",
+    "es": "Primera representación del Comus de Milton",
+    "fr": "Première du Comus de Milton",
+    "de": "Uraufführung von Miltons Comus"
+   },
+   "text": {
+    "it": "La maschera teatrale di John Milton va in scena al castello di Ludlow, nello Shropshire.",
+    "en": "John Milton’s masque is staged at Ludlow Castle in Shropshire.",
+    "es": "La mascarada teatral de John Milton se representa en el castillo de Ludlow, en Shropshire.",
+    "fr": "Le masque théâtral de John Milton est joué au château de Ludlow, dans le Shropshire.",
+    "de": "Das Maskenspiel von John Milton wird auf Schloss Ludlow in Shropshire aufgeführt."
+   }
+  },
+  {
+   "year": 1973,
+   "md": "09-29",
+   "title": {
+    "it": "Muore W.H. Auden",
+    "en": "W.H. Auden dies",
+    "es": "Muere W.H. Auden",
+    "fr": "Mort de W.H. Auden",
+    "de": "W.H. Auden stirbt"
+   },
+   "text": {
+    "it": "Il poeta angloamericano, tra i maggiori del Novecento, muore a Vienna.",
+    "en": "The Anglo-American poet, among the greatest of the 20th century, dies in Vienna.",
+    "es": "El poeta angloamericano, uno de los mayores del siglo XX, muere en Viena.",
+    "fr": "Le poète anglo-américain, parmi les plus grands du XXe siècle, meurt à Vienne.",
+    "de": "Der angloamerikanische Dichter, einer der bedeutendsten des 20. Jahrhunderts, stirbt in Wien."
+   }
+  },
+  {
+   "year": 420,
+   "md": "09-30",
+   "title": {
+    "it": "Muore san Girolamo",
+    "en": "san Girolamo dies",
+    "es": "Muere san Girolamo",
+    "fr": "Mort de san Girolamo",
+    "de": "san Girolamo stirbt"
+   },
+   "text": {
+    "it": "Il traduttore della Bibbia in latino, la Vulgata, muore a Betlemme; il giorno è la Giornata internazionale della traduzione.",
+    "en": "The translator of the Bible into Latin, the Vulgate, dies in Bethlehem; his day is International Translation Day.",
+    "es": "El traductor de la Biblia al latín, la Vulgata, muere en Belén; su día es el Día Internacional de la Traducción.",
+    "fr": "Le traducteur de la Bible en latin, la Vulgate, meurt à Bethléem ; son jour est la Journée internationale de la traduction.",
+    "de": "Der Übersetzer der Bibel ins Lateinische, der Vulgata, stirbt in Betlehem; sein Tag ist der Internationale Übersetzertag."
+   }
+  },
+  {
+   "year": 1924,
+   "md": "09-30",
+   "title": {
+    "it": "Nasce Truman Capote",
+    "en": "Truman Capote is born",
+    "es": "Nace Truman Capote",
+    "fr": "Naissance de Truman Capote",
+    "de": "Truman Capote wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore americano, autore di Colazione da Tiffany e A sangue freddo, nasce a New Orleans.",
+    "en": "The American writer, author of Breakfast at Tiffany’s and In Cold Blood, is born in New Orleans.",
+    "es": "El escritor estadounidense, autor de Desayuno en Tiffany’s y A sangre fría, nace en Nueva Orleans.",
+    "fr": "L’écrivain américain, auteur de Petit déjeuner chez Tiffany et de De sang-froid, naît à La Nouvelle-Orléans.",
+    "de": "Der amerikanische Schriftsteller, Autor von Frühstück bei Tiffany und Kaltblütig, wird in New Orleans geboren."
+   }
+  },
+  {
+   "year": 1928,
+   "md": "09-30",
+   "title": {
+    "it": "Nasce Elie Wiesel",
+    "en": "Elie Wiesel is born",
+    "es": "Nace Elie Wiesel",
+    "fr": "Naissance d’Elie Wiesel",
+    "de": "Elie Wiesel wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore e sopravvissuto alla Shoah, autore di La notte e Nobel per la pace 1986, nasce a Sighet.",
+    "en": "The writer and Holocaust survivor, author of Night and Nobel Peace laureate in 1986, is born in Sighet.",
+    "es": "El escritor y superviviente del Holocausto, autor de La noche y premio Nobel de la Paz 1986, nace en Sighet.",
+    "fr": "L’écrivain et rescapé de la Shoah, auteur de La Nuit et prix Nobel de la paix 1986, naît à Sighet.",
+    "de": "Der Schriftsteller und Holocaust-Überlebende, Autor von Die Nacht und Friedensnobelpreisträger 1986, wird in Sighet geboren."
    }
   },
   {

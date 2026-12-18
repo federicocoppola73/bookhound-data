@@ -1,12 +1,12 @@
 {
- "versione": "61b080065955",
+ "versione": "51e5912a06b2",
  "creato": "2026-12-18",
  "fonte": "Wikidata (CC0 1.0), https://www.wikidata.org",
  "file": [
   {
    "nome": "fatti.json",
-   "byte": 392942,
-   "sha256": "61b080065955fb526ca2825483770c1cd1af6f17d6bfc816c6a6de1dd9d10602"
+   "byte": 533913,
+   "sha256": "51e5912a06b251c8c63dbc99ed7c9b492e6f42a73b81dc4634b545f229e6e3ed"
   }
  ]
 }
