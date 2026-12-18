@@ -1,42 +1,6 @@
 {
  "hand": [
   {
-   "year": 1321,
-   "md": "09-14",
-   "title": {
-    "it": "Muore Dante Alighieri",
-    "en": "Dante Alighieri dies",
-    "es": "Muere Dante Alighieri",
-    "fr": "Mort de Dante Alighieri",
-    "de": "Dante Alighieri stirbt"
-   },
-   "text": {
-    "it": "Nel settembre 1321 Dante Alighieri muore a Ravenna, poco dopo aver terminato la Divina Commedia, il poema che lo rende il padre della letteratura italiana.",
-    "en": "In September 1321 Dante Alighieri dies in Ravenna, shortly after finishing the Divine Comedy, the poem that makes him the father of Italian literature.",
-    "es": "En septiembre de 1321 muere en Rávena Dante Alighieri, poco después de terminar la Divina Comedia, el poema que lo convierte en el padre de la literatura italiana.",
-    "fr": "En septembre 1321, Dante Alighieri meurt à Ravenne, peu après avoir terminé la Divine Comédie, le poème qui fait de lui le père de la littérature italienne.",
-    "de": "Im September 1321 stirbt Dante Alighieri in Ravenna, kurz nach der Vollendung der Göttlichen Komödie, des Gedichts, das ihn zum Vater der italienischen Literatur macht."
-   }
-  },
-  {
-   "year": 1623,
-   "md": "11-08",
-   "title": {
-    "it": "Il First Folio di Shakespeare",
-    "en": "Shakespeare’s First Folio",
-    "es": "El First Folio de Shakespeare",
-    "fr": "Le First Folio de Shakespeare",
-    "de": "Shakespeares First Folio"
-   },
-   "text": {
-    "it": "Nel 1623, sette anni dopo la morte di Shakespeare, due suoi colleghi attori pubblicano il First Folio, la prima raccolta delle sue opere teatrali: senza di essa metà dei suoi drammi sarebbe andata perduta.",
-    "en": "In 1623, seven years after Shakespeare’s death, two of his fellow actors publish the First Folio, the first collection of his plays: without it, half of his plays might have been lost.",
-    "es": "En 1623, siete años después de la muerte de Shakespeare, dos compañeros actores publican el First Folio, la primera recopilación de sus obras de teatro: sin ella, la mitad de sus dramas se habría perdido.",
-    "fr": "En 1623, sept ans après la mort de Shakespeare, deux de ses camarades acteurs publient le First Folio, le premier recueil de ses pièces : sans lui, la moitié de ses drames aurait été perdue.",
-    "de": "1623, sieben Jahre nach Shakespeares Tod, veröffentlichen zwei seiner Schauspielkollegen das First Folio, die erste Sammlung seiner Theaterstücke: Ohne sie wäre die Hälfte seiner Dramen verloren gegangen."
-   }
-  },
-  {
    "year": 1818,
    "md": "01-01",
    "title": {
@@ -55,345 +19,507 @@
    }
   },
   {
-   "year": 1843,
-   "md": "12-19",
+   "year": 1892,
+   "md": "01-03",
    "title": {
-    "it": "Canto di Natale",
-    "en": "A Christmas Carol",
-    "es": "Cuento de Navidad",
-    "fr": "Un chant de Noël",
-    "de": "Eine Weihnachtsgeschichte"
+    "it": "Nasce J.R.R. Tolkien",
+    "en": "J.R.R. Tolkien is born",
+    "es": "Nace J.R.R. Tolkien",
+    "fr": "Naissance de J.R.R. Tolkien",
+    "de": "J.R.R. Tolkien wird geboren"
    },
    "text": {
-    "it": "Il 19 dicembre 1843 Charles Dickens pubblica Canto di Natale: la storia dell’avaro Scrooge e dei tre spiriti diventa un classico delle feste.",
-    "en": "On 19 December 1843 Charles Dickens publishes A Christmas Carol: the story of the miser Scrooge and the three spirits becomes a holiday classic.",
-    "es": "El 19 de diciembre de 1843 Charles Dickens publica Cuento de Navidad: la historia del avaro Scrooge y los tres espíritus se convierte en un clásico de las fiestas.",
-    "fr": "Le 19 décembre 1843, Charles Dickens publie Un chant de Noël : l’histoire de l’avare Scrooge et des trois esprits devient un classique des fêtes.",
-    "de": "Am 19. Dezember 1843 veröffentlicht Charles Dickens Eine Weihnachtsgeschichte: Die Geschichte des Geizhalses Scrooge und der drei Geister wird zu einem Klassiker der Festtage."
+    "it": "Il filologo e scrittore britannico, autore di Lo Hobbit e Il Signore degli Anelli, nasce a Bloemfontein, in Sudafrica.",
+    "en": "The British philologist and writer, author of The Hobbit and The Lord of the Rings, is born in Bloemfontein, South Africa.",
+    "es": "El filólogo y escritor británico, autor de El hobbit y El señor de los anillos, nace en Bloemfontein, Sudáfrica.",
+    "fr": "Le philologue et écrivain britannique, auteur de Bilbo le Hobbit et du Seigneur des anneaux, naît à Bloemfontein, en Afrique du Sud.",
+    "de": "Der britische Philologe und Schriftsteller, Autor von Der Hobbit und Der Herr der Ringe, wird in Bloemfontein in Südafrika geboren."
    }
   },
   {
-   "year": 1881,
-   "md": "07-07",
+   "year": 1965,
+   "md": "01-04",
    "title": {
-    "it": "Nasce Pinocchio",
-    "en": "Pinocchio is born",
-    "es": "Nace Pinocho",
-    "fr": "Naissance de Pinocchio",
-    "de": "Pinocchio wird geboren"
+    "it": "Muore T.S. Eliot",
+    "en": "T.S. Eliot dies",
+    "es": "Muere T.S. Eliot",
+    "fr": "Mort de T.S. Eliot",
+    "de": "T.S. Eliot stirbt"
    },
    "text": {
-    "it": "Il 7 luglio 1881 il Giornale per i bambini pubblica la prima puntata della storia di Pinocchio, scritta da Carlo Collodi.",
-    "en": "On 7 July 1881 the Giornale per i bambini publishes the first instalment of the story of Pinocchio, written by Carlo Collodi.",
-    "es": "El 7 de julio de 1881 el Giornale per i bambini publica el primer capítulo de la historia de Pinocho, escrita por Carlo Collodi.",
-    "fr": "Le 7 juillet 1881, le Giornale per i bambini publie le premier épisode de l’histoire de Pinocchio, écrite par Carlo Collodi.",
-    "de": "Am 7. Juli 1881 veröffentlicht das Giornale per i bambini die erste Folge der Geschichte von Pinocchio, geschrieben von Carlo Collodi."
+    "it": "Il poeta anglo-americano, premio Nobel 1948 e autore di La terra desolata, muore a Londra.",
+    "en": "The Anglo-American poet, Nobel laureate in 1948 and author of The Waste Land, dies in London.",
+    "es": "El poeta angloamericano, premio Nobel 1948 y autor de La tierra baldía, muere en Londres.",
+    "fr": "Le poète anglo-américain, prix Nobel 1948 et auteur de La Terre vaine, meurt à Londres.",
+    "de": "Der angloamerikanische Dichter, Nobelpreisträger 1948 und Autor von Das wüste Land, stirbt in London."
    }
   },
   {
-   "year": 1883,
-   "md": "11-14",
+   "year": 1886,
+   "md": "01-05",
    "title": {
-    "it": "L’isola del tesoro",
-    "en": "Treasure Island",
-    "es": "La isla del tesoro",
-    "fr": "L’Île au trésor",
-    "de": "Die Schatzinsel"
+    "it": "Esce Lo strano caso del dottor Jekyll e del signor Hyde",
+    "en": "Strange Case of Dr Jekyll and Mr Hyde is published",
+    "es": "Se publica El extraño caso del doctor Jekyll y míster Hyde",
+    "fr": "Parution de L’Étrange Cas du docteur Jekyll et de M. Hyde",
+    "de": "Der seltsame Fall des Dr. Jekyll und Mr. Hyde erscheint"
    },
    "text": {
-    "it": "Il 14 novembre 1883 esce in volume L’isola del tesoro di Robert Louis Stevenson, il romanzo che ha fissato l’immagine dei pirati con mappe e bauli del tesoro.",
-    "en": "On 14 November 1883 Treasure Island by Robert Louis Stevenson is published as a book, the novel that shaped our picture of pirates, treasure maps and chests.",
-    "es": "El 14 de noviembre de 1883 sale en volumen La isla del tesoro de Robert Louis Stevenson, la novela que fijó la imagen de los piratas con mapas y cofres del tesoro.",
-    "fr": "Le 14 novembre 1883 paraît en volume L’Île au trésor de Robert Louis Stevenson, le roman qui a fixé l’image des pirates, des cartes et des coffres au trésor.",
-    "de": "Am 14. November 1883 erscheint als Buch Die Schatzinsel von Robert Louis Stevenson, der Roman, der unser Bild von Piraten, Schatzkarten und Schatztruhen geprägt hat."
+    "it": "Robert Louis Stevenson pubblica a Londra il racconto gotico sul medico che si sdoppia in un altro sé malvagio.",
+    "en": "Robert Louis Stevenson publishes in London the gothic tale of a doctor who splits into a malevolent second self.",
+    "es": "Robert Louis Stevenson publica en Londres el relato gótico del médico que se desdobla en otro yo malvado.",
+    "fr": "Robert Louis Stevenson publie à Londres le récit gothique du médecin qui se dédouble en un autre lui-même, malfaisant.",
+    "de": "Robert Louis Stevenson veröffentlicht in London die Schauergeschichte vom Arzt, der sich in ein böses zweites Ich spaltet."
    }
   },
   {
-   "year": 1897,
-   "md": "05-26",
+   "year": 1891,
+   "md": "01-07",
    "title": {
-    "it": "Esce Dracula",
-    "en": "Dracula is published",
-    "es": "Se publica Drácula",
-    "fr": "Parution de Dracula",
-    "de": "Dracula erscheint"
+    "it": "Nasce Zora Neale Hurston",
+    "en": "Zora Neale Hurston is born",
+    "es": "Nace Zora Neale Hurston",
+    "fr": "Naissance de Zora Neale Hurston",
+    "de": "Zora Neale Hurston wird geboren"
    },
    "text": {
-    "it": "Il 26 maggio 1897 Bram Stoker pubblica Dracula, il romanzo che dà al vampiro del conte transilvano la forma che conosciamo ancora oggi.",
-    "en": "On 26 May 1897 Bram Stoker publishes Dracula, the novel that gives the Transylvanian count the vampire shape we still know today.",
-    "es": "El 26 de mayo de 1897 Bram Stoker publica Drácula, la novela que da al conde transilvano la forma de vampiro que aún conocemos.",
-    "fr": "Le 26 mai 1897, Bram Stoker publie Dracula, le roman qui donne au comte transylvanien la forme de vampire que nous connaissons encore.",
-    "de": "Am 26. Mai 1897 veröffentlicht Bram Stoker Dracula, den Roman, der dem transsilvanischen Grafen die Vampirgestalt gibt, die wir noch heute kennen."
+    "it": "La scrittrice e antropologa afroamericana, figura del Rinascimento di Harlem, è autrice di I loro occhi guardavano Dio.",
+    "en": "The African American writer and anthropologist, a figure of the Harlem Renaissance, is the author of Their Eyes Were Watching God.",
+    "es": "La escritora y antropóloga afroamericana, figura del Renacimiento de Harlem, es autora de Sus ojos miraban a Dios.",
+    "fr": "L’écrivaine et anthropologue afro-américaine, figure de la Renaissance de Harlem, est l’autrice de Their Eyes Were Watching God.",
+    "de": "Die afroamerikanische Schriftstellerin und Anthropologin, eine Gestalt der Harlem Renaissance, schreibt Vor ihren Augen sahen sie Gott."
    }
   },
   {
-   "year": 1913,
-   "md": "11-14",
+   "year": 1824,
+   "md": "01-08",
    "title": {
-    "it": "Proust inizia la Recherche",
-    "en": "Proust begins the Search",
-    "es": "Proust inicia En busca del tiempo perdido",
-    "fr": "Proust lance la Recherche",
-    "de": "Proust beginnt die Recherche"
+    "it": "Nasce Wilkie Collins",
+    "en": "Wilkie Collins is born",
+    "es": "Nace Wilkie Collins",
+    "fr": "Naissance de Wilkie Collins",
+    "de": "Wilkie Collins wird geboren"
    },
    "text": {
-    "it": "Il 14 novembre 1913 esce Dalla parte di Swann, primo volume di Alla ricerca del tempo perduto di Marcel Proust, uno dei romanzi più lunghi mai scritti.",
-    "en": "On 14 November 1913 Swann’s Way is published, the first volume of In Search of Lost Time by Marcel Proust, one of the longest novels ever written.",
-    "es": "El 14 de noviembre de 1913 sale Por el camino de Swann, primer volumen de En busca del tiempo perdido de Marcel Proust, una de las novelas más largas jamás escritas.",
-    "fr": "Le 14 novembre 1913 paraît Du côté de chez Swann, premier volume d’À la recherche du temps perdu de Marcel Proust, l’un des plus longs romans jamais écrits.",
-    "de": "Am 14. November 1913 erscheint Auf der Suche nach der verlorenen Zeit mit dem ersten Band, Unterwegs zu Swann, von Marcel Proust, einem der längsten Romane, die je geschrieben wurden."
+    "it": "Il romanziere britannico, precursore del giallo moderno, firmerà La donna in bianco e La pietra di luna.",
+    "en": "The British novelist, a forerunner of the modern detective story, will write The Woman in White and The Moonstone.",
+    "es": "El novelista británico, precursor de la novela policiaca moderna, escribirá La dama de blanco y La piedra lunar.",
+    "fr": "Le romancier britannique, précurseur du roman policier moderne, écrira La Dame en blanc et La Pierre de lune.",
+    "de": "Der britische Romanautor, ein Wegbereiter des modernen Kriminalromans, schreibt später Die Frau in Weiß und Der Monddiamant."
    }
   },
   {
-   "year": 1922,
-   "md": "02-02",
+   "year": 1981,
+   "md": "01-08",
    "title": {
-    "it": "Esce l’Ulisse",
-    "en": "Ulysses is published",
-    "es": "Se publica el Ulises",
-    "fr": "Parution d’Ulysse",
-    "de": "Ulysses erscheint"
+    "it": "Allende comincia La casa degli spiriti",
+    "en": "Allende begins The House of the Spirits",
+    "es": "Allende empieza La casa de los espíritus",
+    "fr": "Allende commence La Maison aux esprits",
+    "de": "Allende beginnt Das Geisterhaus"
    },
    "text": {
-    "it": "Il 2 febbraio 1922, giorno del quarantesimo compleanno dell’autore, esce a Parigi l’Ulisse di James Joyce, stampato dalla libreria Shakespeare and Company.",
-    "en": "On 2 February 1922, the author’s fortieth birthday, Ulysses by James Joyce is published in Paris by the bookshop Shakespeare and Company.",
-    "es": "El 2 de febrero de 1922, día del cuarenta cumpleaños del autor, sale en París el Ulises de James Joyce, publicado por la librería Shakespeare and Company.",
-    "fr": "Le 2 février 1922, jour des quarante ans de l’auteur, paraît à Paris Ulysse de James Joyce, publié par la librairie Shakespeare and Company.",
-    "de": "Am 2. Februar 1922, dem vierzigsten Geburtstag des Autors, erscheint in Paris der Ulysses von James Joyce, herausgegeben von der Buchhandlung Shakespeare and Company."
+    "it": "Isabel Allende scrive una lettera al nonno morente: da quelle pagine nascerà il suo primo romanzo, pubblicato nel 1982.",
+    "en": "Isabel Allende writes a letter to her dying grandfather; those pages grow into her first novel, published in 1982.",
+    "es": "Isabel Allende escribe una carta a su abuelo moribundo; de esas páginas nacerá su primera novela, publicada en 1982.",
+    "fr": "Isabel Allende écrit une lettre à son grand-père mourant ; de ces pages naîtra son premier roman, publié en 1982.",
+    "de": "Isabel Allende schreibt einen Brief an ihren sterbenden Großvater; aus diesen Seiten entsteht ihr erster Roman, erschienen 1982."
    }
   },
   {
-   "year": 1925,
-   "md": "04-10",
+   "year": 1908,
+   "md": "01-09",
    "title": {
-    "it": "Esce Il grande Gatsby",
-    "en": "The Great Gatsby is published",
-    "es": "Se publica El gran Gatsby",
-    "fr": "Parution de Gatsby le Magnifique",
-    "de": "Der große Gatsby erscheint"
+    "it": "Nasce Simone de Beauvoir",
+    "en": "Simone de Beauvoir is born",
+    "es": "Nace Simone de Beauvoir",
+    "fr": "Naissance de Simone de Beauvoir",
+    "de": "Simone de Beauvoir wird geboren"
    },
    "text": {
-    "it": "Il 10 aprile 1925 F. Scott Fitzgerald pubblica Il grande Gatsby, il racconto dell’America degli anni Venti tra feste, ricchezza e illusioni.",
-    "en": "On 10 April 1925 F. Scott Fitzgerald publishes The Great Gatsby, a portrait of 1920s America made of parties, wealth and illusions.",
-    "es": "El 10 de abril de 1925 F. Scott Fitzgerald publica El gran Gatsby, el retrato de la América de los años veinte entre fiestas, riqueza e ilusiones.",
-    "fr": "Le 10 avril 1925, F. Scott Fitzgerald publie Gatsby le Magnifique, portrait de l’Amérique des années vingt faite de fêtes, de richesse et d’illusions.",
-    "de": "Am 10. April 1925 veröffentlicht F. Scott Fitzgerald Der große Gatsby, ein Porträt Amerikas der Zwanzigerjahre mit Partys, Reichtum und Illusionen."
+    "it": "La filosofa e scrittrice francese, autrice de Il secondo sesso, sarà una delle voci del femminismo del Novecento.",
+    "en": "The French philosopher and writer, author of The Second Sex, will be a leading voice of 20th-century feminism.",
+    "es": "La filósofa y escritora francesa, autora de El segundo sexo, será una de las voces del feminismo del siglo XX.",
+    "fr": "La philosophe et écrivaine française, autrice du Deuxième Sexe, sera l’une des grandes voix du féminisme du XXe siècle.",
+    "de": "Die französische Philosophin und Schriftstellerin, Autorin von Das andere Geschlecht, wird zu einer Stimme des Feminismus im 20. Jahrhundert."
    }
   },
   {
-   "year": 1937,
-   "md": "09-21",
+   "year": 1776,
+   "md": "01-10",
    "title": {
-    "it": "Esce Lo Hobbit",
-    "en": "The Hobbit is published",
-    "es": "Se publica El hobbit",
-    "fr": "Parution du Hobbit",
-    "de": "Der Hobbit erscheint"
+    "it": "Esce Common Sense di Thomas Paine",
+    "en": "Thomas Paine’s Common Sense appears",
+    "es": "Sale a la luz Sentido común de Thomas Paine",
+    "fr": "Parution de Common Sense de Thomas Paine",
+    "de": "Thomas Paines Common Sense erscheint"
    },
    "text": {
-    "it": "Il 21 settembre 1937 J. R. R. Tolkien pubblica Lo Hobbit: nasce così il viaggio di Bilbo Baggins, che apre la strada al Signore degli Anelli.",
-    "en": "On 21 September 1937 J. R. R. Tolkien publishes The Hobbit: Bilbo Baggins’s journey is born and paves the way for The Lord of the Rings.",
-    "es": "El 21 de septiembre de 1937 J. R. R. Tolkien publica El hobbit: nace así el viaje de Bilbo Bolsón, que abre el camino a El Señor de los Anillos.",
-    "fr": "Le 21 septembre 1937, J. R. R. Tolkien publie Le Hobbit : le voyage de Bilbon Sacquet ouvre la voie au Seigneur des anneaux.",
-    "de": "Am 21. September 1937 veröffentlicht J. R. R. Tolkien Der Hobbit: Bilbo Beutlins Reise ebnet den Weg für Der Herr der Ringe."
+    "it": "Il pamphlet che sostiene l’indipendenza delle colonie americane diventa uno degli scritti più letti della Rivoluzione.",
+    "en": "The pamphlet arguing for the independence of the American colonies becomes one of the most widely read texts of the Revolution.",
+    "es": "El panfleto que defiende la independencia de las colonias americanas se convierte en uno de los escritos más leídos de la Revolución.",
+    "fr": "Le pamphlet qui plaide pour l’indépendance des colonies américaines devient l’un des textes les plus lus de la Révolution.",
+    "de": "Die Flugschrift für die Unabhängigkeit der amerikanischen Kolonien wird zu einem der meistgelesenen Texte der Revolution."
    }
   },
   {
-   "year": 1943,
-   "md": "04-06",
+   "year": 1928,
+   "md": "01-11",
    "title": {
-    "it": "Il Piccolo Principe",
-    "en": "The Little Prince",
-    "es": "El principito",
-    "fr": "Le Petit Prince",
-    "de": "Der kleine Prinz"
+    "it": "Muore Thomas Hardy",
+    "en": "Thomas Hardy dies",
+    "es": "Muere Thomas Hardy",
+    "fr": "Mort de Thomas Hardy",
+    "de": "Thomas Hardy stirbt"
    },
    "text": {
-    "it": "Il 6 aprile 1943 esce a New York Il Piccolo Principe di Antoine de Saint-Exupéry, uno dei libri più tradotti al mondo.",
-    "en": "On 6 April 1943 The Little Prince by Antoine de Saint-Exupéry is published in New York, one of the most translated books in the world.",
-    "es": "El 6 de abril de 1943 sale en Nueva York El principito de Antoine de Saint-Exupéry, uno de los libros más traducidos del mundo.",
-    "fr": "Le 6 avril 1943 paraît à New York Le Petit Prince d’Antoine de Saint-Exupéry, l’un des livres les plus traduits au monde.",
-    "de": "Am 6. April 1943 erscheint in New York Der kleine Prinz von Antoine de Saint-Exupéry, eines der am häufigsten übersetzten Bücher der Welt."
+    "it": "Il romanziere e poeta inglese, autore di Tess dei d’Urberville e Via dalla pazza folla, muore nel Dorset.",
+    "en": "The English novelist and poet, author of Tess of the d’Urbervilles and Far from the Madding Crowd, dies in Dorset.",
+    "es": "El novelista y poeta inglés, autor de Tess de los d’Urberville y Lejos del mundanal ruido, muere en Dorset.",
+    "fr": "Le romancier et poète anglais, auteur de Tess d’Urberville et de Loin de la foule déchaînée, meurt dans le Dorset.",
+    "de": "Der englische Romanautor und Dichter, Autor von Tess von den d’Urbervilles und Am grünen Rand der Welt, stirbt in Dorset."
    }
   },
   {
-   "year": 1949,
-   "md": "06-08",
+   "year": 2007,
+   "md": "01-11",
    "title": {
-    "it": "Esce 1984",
-    "en": "Nineteen Eighty-Four is published",
-    "es": "Se publica 1984",
-    "fr": "Parution de 1984",
-    "de": "1984 erscheint"
+    "it": "Rowling finisce Harry Potter e i Doni della Morte",
+    "en": "Rowling finishes Harry Potter and the Deathly Hallows",
+    "es": "Rowling termina Harry Potter y las Reliquias de la Muerte",
+    "fr": "Rowling termine Harry Potter et les Reliques de la Mort",
+    "de": "Rowling beendet Harry Potter und die Heiligtümer des Todes"
    },
    "text": {
-    "it": "L’8 giugno 1949 George Orwell pubblica 1984, il romanzo sul Grande Fratello che ha dato al linguaggio parole come “neolingua” e “bispensiero”.",
-    "en": "On 8 June 1949 George Orwell publishes Nineteen Eighty-Four, the novel about Big Brother that gave language words such as “Newspeak” and “doublethink”.",
-    "es": "El 8 de junio de 1949 George Orwell publica 1984, la novela sobre el Gran Hermano que dio al idioma palabras como «neolengua» y «doblepensar».",
-    "fr": "Le 8 juin 1949, George Orwell publie 1984, le roman sur Big Brother qui a donné à la langue des mots comme « novlangue » et « double pensée ».",
-    "de": "Am 8. Juni 1949 veröffentlicht George Orwell 1984, den Roman über den Großen Bruder, der der Sprache Wörter wie „Neusprech“ und „Doppeldenk“ schenkte."
+    "it": "In una camera d’albergo a Edimburgo l’autrice termina il settimo e ultimo libro della saga, che esce nello stesso anno.",
+    "en": "In an Edinburgh hotel room the author completes the seventh and last book of the series, published later that year.",
+    "es": "En una habitación de hotel en Edimburgo la autora termina el séptimo y último libro de la saga, publicado ese mismo año.",
+    "fr": "Dans une chambre d’hôtel à Édimbourg, l’autrice achève le septième et dernier tome de la saga, publié la même année.",
+    "de": "In einem Hotelzimmer in Edinburgh schließt die Autorin den siebten und letzten Band der Reihe ab, der noch im selben Jahr erscheint."
    }
   },
   {
-   "year": 1954,
-   "md": "07-29",
+   "year": 1876,
+   "md": "01-12",
    "title": {
-    "it": "Esce La Compagnia dell’Anello",
-    "en": "The Fellowship of the Ring is published",
-    "es": "Se publica La Comunidad del Anillo",
-    "fr": "Parution de La Communauté de l’Anneau",
-    "de": "Die Gefährten erscheint"
+    "it": "Nasce Jack London",
+    "en": "Jack London is born",
+    "es": "Nace Jack London",
+    "fr": "Naissance de Jack London",
+    "de": "Jack London wird geboren"
    },
    "text": {
-    "it": "Il 29 luglio 1954 esce La Compagnia dell’Anello, il primo volume del Signore degli Anelli di J. R. R. Tolkien.",
-    "en": "On 29 July 1954 The Fellowship of the Ring is published, the first volume of The Lord of the Rings by J. R. R. Tolkien.",
-    "es": "El 29 de julio de 1954 sale La Comunidad del Anillo, primer volumen de El Señor de los Anillos de J. R. R. Tolkien.",
-    "fr": "Le 29 juillet 1954 paraît La Communauté de l’Anneau, premier tome du Seigneur des anneaux de J. R. R. Tolkien.",
-    "de": "Am 29. Juli 1954 erscheint Die Gefährten, der erste Band von Der Herr der Ringe von J. R. R. Tolkien."
+    "it": "Lo scrittore americano, autore di Il richiamo della foresta e Zanna Bianca, nasce a San Francisco.",
+    "en": "The American writer, author of The Call of the Wild and White Fang, is born in San Francisco.",
+    "es": "El escritor estadounidense, autor de La llamada de lo salvaje y Colmillo Blanco, nace en San Francisco.",
+    "fr": "L’écrivain américain, auteur de L’Appel de la forêt et de Croc-Blanc, naît à San Francisco.",
+    "de": "Der amerikanische Schriftsteller, Autor von Ruf der Wildnis und Wolfsblut, wird in San Francisco geboren."
    }
   },
   {
-   "year": 1995,
-   "md": "04-23",
+   "year": 1976,
+   "md": "01-12",
    "title": {
-    "it": "Giornata mondiale del libro",
-    "en": "World Book Day",
-    "es": "Día Mundial del Libro",
-    "fr": "Journée mondiale du livre",
-    "de": "Welttag des Buches"
+    "it": "Muore Agatha Christie",
+    "en": "Agatha Christie dies",
+    "es": "Muere Agatha Christie",
+    "fr": "Mort d’Agatha Christie",
+    "de": "Agatha Christie stirbt"
    },
    "text": {
-    "it": "Nel 1995 l’UNESCO sceglie il 23 aprile come Giornata mondiale del libro e del diritto d’autore, oggi celebrata in moltissimi paesi.",
-    "en": "In 1995 UNESCO chooses 23 April as World Book and Copyright Day, now celebrated in many countries.",
-    "es": "En 1995 la UNESCO elige el 23 de abril como Día Mundial del Libro y del Derecho de Autor, hoy celebrado en muchísimos países.",
-    "fr": "En 1995, l’UNESCO choisit le 23 avril comme Journée mondiale du livre et du droit d’auteur, aujourd’hui célébrée dans de très nombreux pays.",
-    "de": "1995 wählt die UNESCO den 23. April zum Welttag des Buches und des Urheberrechts, der heute in sehr vielen Ländern gefeiert wird."
+    "it": "La regina del giallo, creatrice di Hercule Poirot e Miss Marple, muore nella sua casa nell’Oxfordshire.",
+    "en": "The queen of crime, creator of Hercule Poirot and Miss Marple, dies at her home in Oxfordshire.",
+    "es": "La reina del crimen, creadora de Hercule Poirot y Miss Marple, muere en su casa de Oxfordshire.",
+    "fr": "La reine du crime, créatrice d’Hercule Poirot et de Miss Marple, meurt chez elle, dans l’Oxfordshire.",
+    "de": "Die Königin des Kriminalromans, Schöpferin von Hercule Poirot und Miss Marple, stirbt in ihrem Haus in Oxfordshire."
    }
   },
   {
-   "year": 1997,
-   "md": "06-26",
+   "year": 1898,
+   "md": "01-13",
    "title": {
-    "it": "Esce Harry Potter",
-    "en": "Harry Potter is published",
-    "es": "Se publica Harry Potter",
-    "fr": "Parution de Harry Potter",
-    "de": "Harry Potter erscheint"
+    "it": "Zola pubblica J’accuse…!",
+    "en": "Zola publishes J’accuse…!",
+    "es": "Zola publica ¡Yo acuso…!",
+    "fr": "Zola publie J’accuse…!",
+    "de": "Zola veröffentlicht J’accuse…!"
    },
    "text": {
-    "it": "Il 26 giugno 1997 esce nel Regno Unito Harry Potter e la pietra filosofale di J. K. Rowling: la tiratura iniziale è di poche centinaia di copie.",
-    "en": "On 26 June 1997 Harry Potter and the Philosopher’s Stone by J. K. Rowling is published in the United Kingdom, with a first print run of only a few hundred copies.",
-    "es": "El 26 de junio de 1997 sale en el Reino Unido Harry Potter y la piedra filosofal de J. K. Rowling, con una primera tirada de pocos cientos de ejemplares.",
-    "fr": "Le 26 juin 1997 paraît au Royaume-Uni Harry Potter à l’école des sorciers de J. K. Rowling, avec un premier tirage de quelques centaines d’exemplaires seulement.",
-    "de": "Am 26. Juni 1997 erscheint im Vereinigten Königreich Harry Potter und der Stein der Weisen von J. K. Rowling, mit einer ersten Auflage von nur wenigen hundert Exemplaren."
+    "it": "Sul quotidiano L’Aurore lo scrittore francese difende con una lettera aperta Alfred Dreyfus, ingiustamente condannato.",
+    "en": "In the newspaper L’Aurore the French writer defends the wrongly convicted Alfred Dreyfus in an open letter.",
+    "es": "En el diario L’Aurore el escritor francés defiende en una carta abierta a Alfred Dreyfus, injustamente condenado.",
+    "fr": "Dans le journal L’Aurore, l’écrivain français défend par une lettre ouverte Alfred Dreyfus, injustement condamné.",
+    "de": "In der Zeitung L’Aurore verteidigt der französische Schriftsteller in einem offenen Brief den zu Unrecht verurteilten Alfred Dreyfus."
    }
   },
   {
-   "year": 1719,
-   "md": "04-25",
+   "year": 1941,
+   "md": "01-13",
    "title": {
-    "it": "Esce Robinson Crusoe",
-    "en": "Robinson Crusoe is published",
-    "es": "Se publica Robinson Crusoe",
-    "fr": "Parution de Robinson Crusoé",
-    "de": "Robinson Crusoe erscheint"
+    "it": "Muore James Joyce",
+    "en": "James Joyce dies",
+    "es": "Muere James Joyce",
+    "fr": "Mort de James Joyce",
+    "de": "James Joyce stirbt"
    },
    "text": {
-    "it": "Il 25 aprile 1719 esce a Londra Robinson Crusoe di Daniel Defoe, spesso considerato il primo romanzo in lingua inglese.",
-    "en": "On 25 April 1719 Daniel Defoe’s Robinson Crusoe is published in London, often called the first novel in English.",
-    "es": "El 25 de abril de 1719 se publica en Londres Robinson Crusoe de Daniel Defoe, considerada a menudo la primera novela en lengua inglesa.",
-    "fr": "Le 25 avril 1719 paraît à Londres Robinson Crusoé de Daniel Defoe, souvent considéré comme le premier roman de langue anglaise.",
-    "de": "Am 25. April 1719 erscheint in London Daniel Defoes Robinson Crusoe, oft als erster englischsprachiger Roman bezeichnet."
+    "it": "Lo scrittore irlandese, autore di Ulisse e Gente di Dublino, muore a Zurigo, dove viveva in esilio.",
+    "en": "The Irish writer, author of Ulysses and Dubliners, dies in Zurich, where he was living in exile.",
+    "es": "El escritor irlandés, autor de Ulises y Dublineses, muere en Zúrich, donde vivía exiliado.",
+    "fr": "L’écrivain irlandais, auteur d’Ulysse et de Gens de Dublin, meurt à Zurich, où il vivait en exil.",
+    "de": "Der irische Schriftsteller, Autor von Ulysses und Dubliner, stirbt in Zürich, wo er im Exil lebte."
    }
   },
   {
-   "year": 1726,
-   "md": "10-28",
+   "year": 1898,
+   "md": "01-14",
    "title": {
-    "it": "Esce I viaggi di Gulliver",
-    "en": "Gulliver’s Travels is published",
-    "es": "Se publican los viajes de Gulliver",
-    "fr": "Parution des Voyages de Gulliver",
-    "de": "Gullivers Reisen erscheint"
+    "it": "Muore Lewis Carroll",
+    "en": "Lewis Carroll dies",
+    "es": "Muere Lewis Carroll",
+    "fr": "Mort de Lewis Carroll",
+    "de": "Lewis Carroll stirbt"
    },
    "text": {
-    "it": "Il 28 ottobre 1726 esce a Londra, senza il nome dell’autore, I viaggi di Gulliver di Jonathan Swift: una satira in forma di racconto di viaggio.",
-    "en": "On 28 October 1726 Jonathan Swift’s Gulliver’s Travels is published in London without the author’s name: a satire disguised as a travel story.",
-    "es": "El 28 de octubre de 1726 se publica en Londres, sin el nombre del autor, Los viajes de Gulliver de Jonathan Swift: una sátira disfrazada de relato de viajes.",
-    "fr": "Le 28 octobre 1726 paraissent à Londres, sans nom d’auteur, Les Voyages de Gulliver de Jonathan Swift : une satire déguisée en récit de voyage.",
-    "de": "Am 28. Oktober 1726 erscheint in London ohne Nennung des Autors Jonathan Swifts Gullivers Reisen: eine Satire in Form eines Reiseberichts."
+    "it": "Il matematico Charles Dodgson, autore di Alice nel Paese delle Meraviglie, muore a Guildford.",
+    "en": "The mathematician Charles Dodgson, author of Alice’s Adventures in Wonderland, dies in Guildford.",
+    "es": "El matemático Charles Dodgson, autor de Alicia en el país de las maravillas, muere en Guildford.",
+    "fr": "Le mathématicien Charles Dodgson, auteur d’Alice au pays des merveilles, meurt à Guildford.",
+    "de": "Der Mathematiker Charles Dodgson, Autor von Alice im Wunderland, stirbt in Guildford."
    }
   },
   {
-   "year": 1812,
-   "md": "02-07",
+   "year": 1831,
+   "md": "01-15",
    "title": {
-    "it": "Nasce Charles Dickens",
-    "en": "Charles Dickens is born",
-    "es": "Nace Charles Dickens",
-    "fr": "Naissance de Charles Dickens",
-    "de": "Charles Dickens wird geboren"
+    "it": "Hugo finisce Notre-Dame de Paris",
+    "en": "Hugo finishes The Hunchback of Notre-Dame",
+    "es": "Hugo termina Nuestra Señora de París",
+    "fr": "Hugo achève Notre-Dame de Paris",
+    "de": "Hugo vollendet Der Glöckner von Notre-Dame"
    },
    "text": {
-    "it": "Il 7 febbraio 1812 nasce a Portsmouth Charles Dickens, autore di Oliver Twist, Canto di Natale e Grandi speranze.",
-    "en": "On 7 February 1812 Charles Dickens, author of Oliver Twist, A Christmas Carol and Great Expectations, is born in Portsmouth.",
-    "es": "El 7 de febrero de 1812 nace en Portsmouth Charles Dickens, autor de Oliver Twist, Cuento de Navidad y Grandes esperanzas.",
-    "fr": "Le 7 février 1812 naît à Portsmouth Charles Dickens, auteur d’Oliver Twist, d’Un chant de Noël et des Grandes Espérances.",
-    "de": "Am 7. Februar 1812 wird in Portsmouth Charles Dickens geboren, Autor von Oliver Twist, Eine Weihnachtsgeschichte und Große Erwartungen."
+    "it": "Lo scrittore francese conclude il romanzo ambientato nella Parigi medievale, che uscirà poche settimane dopo.",
+    "en": "The French writer completes the novel set in medieval Paris, which will appear a few weeks later.",
+    "es": "El escritor francés concluye la novela ambientada en el París medieval, que se publicará unas semanas después.",
+    "fr": "L’écrivain français termine le roman situé dans le Paris médiéval, qui paraîtra quelques semaines plus tard.",
+    "de": "Der französische Schriftsteller schließt den Roman im mittelalterlichen Paris ab, der wenige Wochen später erscheint."
    }
   },
   {
-   "year": 1821,
-   "md": "11-11",
+   "year": 1820,
+   "md": "01-17",
    "title": {
-    "it": "Nasce Dostoevskij",
-    "en": "Dostoevsky is born",
-    "es": "Nace Dostoievski",
-    "fr": "Naissance de Dostoïevski",
-    "de": "Dostojewski wird geboren"
+    "it": "Nasce Anne Brontë",
+    "en": "Anne Brontë is born",
+    "es": "Nace Anne Brontë",
+    "fr": "Naissance d’Anne Brontë",
+    "de": "Anne Brontë wird geboren"
    },
    "text": {
-    "it": "L’11 novembre 1821 nasce a Mosca Fëdor Dostoevskij, l’autore di Delitto e castigo e dei Fratelli Karamazov.",
-    "en": "On 11 November 1821 Fyodor Dostoevsky, author of Crime and Punishment and The Brothers Karamazov, is born in Moscow.",
-    "es": "El 11 de noviembre de 1821 nace en Moscú Fiódor Dostoievski, autor de Crimen y castigo y de Los hermanos Karamázov.",
-    "fr": "Le 11 novembre 1821 naît à Moscou Fiodor Dostoïevski, auteur de Crime et Châtiment et des Frères Karamazov.",
-    "de": "Am 11. November 1821 wird in Moskau Fjodor Dostojewski geboren, der Autor von Schuld und Sühne und Die Brüder Karamasow."
+    "it": "La più giovane delle sorelle Brontë, autrice di Agnes Grey e La signora di Wildfell Hall, nasce a Thornton.",
+    "en": "The youngest of the Brontë sisters, author of Agnes Grey and The Tenant of Wildfell Hall, is born at Thornton.",
+    "es": "La menor de las hermanas Brontë, autora de Agnes Grey y La inquilina de Wildfell Hall, nace en Thornton.",
+    "fr": "La plus jeune des sœurs Brontë, autrice d’Agnes Grey et de La Locataire de Wildfell Hall, naît à Thornton.",
+    "de": "Die jüngste der Brontë-Schwestern, Autorin von Agnes Grey und Die Herrin von Wildfell Hall, wird in Thornton geboren."
    }
   },
   {
-   "year": 1835,
-   "md": "11-30",
+   "year": 1882,
+   "md": "01-18",
    "title": {
-    "it": "Nasce Mark Twain",
-    "en": "Mark Twain is born",
-    "es": "Nace Mark Twain",
-    "fr": "Naissance de Mark Twain",
-    "de": "Mark Twain wird geboren"
+    "it": "Nasce A.A. Milne",
+    "en": "A.A. Milne is born",
+    "es": "Nace A.A. Milne",
+    "fr": "Naissance d’A.A. Milne",
+    "de": "A.A. Milne wird geboren"
    },
    "text": {
-    "it": "Il 30 novembre 1835 nasce in Missouri Samuel Clemens, che il mondo conoscerà come Mark Twain, autore di Tom Sawyer e Huckleberry Finn.",
-    "en": "On 30 November 1835 Samuel Clemens, whom the world will know as Mark Twain, author of Tom Sawyer and Huckleberry Finn, is born in Missouri.",
-    "es": "El 30 de noviembre de 1835 nace en Misuri Samuel Clemens, al que el mundo conocerá como Mark Twain, autor de Tom Sawyer y Huckleberry Finn.",
-    "fr": "Le 30 novembre 1835 naît dans le Missouri Samuel Clemens, que le monde connaîtra sous le nom de Mark Twain, auteur de Tom Sawyer et de Huckleberry Finn.",
-    "de": "Am 30. November 1835 wird in Missouri Samuel Clemens geboren, den die Welt als Mark Twain kennen wird, Autor von Tom Sawyer und Huckleberry Finn."
+    "it": "Lo scrittore britannico, creatore dell’orsetto Winnie-the-Pooh, nasce a Londra.",
+    "en": "The British writer, creator of the bear Winnie-the-Pooh, is born in London.",
+    "es": "El escritor británico, creador del osito Winnie-the-Pooh, nace en Londres.",
+    "fr": "L’écrivain britannique, créateur de l’ourson Winnie l’Ourson, naît à Londres.",
+    "de": "Der britische Schriftsteller, Schöpfer des Bären Winnie-the-Pooh, wird in London geboren."
    }
   },
   {
-   "year": 1847,
-   "md": "10-16",
+   "year": 1936,
+   "md": "01-18",
    "title": {
-    "it": "Esce Jane Eyre",
-    "en": "Jane Eyre is published",
-    "es": "Se publica Jane Eyre",
-    "fr": "Parution de Jane Eyre",
-    "de": "Jane Eyre erscheint"
+    "it": "Muore Rudyard Kipling",
+    "en": "Rudyard Kipling dies",
+    "es": "Muere Rudyard Kipling",
+    "fr": "Mort de Rudyard Kipling",
+    "de": "Rudyard Kipling stirbt"
    },
    "text": {
-    "it": "Il 16 ottobre 1847 esce Jane Eyre, firmato con lo pseudonimo maschile Currer Bell: dietro c’è Charlotte Brontë.",
-    "en": "On 16 October 1847 Jane Eyre is published under the male pseudonym Currer Bell: behind it is Charlotte Brontë.",
-    "es": "El 16 de octubre de 1847 se publica Jane Eyre, firmada con el seudónimo masculino Currer Bell: detrás está Charlotte Brontë.",
-    "fr": "Le 16 octobre 1847 paraît Jane Eyre, signé du pseudonyme masculin Currer Bell : derrière se cache Charlotte Brontë.",
-    "de": "Am 16. Oktober 1847 erscheint Jane Eyre unter dem männlichen Pseudonym Currer Bell: Dahinter steckt Charlotte Brontë."
+    "it": "Lo scrittore britannico, premio Nobel 1907 e autore di Il libro della giungla e Kim, muore a Londra.",
+    "en": "The British writer, Nobel laureate in 1907 and author of The Jungle Book and Kim, dies in London.",
+    "es": "El escritor británico, premio Nobel 1907 y autor de El libro de la selva y Kim, muere en Londres.",
+    "fr": "L’écrivain britannique, prix Nobel 1907 et auteur du Livre de la jungle et de Kim, meurt à Londres.",
+    "de": "Der britische Schriftsteller, Nobelpreisträger 1907 und Autor von Das Dschungelbuch und Kim, stirbt in London."
+   }
+  },
+  {
+   "year": 1809,
+   "md": "01-19",
+   "title": {
+    "it": "Nasce Edgar Allan Poe",
+    "en": "Edgar Allan Poe is born",
+    "es": "Nace Edgar Allan Poe",
+    "fr": "Naissance d’Edgar Allan Poe",
+    "de": "Edgar Allan Poe wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore americano, maestro del racconto dell’orrore e del giallo, firmerà Il corvo e I delitti della Rue Morgue.",
+    "en": "The American writer, master of horror and detective fiction, will write The Raven and The Murders in the Rue Morgue.",
+    "es": "El escritor estadounidense, maestro del terror y del relato policiaco, escribirá El cuervo y Los crímenes de la calle Morgue.",
+    "fr": "L’écrivain américain, maître du récit d’horreur et policier, écrira Le Corbeau et Double assassinat dans la rue Morgue.",
+    "de": "Der amerikanische Schriftsteller, Meister der Schauer- und Detektivgeschichte, schreibt später Der Rabe und Die Morde in der Rue Morgue."
+   }
+  },
+  {
+   "year": 1961,
+   "md": "01-20",
+   "title": {
+    "it": "Robert Frost all’insediamento di Kennedy",
+    "en": "Robert Frost at Kennedy’s inauguration",
+    "es": "Robert Frost en la investidura de Kennedy",
+    "fr": "Robert Frost à l’investiture de Kennedy",
+    "de": "Robert Frost bei Kennedys Amtseinführung"
+   },
+   "text": {
+    "it": "Il poeta recita i suoi versi alla cerimonia di insediamento del presidente: è il primo poeta a farlo.",
+    "en": "The poet recites his verses at the president’s inauguration ceremony, the first poet to do so.",
+    "es": "El poeta recita sus versos en la ceremonia de investidura del presidente: es el primer poeta en hacerlo.",
+    "fr": "Le poète récite ses vers lors de la cérémonie d’investiture du président : il est le premier poète à le faire.",
+    "de": "Der Dichter trägt bei der Vereidigung des Präsidenten seine Verse vor, als erster Dichter überhaupt."
+   }
+  },
+  {
+   "year": 1950,
+   "md": "01-21",
+   "title": {
+    "it": "Muore George Orwell",
+    "en": "George Orwell dies",
+    "es": "Muere George Orwell",
+    "fr": "Mort de George Orwell",
+    "de": "George Orwell stirbt"
+   },
+   "text": {
+    "it": "Lo scrittore britannico, autore di La fattoria degli animali e 1984, muore a Londra a soli 46 anni.",
+    "en": "The British writer, author of Animal Farm and Nineteen Eighty-Four, dies in London aged only 46.",
+    "es": "El escritor británico, autor de Rebelión en la granja y 1984, muere en Londres con solo 46 años.",
+    "fr": "L’écrivain britannique, auteur de La Ferme des animaux et de 1984, meurt à Londres à seulement 46 ans.",
+    "de": "Der britische Schriftsteller, Autor von Farm der Tiere und 1984, stirbt mit nur 46 Jahren in London."
+   }
+  },
+  {
+   "year": 1788,
+   "md": "01-22",
+   "title": {
+    "it": "Nasce Lord Byron",
+    "en": "Lord Byron is born",
+    "es": "Nace Lord Byron",
+    "fr": "Naissance de Lord Byron",
+    "de": "Lord Byron wird geboren"
+   },
+   "text": {
+    "it": "Il poeta britannico, figura simbolo del Romanticismo, scriverà Don Juan e Il pellegrinaggio del giovane Aroldo.",
+    "en": "The British poet, a symbol of Romanticism, will write Don Juan and Childe Harold’s Pilgrimage.",
+    "es": "El poeta británico, figura emblemática del Romanticismo, escribirá Don Juan y La peregrinación de Childe Harold.",
+    "fr": "Le poète britannique, figure emblématique du romantisme, écrira Don Juan et Le Pèlerinage de Childe Harold.",
+    "de": "Der britische Dichter, ein Sinnbild der Romantik, schreibt später Don Juan und Childe Harolds Pilgerfahrt."
+   }
+  },
+  {
+   "year": 1953,
+   "md": "01-22",
+   "title": {
+    "it": "Debutta Il crogiuolo di Arthur Miller",
+    "en": "Arthur Miller’s The Crucible premieres",
+    "es": "Se estrena El crisol de Arthur Miller",
+    "fr": "Première des Sorcières de Salem d’Arthur Miller",
+    "de": "Uraufführung von Arthur Millers Hexenjagd"
+   },
+   "text": {
+    "it": "A Broadway va in scena il dramma sui processi alle streghe di Salem, allegoria della paura collettiva e della caccia alle streghe politica.",
+    "en": "On Broadway opens the play about the Salem witch trials, an allegory of collective fear and political witch-hunts.",
+    "es": "En Broadway se estrena el drama sobre los juicios de las brujas de Salem, alegoría del miedo colectivo y de la caza de brujas política.",
+    "fr": "À Broadway est créé le drame sur les procès des sorcières de Salem, allégorie de la peur collective et de la chasse aux sorcières politique.",
+    "de": "Am Broadway wird das Drama über die Hexenprozesse von Salem uraufgeführt, eine Allegorie auf kollektive Angst und politische Hexenjagd."
+   }
+  },
+  {
+   "year": 1930,
+   "md": "01-23",
+   "title": {
+    "it": "Nasce Derek Walcott",
+    "en": "Derek Walcott is born",
+    "es": "Nace Derek Walcott",
+    "fr": "Naissance de Derek Walcott",
+    "de": "Derek Walcott wird geboren"
+   },
+   "text": {
+    "it": "Il poeta e drammaturgo di Santa Lucia, Nobel 1992, scriverà il poema epico Omeros.",
+    "en": "The poet and playwright from Saint Lucia, Nobel laureate in 1992, will write the epic poem Omeros.",
+    "es": "El poeta y dramaturgo de Santa Lucía, premio Nobel 1992, escribirá el poema épico Omeros.",
+    "fr": "Le poète et dramaturge de Sainte-Lucie, prix Nobel 1992, écrira le poème épique Omeros.",
+    "de": "Der Dichter und Dramatiker aus St. Lucia, Nobelpreisträger 1992, schreibt später das Epos Omeros."
+   }
+  },
+  {
+   "year": 1776,
+   "md": "01-24",
+   "title": {
+    "it": "Nasce E.T.A. Hoffmann",
+    "en": "E.T.A. Hoffmann is born",
+    "es": "Nace E.T.A. Hoffmann",
+    "fr": "Naissance d’E.T.A. Hoffmann",
+    "de": "E.T.A. Hoffmann wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore tedesco del Romanticismo fantastico, autore de L’uomo della sabbia, nasce a Königsberg.",
+    "en": "The German writer of fantastic Romanticism, author of The Sandman, is born in Königsberg.",
+    "es": "El escritor alemán del Romanticismo fantástico, autor de El hombre de arena, nace en Königsberg.",
+    "fr": "L’écrivain allemand du romantisme fantastique, auteur du Marchand de sable, naît à Königsberg.",
+    "de": "Der deutsche Dichter der fantastischen Romantik, Autor von Der Sandmann, wird in Königsberg geboren."
+   }
+  },
+  {
+   "year": 1862,
+   "md": "01-24",
+   "title": {
+    "it": "Nasce Edith Wharton",
+    "en": "Edith Wharton is born",
+    "es": "Nace Edith Wharton",
+    "fr": "Naissance d’Edith Wharton",
+    "de": "Edith Wharton wird geboren"
+   },
+   "text": {
+    "it": "La scrittrice americana, prima donna a vincere il Pulitzer per la narrativa con L’età dell’innocenza, nasce a New York.",
+    "en": "The American writer, first woman to win the Pulitzer for fiction with The Age of Innocence, is born in New York.",
+    "es": "La escritora estadounidense, primera mujer en ganar el Pulitzer de ficción con La edad de la inocencia, nace en Nueva York.",
+    "fr": "L’écrivaine américaine, première femme à remporter le Pulitzer de fiction avec Le Temps de l’innocence, naît à New York.",
+    "de": "Die amerikanische Schriftstellerin, erste Frau mit dem Pulitzer-Preis für Belletristik für Zeit der Unschuld, wird in New York geboren."
+   }
+  },
+  {
+   "year": 1759,
+   "md": "01-25",
+   "title": {
+    "it": "Nasce Robert Burns",
+    "en": "Robert Burns is born",
+    "es": "Nace Robert Burns",
+    "fr": "Naissance de Robert Burns",
+    "de": "Robert Burns wird geboren"
+   },
+   "text": {
+    "it": "Il poeta nazionale scozzese viene ricordato ogni anno con la tradizionale Burns Night.",
+    "en": "Scotland’s national poet is remembered every year with the traditional Burns Night.",
+    "es": "El poeta nacional escocés es recordado cada año con la tradicional Burns Night.",
+    "fr": "Le poète national écossais est célébré chaque année lors de la traditionnelle Burns Night.",
+    "de": "Schottlands Nationaldichter wird jedes Jahr mit der traditionellen Burns Night gefeiert."
    }
   },
   {
@@ -415,111 +541,1497 @@
    }
   },
   {
-   "year": 1883,
-   "md": "07-03",
+   "year": 1954,
+   "md": "01-25",
    "title": {
-    "it": "Nasce Franz Kafka",
-    "en": "Franz Kafka is born",
-    "es": "Nace Franz Kafka",
-    "fr": "Naissance de Franz Kafka",
-    "de": "Franz Kafka wird geboren"
+    "it": "Under Milk Wood alla radio",
+    "en": "Under Milk Wood on the radio",
+    "es": "Under Milk Wood en la radio",
+    "fr": "Under Milk Wood à la radio",
+    "de": "Under Milk Wood im Radio"
    },
    "text": {
-    "it": "Il 3 luglio 1883 nasce a Praga Franz Kafka, l’autore di La metamorfosi e Il processo. Quasi tutte le sue opere escono dopo la morte.",
-    "en": "On 3 July 1883 Franz Kafka, author of The Metamorphosis and The Trial, is born in Prague. Nearly all his work is published after his death.",
-    "es": "El 3 de julio de 1883 nace en Praga Franz Kafka, autor de La metamorfosis y El proceso. Casi toda su obra se publica tras su muerte.",
-    "fr": "Le 3 juillet 1883 naît à Prague Franz Kafka, auteur de La Métamorphose et du Procès. Presque toute son œuvre paraît après sa mort.",
-    "de": "Am 3. Juli 1883 wird in Prag Franz Kafka geboren, der Autor von Die Verwandlung und Der Prozess. Fast sein ganzes Werk erscheint erst nach seinem Tod."
+    "it": "La BBC trasmette il dramma in versi di Dylan Thomas, ambientato in un paesino gallese, uno dei capolavori della letteratura gallese.",
+    "en": "The BBC broadcasts Dylan Thomas’s verse play set in a Welsh village, one of the masterpieces of Welsh literature.",
+    "es": "La BBC emite el drama en verso de Dylan Thomas, ambientado en un pueblo galés, una de las obras maestras de la literatura galesa.",
+    "fr": "La BBC diffuse la pièce en vers de Dylan Thomas, située dans un village gallois, l’un des chefs-d’œuvre de la littérature galloise.",
+    "de": "Die BBC sendet Dylan Thomas’ Hörspiel in Versen, angesiedelt in einem walisischen Dorf, ein Meisterwerk der walisischen Literatur."
    }
   },
   {
-   "year": 1884,
-   "md": "12-10",
+   "year": 1832,
+   "md": "01-27",
    "title": {
-    "it": "Esce Huckleberry Finn",
-    "en": "Huckleberry Finn is published",
-    "es": "Se publica Huckleberry Finn",
-    "fr": "Parution de Huckleberry Finn",
-    "de": "Huckleberry Finn erscheint"
+    "it": "Nasce Lewis Carroll",
+    "en": "Lewis Carroll is born",
+    "es": "Nace Lewis Carroll",
+    "fr": "Naissance de Lewis Carroll",
+    "de": "Lewis Carroll wird geboren"
    },
    "text": {
-    "it": "Il 10 dicembre 1884 esce nel Regno Unito Le avventure di Huckleberry Finn di Mark Twain, che negli Stati Uniti arriverà a febbraio.",
-    "en": "On 10 December 1884 Mark Twain’s Adventures of Huckleberry Finn is published in the United Kingdom, with the US edition following in February.",
-    "es": "El 10 de diciembre de 1884 se publica en el Reino Unido Las aventuras de Huckleberry Finn de Mark Twain; en Estados Unidos llegará en febrero.",
-    "fr": "Le 10 décembre 1884 paraît au Royaume-Uni Les Aventures de Huckleberry Finn de Mark Twain ; l’édition américaine suivra en février.",
-    "de": "Am 10. Dezember 1884 erscheint im Vereinigten Königreich Mark Twains Die Abenteuer des Huckleberry Finn; die US-Ausgabe folgt im Februar."
+    "it": "Charles Dodgson, matematico e scrittore, il futuro autore di Alice nel Paese delle Meraviglie, nasce a Daresbury.",
+    "en": "Charles Dodgson, mathematician and writer, future author of Alice’s Adventures in Wonderland, is born at Daresbury.",
+    "es": "Charles Dodgson, matemático y escritor, futuro autor de Alicia en el país de las maravillas, nace en Daresbury.",
+    "fr": "Charles Dodgson, mathématicien et écrivain, futur auteur d’Alice au pays des merveilles, naît à Daresbury.",
+    "de": "Charles Dodgson, Mathematiker und Schriftsteller, der spätere Autor von Alice im Wunderland, wird in Daresbury geboren."
    }
   },
   {
-   "year": 1899,
-   "md": "07-21",
+   "year": 2010,
+   "md": "01-27",
    "title": {
-    "it": "Nasce Ernest Hemingway",
-    "en": "Ernest Hemingway is born",
-    "es": "Nace Ernest Hemingway",
-    "fr": "Naissance d’Ernest Hemingway",
-    "de": "Ernest Hemingway wird geboren"
+    "it": "Muore J.D. Salinger",
+    "en": "J.D. Salinger dies",
+    "es": "Muere J.D. Salinger",
+    "fr": "Mort de J.D. Salinger",
+    "de": "J.D. Salinger stirbt"
    },
    "text": {
-    "it": "Il 21 luglio 1899 nasce a Oak Park, in Illinois, Ernest Hemingway, autore di Il vecchio e il mare e Premio Nobel per la letteratura nel 1954.",
-    "en": "On 21 July 1899 Ernest Hemingway, author of The Old Man and the Sea and winner of the 1954 Nobel Prize in Literature, is born in Oak Park, Illinois.",
-    "es": "El 21 de julio de 1899 nace en Oak Park, Illinois, Ernest Hemingway, autor de El viejo y el mar y Premio Nobel de Literatura en 1954.",
-    "fr": "Le 21 juillet 1899 naît à Oak Park, dans l’Illinois, Ernest Hemingway, auteur du Vieil Homme et la Mer et prix Nobel de littérature en 1954.",
-    "de": "Am 21. Juli 1899 wird in Oak Park, Illinois, Ernest Hemingway geboren, Autor von Der alte Mann und das Meer und Literaturnobelpreisträger von 1954."
+    "it": "L’autore de Il giovane Holden, romanzo che segnò la narrativa americana del dopoguerra, muore a Cornish, nel New Hampshire.",
+    "en": "The author of The Catcher in the Rye, a novel that shaped post-war American fiction, dies in Cornish, New Hampshire.",
+    "es": "El autor de El guardián entre el centeno, novela que marcó la narrativa estadounidense de posguerra, muere en Cornish, New Hampshire.",
+    "fr": "L’auteur de L’Attrape-cœurs, roman qui a marqué la littérature américaine d’après-guerre, meurt à Cornish, dans le New Hampshire.",
+    "de": "Der Autor von Der Fänger im Roggen, einem Roman, der die amerikanische Nachkriegsliteratur prägte, stirbt in Cornish, New Hampshire."
+   }
+  },
+  {
+   "year": 1813,
+   "md": "01-28",
+   "title": {
+    "it": "Esce Orgoglio e pregiudizio",
+    "en": "Pride and Prejudice is published",
+    "es": "Se publica Orgullo y prejuicio",
+    "fr": "Parution d’Orgueil et Préjugés",
+    "de": "Stolz und Vorurteil erscheint"
+   },
+   "text": {
+    "it": "Jane Austen pubblica a Londra, ancora anonima, il romanzo che diventerà uno dei più amati della letteratura inglese.",
+    "en": "Jane Austen publishes in London, still anonymously, the novel that will become one of the best-loved in English literature.",
+    "es": "Jane Austen publica en Londres, todavía de forma anónima, la novela que será una de las más queridas de la literatura inglesa.",
+    "fr": "Jane Austen publie à Londres, encore anonymement, le roman qui deviendra l’un des plus aimés de la littérature anglaise.",
+    "de": "Jane Austen veröffentlicht in London, noch anonym, den Roman, der zu einem der beliebtesten der englischen Literatur wird."
+   }
+  },
+  {
+   "year": 1939,
+   "md": "01-28",
+   "title": {
+    "it": "Muore W.B. Yeats",
+    "en": "W.B. Yeats dies",
+    "es": "Muere W.B. Yeats",
+    "fr": "Mort de W.B. Yeats",
+    "de": "W.B. Yeats stirbt"
+   },
+   "text": {
+    "it": "Il poeta irlandese, Nobel 1923 e figura centrale della rinascita culturale irlandese, muore a Roquebrune, in Francia.",
+    "en": "The Irish poet, Nobel laureate in 1923 and central figure of the Irish cultural revival, dies at Roquebrune, France.",
+    "es": "El poeta irlandés, premio Nobel 1923 y figura central del renacimiento cultural irlandés, muere en Roquebrune, Francia.",
+    "fr": "Le poète irlandais, prix Nobel 1923 et figure centrale de la renaissance culturelle irlandaise, meurt à Roquebrune, en France.",
+    "de": "Der irische Dichter, Nobelpreisträger 1923 und zentrale Gestalt der irischen Kulturrenaissance, stirbt in Roquebrune, Frankreich."
+   }
+  },
+  {
+   "year": 2002,
+   "md": "01-28",
+   "title": {
+    "it": "Muore Astrid Lindgren",
+    "en": "Astrid Lindgren dies",
+    "es": "Muere Astrid Lindgren",
+    "fr": "Mort d’Astrid Lindgren",
+    "de": "Astrid Lindgren stirbt"
+   },
+   "text": {
+    "it": "La scrittrice svedese, creatrice di Pippi Calzelunghe, muore a Stoccolma a 94 anni.",
+    "en": "The Swedish writer, creator of Pippi Longstocking, dies in Stockholm aged 94.",
+    "es": "La escritora sueca, creadora de Pippi Calzaslargas, muere en Estocolmo a los 94 años.",
+    "fr": "L’écrivaine suédoise, créatrice de Fifi Brindacier, meurt à Stockholm à 94 ans.",
+    "de": "Die schwedische Schriftstellerin, Schöpferin von Pippi Langstrumpf, stirbt mit 94 Jahren in Stockholm."
+   }
+  },
+  {
+   "year": 1845,
+   "md": "01-29",
+   "title": {
+    "it": "Il corvo di Poe esce sul giornale",
+    "en": "Poe’s The Raven appears in a newspaper",
+    "es": "El cuervo de Poe aparece en un periódico",
+    "fr": "Le Corbeau de Poe paraît dans un journal",
+    "de": "Poes Der Rabe erscheint in der Zeitung"
+   },
+   "text": {
+    "it": "Il poema di Edgar Allan Poe appare sul quotidiano newyorkese Evening Mirror e diventa subito celebre.",
+    "en": "Edgar Allan Poe’s poem appears in the New York Evening Mirror and quickly becomes famous.",
+    "es": "El poema de Edgar Allan Poe aparece en el diario neoyorquino Evening Mirror y se hace famoso enseguida.",
+    "fr": "Le poème d’Edgar Allan Poe paraît dans le quotidien new-yorkais Evening Mirror et devient aussitôt célèbre.",
+    "de": "Edgar Allan Poes Gedicht erscheint in der New Yorker Zeitung Evening Mirror und wird sofort berühmt."
+   }
+  },
+  {
+   "year": 1963,
+   "md": "01-29",
+   "title": {
+    "it": "Muore Robert Frost",
+    "en": "Robert Frost dies",
+    "es": "Muere Robert Frost",
+    "fr": "Mort de Robert Frost",
+    "de": "Robert Frost stirbt"
+   },
+   "text": {
+    "it": "Il poeta americano, quattro volte premio Pulitzer, autore di The Road Not Taken, muore a Boston.",
+    "en": "The American poet, four-time Pulitzer Prize winner and author of The Road Not Taken, dies in Boston.",
+    "es": "El poeta estadounidense, cuatro veces premio Pulitzer y autor de The Road Not Taken, muere en Boston.",
+    "fr": "Le poète américain, quatre fois prix Pulitzer et auteur de The Road Not Taken, meurt à Boston.",
+    "de": "Der amerikanische Dichter, vierfacher Pulitzer-Preisträger und Autor von The Road Not Taken, stirbt in Boston."
+   }
+  },
+  {
+   "year": 1815,
+   "md": "01-30",
+   "title": {
+    "it": "Il Congresso compra la biblioteca di Jefferson",
+    "en": "Congress buys Jefferson’s library",
+    "es": "El Congreso compra la biblioteca de Jefferson",
+    "fr": "Le Congrès achète la bibliothèque de Jefferson",
+    "de": "Der Kongress kauft Jeffersons Bibliothek"
+   },
+   "text": {
+    "it": "Dopo l’incendio che aveva distrutto la Library of Congress, gli Stati Uniti acquistano i libri di Thomas Jefferson per ricostituirla.",
+    "en": "After the fire that destroyed the Library of Congress, the United States buys Thomas Jefferson’s books to rebuild it.",
+    "es": "Tras el incendio que destruyó la Biblioteca del Congreso, Estados Unidos compra los libros de Thomas Jefferson para reconstruirla.",
+    "fr": "Après l’incendie qui avait détruit la bibliothèque du Congrès, les États-Unis achètent les livres de Thomas Jefferson pour la reconstituer.",
+    "de": "Nach dem Brand, der die Library of Congress zerstört hatte, kaufen die USA Thomas Jeffersons Bücher, um sie neu aufzubauen."
+   }
+  },
+  {
+   "year": 1873,
+   "md": "01-30",
+   "title": {
+    "it": "Esce Il giro del mondo in ottanta giorni",
+    "en": "Around the World in Eighty Days is published",
+    "es": "Se publica La vuelta al mundo en ochenta días",
+    "fr": "Parution du Tour du monde en quatre-vingts jours",
+    "de": "In achtzig Tagen um die Welt erscheint"
+   },
+   "text": {
+    "it": "Jules Verne pubblica in volume il romanzo del gentiluomo inglese Phileas Fogg che scommette di compiere la circumnavigazione in 80 giorni.",
+    "en": "Jules Verne publishes in book form the novel of the English gentleman Phileas Fogg, who bets he can circle the globe in 80 days.",
+    "es": "Jules Verne publica en volumen la novela del caballero inglés Phileas Fogg, que apuesta a dar la vuelta al mundo en 80 días.",
+    "fr": "Jules Verne publie en volume le roman du gentleman anglais Phileas Fogg, qui parie de faire le tour du monde en 80 jours.",
+    "de": "Jules Verne veröffentlicht als Buch den Roman über den englischen Gentleman Phileas Fogg, der wettet, die Erde in 80 Tagen zu umrunden."
+   }
+  },
+  {
+   "year": 1956,
+   "md": "01-31",
+   "title": {
+    "it": "Muore A.A. Milne",
+    "en": "A.A. Milne dies",
+    "es": "Muere A.A. Milne",
+    "fr": "Mort d’A.A. Milne",
+    "de": "A.A. Milne stirbt"
+   },
+   "text": {
+    "it": "Il creatore di Winnie-the-Pooh muore nell’Hartfield, nel Sussex, vicino ai luoghi che ispirarono i suoi libri.",
+    "en": "The creator of Winnie-the-Pooh dies in Hartfield, Sussex, near the places that inspired his books.",
+    "es": "El creador de Winnie-the-Pooh muere en Hartfield, Sussex, cerca de los lugares que inspiraron sus libros.",
+    "fr": "Le créateur de Winnie l’Ourson meurt à Hartfield, dans le Sussex, près des lieux qui ont inspiré ses livres.",
+    "de": "Der Schöpfer von Winnie-the-Pooh stirbt in Hartfield, Sussex, nahe den Orten, die seine Bücher inspirierten."
+   }
+  },
+  {
+   "year": 1851,
+   "md": "02-01",
+   "title": {
+    "it": "Muore Mary Shelley",
+    "en": "Mary Shelley dies",
+    "es": "Muere Mary Shelley",
+    "fr": "Mort de Mary Shelley",
+    "de": "Mary Shelley stirbt"
+   },
+   "text": {
+    "it": "L’autrice di Frankenstein muore a Londra a 53 anni, lasciando un’opera fondamentale del romanzo gotico e di fantascienza.",
+    "en": "The author of Frankenstein dies in London aged 53, leaving a foundational work of gothic and science fiction.",
+    "es": "La autora de Frankenstein muere en Londres a los 53 años, dejando una obra fundacional de la novela gótica y de ciencia ficción.",
+    "fr": "L’autrice de Frankenstein meurt à Londres à 53 ans, laissant une œuvre fondatrice du roman gothique et de la science-fiction.",
+    "de": "Die Autorin von Frankenstein stirbt mit 53 Jahren in London und hinterlässt ein Gründungswerk der Schauerliteratur und Science-Fiction."
+   }
+  },
+  {
+   "year": 1901,
+   "md": "02-01",
+   "title": {
+    "it": "Nasce Langston Hughes",
+    "en": "Langston Hughes is born",
+    "es": "Nace Langston Hughes",
+    "fr": "Naissance de Langston Hughes",
+    "de": "Langston Hughes wird geboren"
+   },
+   "text": {
+    "it": "Il poeta e scrittore afroamericano, voce centrale del Rinascimento di Harlem, firmerà la raccolta The Weary Blues.",
+    "en": "The African American poet and writer, a central voice of the Harlem Renaissance, will publish the collection The Weary Blues.",
+    "es": "El poeta y escritor afroamericano, voz central del Renacimiento de Harlem, publicará el poemario The Weary Blues.",
+    "fr": "Le poète et écrivain afro-américain, voix centrale de la Renaissance de Harlem, publiera le recueil The Weary Blues.",
+    "de": "Der afroamerikanische Dichter und Schriftsteller, zentrale Stimme der Harlem Renaissance, veröffentlicht später den Band The Weary Blues."
+   }
+  },
+  {
+   "year": 1882,
+   "md": "02-02",
+   "title": {
+    "it": "Nasce James Joyce",
+    "en": "James Joyce is born",
+    "es": "Nace James Joyce",
+    "fr": "Naissance de James Joyce",
+    "de": "James Joyce wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore irlandese che rivoluzionerà il romanzo con Ulisse nasce a Dublino; il giorno del suo quarantesimo compleanno uscirà Ulisse.",
+    "en": "The Irish writer who will revolutionise the novel with Ulysses is born in Dublin; Ulysses will be published on his 40th birthday.",
+    "es": "El escritor irlandés que revolucionará la novela con Ulises nace en Dublín; Ulises se publicará el día de su 40.º cumpleaños.",
+    "fr": "L’écrivain irlandais qui révolutionnera le roman avec Ulysse naît à Dublin ; Ulysse paraîtra le jour de ses 40 ans.",
+    "de": "Der irische Schriftsteller, der mit Ulysses den Roman revolutionieren wird, wird in Dublin geboren; Ulysses erscheint an seinem 40. Geburtstag."
+   }
+  },
+  {
+   "year": 1905,
+   "md": "02-02",
+   "title": {
+    "it": "Nasce Ayn Rand",
+    "en": "Ayn Rand is born",
+    "es": "Nace Ayn Rand",
+    "fr": "Naissance d’Ayn Rand",
+    "de": "Ayn Rand wird geboren"
+   },
+   "text": {
+    "it": "La scrittrice e filosofa russo-americana, autrice di La fonte meravigliosa e La rivolta di Atlante, nasce a San Pietroburgo.",
+    "en": "The Russian-American writer and philosopher, author of The Fountainhead and Atlas Shrugged, is born in St Petersburg.",
+    "es": "La escritora y filósofa ruso-estadounidense, autora de El manantial y La rebelión de Atlas, nace en San Petersburgo.",
+    "fr": "L’écrivaine et philosophe russo-américaine, autrice de La Source vive et de La Grève, naît à Saint-Pétersbourg.",
+    "de": "Die russisch-amerikanische Schriftstellerin und Philosophin, Autorin von Der Ursprung und Atlas wirft die Welt ab, wird in Sankt Petersburg geboren."
+   }
+  },
+  {
+   "year": 1922,
+   "md": "02-02",
+   "title": {
+    "it": "Esce l’Ulisse",
+    "en": "Ulysses is published",
+    "es": "Se publica el Ulises",
+    "fr": "Parution d’Ulysse",
+    "de": "Ulysses erscheint"
+   },
+   "text": {
+    "it": "Il 2 febbraio 1922, giorno del quarantesimo compleanno dell’autore, esce a Parigi l’Ulisse di James Joyce, stampato dalla libreria Shakespeare and Company.",
+    "en": "On 2 February 1922, the author’s fortieth birthday, Ulysses by James Joyce is published in Paris by the bookshop Shakespeare and Company.",
+    "es": "El 2 de febrero de 1922, día del cuarenta cumpleaños del autor, sale en París el Ulises de James Joyce, publicado por la librería Shakespeare and Company.",
+    "fr": "Le 2 février 1922, jour des quarante ans de l’auteur, paraît à Paris Ulysse de James Joyce, publié par la librairie Shakespeare and Company.",
+    "de": "Am 2. Februar 1922, dem vierzigsten Geburtstag des Autors, erscheint in Paris der Ulysses von James Joyce, herausgegeben von der Buchhandlung Shakespeare and Company."
+   }
+  },
+  {
+   "year": 1874,
+   "md": "02-03",
+   "title": {
+    "it": "Nasce Gertrude Stein",
+    "en": "Gertrude Stein is born",
+    "es": "Nace Gertrude Stein",
+    "fr": "Naissance de Gertrude Stein",
+    "de": "Gertrude Stein wird geboren"
+   },
+   "text": {
+    "it": "La scrittrice americana, trasferita a Parigi, diventerà il centro di un salotto di artisti e scrittori d’avanguardia.",
+    "en": "The American writer, who moved to Paris, will become the hub of a salon of avant-garde artists and writers.",
+    "es": "La escritora estadounidense, instalada en París, será el centro de un salón de artistas y escritores de vanguardia.",
+    "fr": "L’écrivaine américaine, installée à Paris, deviendra le centre d’un salon d’artistes et d’écrivains d’avant-garde.",
+    "de": "Die amerikanische Schriftstellerin, die nach Paris zieht, wird zum Mittelpunkt eines Salons der künstlerischen Avantgarde."
+   }
+  },
+  {
+   "year": 1914,
+   "md": "02-05",
+   "title": {
+    "it": "Nasce William S. Burroughs",
+    "en": "William S. Burroughs is born",
+    "es": "Nace William S. Burroughs",
+    "fr": "Naissance de William S. Burroughs",
+    "de": "William S. Burroughs wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore americano, figura della Beat Generation, firmerà Il pasto nudo.",
+    "en": "The American writer, a figure of the Beat Generation, will write Naked Lunch.",
+    "es": "El escritor estadounidense, figura de la generación Beat, escribirá El almuerzo desnudo.",
+    "fr": "L’écrivain américain, figure de la Beat Generation, écrira Le Festin nu.",
+    "de": "Der amerikanische Schriftsteller, eine Gestalt der Beat Generation, schreibt später Naked Lunch."
+   }
+  },
+  {
+   "year": 1995,
+   "md": "02-05",
+   "title": {
+    "it": "Muore Patricia Highsmith",
+    "en": "Patricia Highsmith dies",
+    "es": "Muere Patricia Highsmith",
+    "fr": "Mort de Patricia Highsmith",
+    "de": "Patricia Highsmith stirbt"
+   },
+   "text": {
+    "it": "La scrittrice americana di romanzi psicologici e gialli, creatrice di Tom Ripley, muore a Locarno, in Svizzera.",
+    "en": "The American author of psychological thrillers, creator of Tom Ripley, dies in Locarno, Switzerland.",
+    "es": "La escritora estadounidense de novelas psicológicas y policiacas, creadora de Tom Ripley, muere en Locarno, Suiza.",
+    "fr": "L’autrice américaine de romans psychologiques et policiers, créatrice de Tom Ripley, meurt à Locarno, en Suisse.",
+    "de": "Die amerikanische Autorin psychologischer Kriminalromane, Schöpferin von Tom Ripley, stirbt in Locarno in der Schweiz."
+   }
+  },
+  {
+   "year": 1478,
+   "md": "02-07",
+   "title": {
+    "it": "Nasce Thomas More",
+    "en": "Thomas More is born",
+    "es": "Nace Thomas More",
+    "fr": "Naissance de Thomas More",
+    "de": "Thomas Morus wird geboren"
+   },
+   "text": {
+    "it": "L’umanista inglese, autore di Utopia, opera che dà il nome a un intero genere letterario, nasce a Londra.",
+    "en": "The English humanist, author of Utopia, a work that gave its name to a whole literary genre, is born in London.",
+    "es": "El humanista inglés, autor de Utopía, obra que da nombre a todo un género literario, nace en Londres.",
+    "fr": "L’humaniste anglais, auteur de L’Utopie, œuvre qui a donné son nom à tout un genre littéraire, naît à Londres.",
+    "de": "Der englische Humanist, Autor von Utopia, einem Werk, das einem ganzen literarischen Genre den Namen gab, wird in London geboren."
+   }
+  },
+  {
+   "year": 1812,
+   "md": "02-07",
+   "title": {
+    "it": "Nasce Charles Dickens",
+    "en": "Charles Dickens is born",
+    "es": "Nace Charles Dickens",
+    "fr": "Naissance de Charles Dickens",
+    "de": "Charles Dickens wird geboren"
+   },
+   "text": {
+    "it": "Il 7 febbraio 1812 nasce a Portsmouth Charles Dickens, autore di Oliver Twist, Canto di Natale e Grandi speranze.",
+    "en": "On 7 February 1812 Charles Dickens, author of Oliver Twist, A Christmas Carol and Great Expectations, is born in Portsmouth.",
+    "es": "El 7 de febrero de 1812 nace en Portsmouth Charles Dickens, autor de Oliver Twist, Cuento de Navidad y Grandes esperanzas.",
+    "fr": "Le 7 février 1812 naît à Portsmouth Charles Dickens, auteur d’Oliver Twist, d’Un chant de Noël et des Grandes Espérances.",
+    "de": "Am 7. Februar 1812 wird in Portsmouth Charles Dickens geboren, Autor von Oliver Twist, Eine Weihnachtsgeschichte und Große Erwartungen."
+   }
+  },
+  {
+   "year": 1867,
+   "md": "02-07",
+   "title": {
+    "it": "Nasce Laura Ingalls Wilder",
+    "en": "Laura Ingalls Wilder is born",
+    "es": "Nace Laura Ingalls Wilder",
+    "fr": "Naissance de Laura Ingalls Wilder",
+    "de": "Laura Ingalls Wilder wird geboren"
+   },
+   "text": {
+    "it": "L’autrice della serie La casa nella prateria, ispirata alla sua infanzia nelle terre di frontiera americane, nasce nel Wisconsin.",
+    "en": "The author of the Little House on the Prairie series, inspired by her childhood on the American frontier, is born in Wisconsin.",
+    "es": "La autora de la serie La casa de la pradera, inspirada en su infancia en la frontera estadounidense, nace en Wisconsin.",
+    "fr": "L’autrice de La Petite Maison dans la prairie, inspirée de son enfance sur la frontière américaine, naît dans le Wisconsin.",
+    "de": "Die Autorin der Reihe Unsere kleine Farm, inspiriert von ihrer Kindheit an der amerikanischen Frontier, wird in Wisconsin geboren."
+   }
+  },
+  {
+   "year": 1828,
+   "md": "02-08",
+   "title": {
+    "it": "Nasce Jules Verne",
+    "en": "Jules Verne is born",
+    "es": "Nace Jules Verne",
+    "fr": "Naissance de Jules Verne",
+    "de": "Jules Verne wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore francese, pioniere della fantascienza, firmerà Ventimila leghe sotto i mari e Viaggio al centro della Terra.",
+    "en": "The French writer, a pioneer of science fiction, will write Twenty Thousand Leagues Under the Seas and Journey to the Centre of the Earth.",
+    "es": "El escritor francés, pionero de la ciencia ficción, escribirá Veinte mil leguas de viaje submarino y Viaje al centro de la Tierra.",
+    "fr": "L’écrivain français, pionnier de la science-fiction, écrira Vingt mille lieues sous les mers et Voyage au centre de la Terre.",
+    "de": "Der französische Schriftsteller, ein Pionier der Science-Fiction, schreibt später 20.000 Meilen unter dem Meer und Die Reise zum Mittelpunkt der Erde."
+   }
+  },
+  {
+   "year": 1850,
+   "md": "02-08",
+   "title": {
+    "it": "Nasce Kate Chopin",
+    "en": "Kate Chopin is born",
+    "es": "Nace Kate Chopin",
+    "fr": "Naissance de Kate Chopin",
+    "de": "Kate Chopin wird geboren"
+   },
+   "text": {
+    "it": "La scrittrice americana, autrice di Il risveglio, romanzo sull’indipendenza femminile, nasce a Saint Louis.",
+    "en": "The American writer, author of The Awakening, a novel about female independence, is born in St. Louis.",
+    "es": "La escritora estadounidense, autora de El despertar, novela sobre la independencia femenina, nace en San Luis.",
+    "fr": "L’écrivaine américaine, autrice de L’Éveil, roman sur l’indépendance féminine, naît à Saint-Louis.",
+    "de": "Die amerikanische Schriftstellerin, Autorin von Das Erwachen, einem Roman über weibliche Unabhängigkeit, wird in St. Louis geboren."
+   }
+  },
+  {
+   "year": 1881,
+   "md": "02-09",
+   "title": {
+    "it": "Muore Fëdor Dostoevskij",
+    "en": "Fyodor Dostoevsky dies",
+    "es": "Muere Fiódor Dostoievski",
+    "fr": "Mort de Fiodor Dostoïevski",
+    "de": "Fjodor Dostojewski stirbt"
+   },
+   "text": {
+    "it": "Il romanziere russo, autore di Delitto e castigo e I fratelli Karamazov, muore a San Pietroburgo.",
+    "en": "The Russian novelist, author of Crime and Punishment and The Brothers Karamazov, dies in St Petersburg.",
+    "es": "El novelista ruso, autor de Crimen y castigo y Los hermanos Karamázov, muere en San Petersburgo.",
+    "fr": "Le romancier russe, auteur de Crime et Châtiment et des Frères Karamazov, meurt à Saint-Pétersbourg.",
+    "de": "Der russische Romanautor, Autor von Schuld und Sühne und Die Brüder Karamasow, stirbt in Sankt Petersburg."
+   }
+  },
+  {
+   "year": 1944,
+   "md": "02-09",
+   "title": {
+    "it": "Nasce Alice Walker",
+    "en": "Alice Walker is born",
+    "es": "Nace Alice Walker",
+    "fr": "Naissance d’Alice Walker",
+    "de": "Alice Walker wird geboren"
+   },
+   "text": {
+    "it": "La scrittrice afroamericana, prima donna nera a vincere il Pulitzer per la narrativa con Il colore viola, nasce in Georgia.",
+    "en": "The African American writer, the first Black woman to win the Pulitzer for fiction with The Color Purple, is born in Georgia.",
+    "es": "La escritora afroamericana, primera mujer negra en ganar el Pulitzer de ficción con El color púrpura, nace en Georgia.",
+    "fr": "L’écrivaine afro-américaine, première femme noire à remporter le Pulitzer de fiction avec La Couleur pourpre, naît en Géorgie.",
+    "de": "Die afroamerikanische Schriftstellerin, erste schwarze Frau mit dem Pulitzer-Preis für Belletristik für Die Farbe Lila, wird in Georgia geboren."
+   }
+  },
+  {
+   "year": 1890,
+   "md": "02-10",
+   "title": {
+    "it": "Nasce Boris Pasternak",
+    "en": "Boris Pasternak is born",
+    "es": "Nace Borís Pasternak",
+    "fr": "Naissance de Boris Pasternak",
+    "de": "Boris Pasternak wird geboren"
+   },
+   "text": {
+    "it": "Il poeta e romanziere russo, Nobel 1958 e autore de Il dottor Živago, nasce a Mosca.",
+    "en": "The Russian poet and novelist, Nobel laureate in 1958 and author of Doctor Zhivago, is born in Moscow.",
+    "es": "El poeta y novelista ruso, premio Nobel 1958 y autor de El doctor Zhivago, nace en Moscú.",
+    "fr": "Le poète et romancier russe, prix Nobel 1958 et auteur du Docteur Jivago, naît à Moscou.",
+    "de": "Der russische Dichter und Romanautor, Nobelpreisträger 1958 und Autor von Doktor Schiwago, wird in Moskau geboren."
+   }
+  },
+  {
+   "year": 1963,
+   "md": "02-11",
+   "title": {
+    "it": "Muore Sylvia Plath",
+    "en": "Sylvia Plath dies",
+    "es": "Muere Sylvia Plath",
+    "fr": "Mort de Sylvia Plath",
+    "de": "Sylvia Plath stirbt"
+   },
+   "text": {
+    "it": "La poetessa e scrittrice americana, voce della poesia confessionale e autrice di La campana di vetro, muore a Londra.",
+    "en": "The American poet and writer, a voice of confessional poetry and author of The Bell Jar, dies in London.",
+    "es": "La poeta y escritora estadounidense, voz de la poesía confesional y autora de La campana de cristal, muere en Londres.",
+    "fr": "La poétesse et écrivaine américaine, voix de la poésie confessionnelle et autrice de La Cloche de détresse, meurt à Londres.",
+    "de": "Die amerikanische Dichterin und Schriftstellerin, Stimme der Bekenntnislyrik und Autorin von Die Glasglocke, stirbt in London."
+   }
+  },
+  {
+   "year": 1938,
+   "md": "02-12",
+   "title": {
+    "it": "Nasce Judy Blume",
+    "en": "Judy Blume is born",
+    "es": "Nace Judy Blume",
+    "fr": "Naissance de Judy Blume",
+    "de": "Judy Blume wird geboren"
+   },
+   "text": {
+    "it": "L’autrice americana di libri per ragazzi, che ha affrontato senza reticenze i temi dell’adolescenza, nasce a Elizabeth, nel New Jersey.",
+    "en": "The American author of children’s and young-adult books, who tackled adolescence candidly, is born in Elizabeth, New Jersey.",
+    "es": "La autora estadounidense de libros infantiles y juveniles, que abordó con franqueza los temas de la adolescencia, nace en Elizabeth, Nueva Jersey.",
+    "fr": "L’autrice américaine de livres pour la jeunesse, qui a abordé sans détour les thèmes de l’adolescence, naît à Elizabeth, dans le New Jersey.",
+    "de": "Die amerikanische Jugendbuchautorin, die Themen der Pubertät offen aufgriff, wird in Elizabeth, New Jersey, geboren."
    }
   },
   {
    "year": 1903,
-   "md": "06-25",
+   "md": "02-13",
    "title": {
-    "it": "Nasce George Orwell",
-    "en": "George Orwell is born",
-    "es": "Nace George Orwell",
-    "fr": "Naissance de George Orwell",
-    "de": "George Orwell wird geboren"
+    "it": "Nasce Georges Simenon",
+    "en": "Georges Simenon is born",
+    "es": "Nace Georges Simenon",
+    "fr": "Naissance de Georges Simenon",
+    "de": "Georges Simenon wird geboren"
    },
    "text": {
-    "it": "Il 25 giugno 1903 nasce in India Eric Blair, che firmerà i suoi libri con il nome George Orwell: La fattoria degli animali e 1984.",
-    "en": "On 25 June 1903 Eric Blair is born in India; he will sign his books George Orwell: Animal Farm and Nineteen Eighty-Four.",
-    "es": "El 25 de junio de 1903 nace en la India Eric Blair, que firmará sus libros como George Orwell: Rebelión en la granja y 1984.",
-    "fr": "Le 25 juin 1903 naît en Inde Eric Blair, qui signera ses livres George Orwell : La Ferme des animaux et 1984.",
-    "de": "Am 25. Juni 1903 wird in Indien Eric Blair geboren, der seine Bücher als George Orwell veröffentlichen wird: Farm der Tiere und 1984."
+    "it": "Lo scrittore belga, creatore del commissario Maigret e autore di centinaia di romanzi, nasce a Liegi.",
+    "en": "The Belgian writer, creator of Inspector Maigret and author of hundreds of novels, is born in Liège.",
+    "es": "El escritor belga, creador del comisario Maigret y autor de cientos de novelas, nace en Lieja.",
+    "fr": "L’écrivain belge, créateur du commissaire Maigret et auteur de centaines de romans, naît à Liège.",
+    "de": "Der belgische Schriftsteller, Schöpfer von Kommissar Maigret und Autor Hunderter Romane, wird in Lüttich geboren."
    }
   },
   {
-   "year": 1910,
-   "md": "11-20",
+   "year": 1974,
+   "md": "02-13",
    "title": {
-    "it": "Muore Lev Tolstoj",
-    "en": "Leo Tolstoy dies",
-    "es": "Muere Lev Tolstói",
-    "fr": "Mort de Léon Tolstoï",
-    "de": "Leo Tolstoi stirbt"
+    "it": "Solženicyn espulso dall’URSS",
+    "en": "Solzhenitsyn expelled from the USSR",
+    "es": "Solzhenitsin expulsado de la URSS",
+    "fr": "Soljenitsyne expulsé d’URSS",
+    "de": "Solschenizyn aus der UdSSR ausgewiesen"
    },
    "text": {
-    "it": "Il 20 novembre 1910 muore nella stazione di Astapovo Lev Tolstoj, l’autore di Guerra e pace e Anna Karenina, dopo aver lasciato la sua casa pochi giorni prima.",
-    "en": "On 20 November 1910 Leo Tolstoy, author of War and Peace and Anna Karenina, dies at the Astapovo railway station, days after leaving his home.",
-    "es": "El 20 de noviembre de 1910 muere en la estación de Astápovo Lev Tolstói, autor de Guerra y paz y Ana Karénina, pocos días después de abandonar su casa.",
-    "fr": "Le 20 novembre 1910 meurt dans la gare d’Astapovo Léon Tolstoï, auteur de Guerre et Paix et d’Anna Karénine, quelques jours après avoir quitté sa maison.",
-    "de": "Am 20. November 1910 stirbt Leo Tolstoi, Autor von Krieg und Frieden und Anna Karenina, im Bahnhof von Astapowo, wenige Tage nachdem er sein Haus verlassen hatte."
+    "it": "L’autore di Arcipelago Gulag viene privato della cittadinanza sovietica ed esiliato dopo la pubblicazione all’estero della sua denuncia dei campi di lavoro.",
+    "en": "The author of The Gulag Archipelago is stripped of Soviet citizenship and exiled after his exposé of the labour camps is published abroad.",
+    "es": "El autor de Archipiélago Gulag es privado de la ciudadanía soviética y exiliado tras la publicación en el extranjero de su denuncia de los campos de trabajo.",
+    "fr": "L’auteur de L’Archipel du Goulag est déchu de sa nationalité soviétique et exilé après la publication à l’étranger de sa dénonciation des camps de travail.",
+    "de": "Der Autor von Der Archipel Gulag verliert die sowjetische Staatsbürgerschaft und wird ausgewiesen, nachdem seine Anklage gegen die Arbeitslager im Ausland erschienen ist."
    }
   },
   {
-   "year": 1924,
-   "md": "06-03",
+   "year": 1975,
+   "md": "02-14",
    "title": {
-    "it": "Muore Franz Kafka",
-    "en": "Franz Kafka dies",
-    "es": "Muere Franz Kafka",
-    "fr": "Mort de Franz Kafka",
-    "de": "Franz Kafka stirbt"
+    "it": "Muore P.G. Wodehouse",
+    "en": "P.G. Wodehouse dies",
+    "es": "Muere P.G. Wodehouse",
+    "fr": "Mort de P.G. Wodehouse",
+    "de": "P.G. Wodehouse stirbt"
    },
    "text": {
-    "it": "Il 3 giugno 1924 muore vicino a Vienna Franz Kafka, a 40 anni. Aveva chiesto all’amico Max Brod di bruciare i suoi manoscritti, ma Brod non lo fece.",
-    "en": "On 3 June 1924 Franz Kafka dies near Vienna at the age of 40. He had asked his friend Max Brod to burn his manuscripts, but Brod did not.",
-    "es": "El 3 de junio de 1924 muere cerca de Viena Franz Kafka, a los 40 años. Había pedido a su amigo Max Brod que quemara sus manuscritos, pero Brod no lo hizo.",
-    "fr": "Le 3 juin 1924 meurt près de Vienne Franz Kafka, à 40 ans. Il avait demandé à son ami Max Brod de brûler ses manuscrits, mais Brod ne l’a pas fait.",
-    "de": "Am 3. Juni 1924 stirbt Franz Kafka im Alter von 40 Jahren bei Wien. Er hatte seinen Freund Max Brod gebeten, seine Manuskripte zu verbrennen, doch Brod tat es nicht."
+    "it": "Lo scrittore umoristico britannico, creatore di Jeeves e Bertie Wooster, muore a Southampton, nello stato di New York.",
+    "en": "The British comic writer, creator of Jeeves and Bertie Wooster, dies in Southampton, New York.",
+    "es": "El escritor humorístico británico, creador de Jeeves y Bertie Wooster, muere en Southampton, Nueva York.",
+    "fr": "L’écrivain humoristique britannique, créateur de Jeeves et Bertie Wooster, meurt à Southampton, dans l’État de New York.",
+    "de": "Der britische Humorist, Schöpfer von Jeeves und Bertie Wooster, stirbt in Southampton im Bundesstaat New York."
+   }
+  },
+  {
+   "year": 1948,
+   "md": "02-15",
+   "title": {
+    "it": "Nasce Art Spiegelman",
+    "en": "Art Spiegelman is born",
+    "es": "Nace Art Spiegelman",
+    "fr": "Naissance d’Art Spiegelman",
+    "de": "Art Spiegelman wird geboren"
+   },
+   "text": {
+    "it": "Il fumettista americano, autore di Maus, graphic novel sulla Shoah premiata con un Pulitzer speciale nel 1992, nasce a Stoccolma.",
+    "en": "The American cartoonist, author of Maus, a graphic novel about the Holocaust awarded a special Pulitzer in 1992, is born in Stockholm.",
+    "es": "El historietista estadounidense, autor de Maus, novela gráfica sobre el Holocausto premiada con un Pulitzer especial en 1992, nace en Estocolmo.",
+    "fr": "Le dessinateur américain, auteur de Maus, roman graphique sur la Shoah récompensé par un prix Pulitzer spécial en 1992, naît à Stockholm.",
+    "de": "Der amerikanische Comiczeichner, Autor von Maus, einer Graphic Novel über den Holocaust mit Sonder-Pulitzer 1992, wird in Stockholm geboren."
+   }
+  },
+  {
+   "year": 1954,
+   "md": "02-16",
+   "title": {
+    "it": "Nasce Iain Banks",
+    "en": "Iain Banks is born",
+    "es": "Nace Iain Banks",
+    "fr": "Naissance d’Iain Banks",
+    "de": "Iain Banks wird geboren"
+   },
+   "text": {
+    "it": "Il romanziere scozzese, autore di narrativa contemporanea e, come Iain M. Banks, di fantascienza, nasce a Dunfermline.",
+    "en": "The Scottish novelist, author of contemporary fiction and, as Iain M. Banks, of science fiction, is born in Dunfermline.",
+    "es": "El novelista escocés, autor de narrativa contemporánea y, como Iain M. Banks, de ciencia ficción, nace en Dunfermline.",
+    "fr": "Le romancier écossais, auteur de fiction contemporaine et, sous le nom d’Iain M. Banks, de science-fiction, naît à Dunfermline.",
+    "de": "Der schottische Romanautor, Autor zeitgenössischer Literatur und als Iain M. Banks von Science-Fiction, wird in Dunfermline geboren."
+   }
+  },
+  {
+   "year": 1955,
+   "md": "02-17",
+   "title": {
+    "it": "Nasce Mo Yan",
+    "en": "Mo Yan is born",
+    "es": "Nace Mo Yan",
+    "fr": "Naissance de Mo Yan",
+    "de": "Mo Yan wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore cinese, Nobel per la letteratura 2012, autore di Sorgo rosso, nasce nello Shandong.",
+    "en": "The Chinese writer, Nobel laureate in Literature in 2012 and author of Red Sorghum, is born in Shandong.",
+    "es": "El escritor chino, premio Nobel de Literatura 2012 y autor de Sorgo rojo, nace en Shandong.",
+    "fr": "L’écrivain chinois, prix Nobel de littérature 2012 et auteur de Le Clan du sorgho rouge, naît dans le Shandong.",
+    "de": "Der chinesische Schriftsteller, Literaturnobelpreisträger 2012 und Autor von Rotes Kornfeld, wird in Shandong geboren."
+   }
+  },
+  {
+   "year": 1931,
+   "md": "02-18",
+   "title": {
+    "it": "Nasce Toni Morrison",
+    "en": "Toni Morrison is born",
+    "es": "Nace Toni Morrison",
+    "fr": "Naissance de Toni Morrison",
+    "de": "Toni Morrison wird geboren"
+   },
+   "text": {
+    "it": "La scrittrice americana, Nobel 1993 e autrice di Amatissima e L’occhio più azzurro, nasce a Lorain, in Ohio.",
+    "en": "The American writer, Nobel laureate in 1993 and author of Beloved and The Bluest Eye, is born in Lorain, Ohio.",
+    "es": "La escritora estadounidense, premio Nobel 1993 y autora de Beloved y Ojos azules, nace en Lorain, Ohio.",
+    "fr": "L’écrivaine américaine, prix Nobel 1993 et autrice de Beloved et de L’Œil le plus bleu, naît à Lorain, dans l’Ohio.",
+    "de": "Die amerikanische Schriftstellerin, Nobelpreisträgerin 1993 und Autorin von Menschenkind und Sehr blaue Augen, wird in Lorain, Ohio, geboren."
+   }
+  },
+  {
+   "year": 1917,
+   "md": "02-19",
+   "title": {
+    "it": "Nasce Carson McCullers",
+    "en": "Carson McCullers is born",
+    "es": "Nace Carson McCullers",
+    "fr": "Naissance de Carson McCullers",
+    "de": "Carson McCullers wird geboren"
+   },
+   "text": {
+    "it": "La scrittrice americana, autrice di Il cuore è un cacciatore solitario, nasce a Columbus, in Georgia.",
+    "en": "The American writer, author of The Heart Is a Lonely Hunter, is born in Columbus, Georgia.",
+    "es": "La escritora estadounidense, autora de El corazón es un cazador solitario, nace en Columbus, Georgia.",
+    "fr": "L’écrivaine américaine, autrice du Cœur est un chasseur solitaire, naît à Columbus, en Géorgie.",
+    "de": "Die amerikanische Schriftstellerin, Autorin von Das Herz ist ein einsamer Jäger, wird in Columbus, Georgia, geboren."
+   }
+  },
+  {
+   "year": 1926,
+   "md": "02-20",
+   "title": {
+    "it": "Nasce Richard Matheson",
+    "en": "Richard Matheson is born",
+    "es": "Nace Richard Matheson",
+    "fr": "Naissance de Richard Matheson",
+    "de": "Richard Matheson wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore americano di fantascienza e horror, autore di Io sono leggenda e Tre millimetri al giorno, nasce nel New Jersey.",
+    "en": "The American science-fiction and horror writer, author of I Am Legend and The Incredible Shrinking Man, is born in New Jersey.",
+    "es": "El escritor estadounidense de ciencia ficción y terror, autor de Soy leyenda y El hombre menguante, nace en Nueva Jersey.",
+    "fr": "L’écrivain américain de science-fiction et d’horreur, auteur de Je suis une légende et de L’Homme qui rétrécit, naît dans le New Jersey.",
+    "de": "Der amerikanische Science-Fiction- und Horrorautor, Autor von Ich bin Legende und Der unglaubliche Mr. Limpet, wird in New Jersey geboren."
+   }
+  },
+  {
+   "year": 1848,
+   "md": "02-21",
+   "title": {
+    "it": "Esce il Manifesto del Partito Comunista",
+    "en": "The Communist Manifesto is published",
+    "es": "Se publica el Manifiesto Comunista",
+    "fr": "Parution du Manifeste du Parti communiste",
+    "de": "Das Kommunistische Manifest erscheint"
+   },
+   "text": {
+    "it": "Karl Marx e Friedrich Engels pubblicano a Londra il celebre opuscolo che influenzerà profondamente il pensiero politico moderno.",
+    "en": "Karl Marx and Friedrich Engels publish in London the famous pamphlet that will deeply influence modern political thought.",
+    "es": "Karl Marx y Friedrich Engels publican en Londres el célebre opúsculo que influirá profundamente en el pensamiento político moderno.",
+    "fr": "Karl Marx et Friedrich Engels publient à Londres le célèbre pamphlet qui influencera profondément la pensée politique moderne.",
+    "de": "Karl Marx und Friedrich Engels veröffentlichen in London die berühmte Schrift, die das moderne politische Denken tief prägen wird."
+   }
+  },
+  {
+   "year": 1907,
+   "md": "02-21",
+   "title": {
+    "it": "Nasce W.H. Auden",
+    "en": "W.H. Auden is born",
+    "es": "Nace W.H. Auden",
+    "fr": "Naissance de W.H. Auden",
+    "de": "W.H. Auden wird geboren"
+   },
+   "text": {
+    "it": "Il poeta angloamericano, tra i maggiori in lingua inglese del Novecento, nasce a York.",
+    "en": "The Anglo-American poet, among the greatest in English of the 20th century, is born in York.",
+    "es": "El poeta angloamericano, uno de los mayores en lengua inglesa del siglo XX, nace en York.",
+    "fr": "Le poète anglo-américain, l’un des plus grands de langue anglaise du XXe siècle, naît à York.",
+    "de": "Der angloamerikanische Dichter, einer der bedeutendsten englischsprachigen des 20. Jahrhunderts, wird in York geboren."
+   }
+  },
+  {
+   "year": 1892,
+   "md": "02-22",
+   "title": {
+    "it": "Nasce Edna St. Vincent Millay",
+    "en": "Edna St. Vincent Millay is born",
+    "es": "Nace Edna St. Vincent Millay",
+    "fr": "Naissance d’Edna St. Vincent Millay",
+    "de": "Edna St. Vincent Millay wird geboren"
+   },
+   "text": {
+    "it": "La poetessa americana, prima donna a vincere il Pulitzer per la poesia nel 1923, nasce a Rockland, nel Maine.",
+    "en": "The American poet, the first woman to win the Pulitzer Prize for Poetry in 1923, is born in Rockland, Maine.",
+    "es": "La poeta estadounidense, primera mujer en ganar el Pulitzer de Poesía en 1923, nace en Rockland, Maine.",
+    "fr": "La poétesse américaine, première femme à remporter le Pulitzer de poésie en 1923, naît à Rockland, dans le Maine.",
+    "de": "Die amerikanische Dichterin, 1923 erste Frau mit dem Pulitzer-Preis für Lyrik, wird in Rockland, Maine, geboren."
+   }
+  },
+  {
+   "year": 1633,
+   "md": "02-23",
+   "title": {
+    "it": "Nasce Samuel Pepys",
+    "en": "Samuel Pepys is born",
+    "es": "Nace Samuel Pepys",
+    "fr": "Naissance de Samuel Pepys",
+    "de": "Samuel Pepys wird geboren"
+   },
+   "text": {
+    "it": "Il funzionario inglese, celebre per il suo diario, racconterà la Londra del Seicento e il Grande incendio del 1666.",
+    "en": "The English civil servant, famous for his diary, will record 17th-century London and the Great Fire of 1666.",
+    "es": "El funcionario inglés, célebre por su diario, narrará el Londres del siglo XVII y el Gran Incendio de 1666.",
+    "fr": "Le fonctionnaire anglais, célèbre pour son journal, racontera le Londres du XVIIe siècle et le Grand Incendie de 1666.",
+    "de": "Der englische Beamte, berühmt für sein Tagebuch, schildert später das London des 17. Jahrhunderts und den Großen Brand von 1666."
+   }
+  },
+  {
+   "year": 1821,
+   "md": "02-23",
+   "title": {
+    "it": "Muore John Keats",
+    "en": "John Keats dies",
+    "es": "Muere John Keats",
+    "fr": "Mort de John Keats",
+    "de": "John Keats stirbt"
+   },
+   "text": {
+    "it": "Il poeta romantico inglese, autore di Ode a un usignolo e Ode su un’urna greca, muore a Roma a 25 anni.",
+    "en": "The English Romantic poet, author of Ode to a Nightingale and Ode on a Grecian Urn, dies in Rome aged 25.",
+    "es": "El poeta romántico inglés, autor de Oda a un ruiseñor y Oda sobre una urna griega, muere en Roma a los 25 años.",
+    "fr": "Le poète romantique anglais, auteur d’Ode à un rossignol et d’Ode sur une urne grecque, meurt à Rome à 25 ans.",
+    "de": "Der englische Romantiker, Autor von Ode an eine Nachtigall und Ode auf eine griechische Urne, stirbt mit 25 Jahren in Rom."
+   }
+  },
+  {
+   "year": 1786,
+   "md": "02-24",
+   "title": {
+    "it": "Nasce Wilhelm Grimm",
+    "en": "Wilhelm Grimm is born",
+    "es": "Nace Wilhelm Grimm",
+    "fr": "Naissance de Wilhelm Grimm",
+    "de": "Wilhelm Grimm wird geboren"
+   },
+   "text": {
+    "it": "Il filologo tedesco, con il fratello Jacob, raccoglierà le fiabe popolari note come Fiabe dei fratelli Grimm.",
+    "en": "The German philologist will, with his brother Jacob, collect the folk tales known as Grimms’ Fairy Tales.",
+    "es": "El filólogo alemán recopilará, junto a su hermano Jacob, los cuentos populares conocidos como Cuentos de los hermanos Grimm.",
+    "fr": "Le philologue allemand collectera, avec son frère Jacob, les contes populaires connus sous le nom de Contes des frères Grimm.",
+    "de": "Der deutsche Philologe sammelt später mit seinem Bruder Jacob die Volksmärchen, die als Kinder- und Hausmärchen bekannt sind."
+   }
+  },
+  {
+   "year": 1707,
+   "md": "02-25",
+   "title": {
+    "it": "Nasce Carlo Goldoni",
+    "en": "Carlo Goldoni is born",
+    "es": "Nace Carlo Goldoni",
+    "fr": "Naissance de Carlo Goldoni",
+    "de": "Carlo Goldoni wird geboren"
+   },
+   "text": {
+    "it": "Il drammaturgo veneziano, riformatore della commedia italiana e autore de La locandiera, nasce a Venezia.",
+    "en": "The Venetian playwright, reformer of Italian comedy and author of The Mistress of the Inn, is born in Venice.",
+    "es": "El dramaturgo veneciano, reformador de la comedia italiana y autor de La posadera, nace en Venecia.",
+    "fr": "Le dramaturge vénitien, réformateur de la comédie italienne et auteur de La Locandiera, naît à Venise.",
+    "de": "Der venezianische Dramatiker, Erneuerer der italienischen Komödie und Autor von Mirandolina, wird in Venedig geboren."
+   }
+  },
+  {
+   "year": 1917,
+   "md": "02-25",
+   "title": {
+    "it": "Nasce Anthony Burgess",
+    "en": "Anthony Burgess is born",
+    "es": "Nace Anthony Burgess",
+    "fr": "Naissance d’Anthony Burgess",
+    "de": "Anthony Burgess wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore britannico, autore del romanzo distopico Arancia meccanica, nasce a Manchester.",
+    "en": "The British writer, author of the dystopian novel A Clockwork Orange, is born in Manchester.",
+    "es": "El escritor británico, autor de la novela distópica La naranja mecánica, nace en Mánchester.",
+    "fr": "L’écrivain britannique, auteur du roman dystopique Orange mécanique, naît à Manchester.",
+    "de": "Der britische Schriftsteller, Autor des dystopischen Romans Uhrwerk Orange, wird in Manchester geboren."
+   }
+  },
+  {
+   "year": 1564,
+   "md": "02-26",
+   "title": {
+    "it": "Battesimo di Christopher Marlowe",
+    "en": "Christopher Marlowe is baptised",
+    "es": "Bautizo de Christopher Marlowe",
+    "fr": "Baptême de Christopher Marlowe",
+    "de": "Taufe von Christopher Marlowe"
+   },
+   "text": {
+    "it": "Il drammaturgo inglese, contemporaneo di Shakespeare, viene battezzato a Canterbury; la data di nascita esatta è ignota.",
+    "en": "The English playwright, Shakespeare’s contemporary, is baptised in Canterbury; his exact birth date is unknown.",
+    "es": "El dramaturgo inglés, contemporáneo de Shakespeare, es bautizado en Canterbury; se desconoce su fecha exacta de nacimiento.",
+    "fr": "Le dramaturge anglais, contemporain de Shakespeare, est baptisé à Canterbury ; sa date de naissance exacte est inconnue.",
+    "de": "Der englische Dramatiker, Zeitgenosse Shakespeares, wird in Canterbury getauft; sein genaues Geburtsdatum ist unbekannt."
+   }
+  },
+  {
+   "year": 1802,
+   "md": "02-26",
+   "title": {
+    "it": "Nasce Victor Hugo",
+    "en": "Victor Hugo is born",
+    "es": "Nace Victor Hugo",
+    "fr": "Naissance de Victor Hugo",
+    "de": "Victor Hugo wird geboren"
+   },
+   "text": {
+    "it": "Il poeta e romanziere francese, figura centrale del Romanticismo, firmerà I miserabili e Notre-Dame de Paris.",
+    "en": "The French poet and novelist, a central figure of Romanticism, will write Les Misérables and The Hunchback of Notre-Dame.",
+    "es": "El poeta y novelista francés, figura central del Romanticismo, escribirá Los miserables y Nuestra Señora de París.",
+    "fr": "Le poète et romancier français, figure centrale du romantisme, écrira Les Misérables et Notre-Dame de Paris.",
+    "de": "Der französische Dichter und Romanautor, zentrale Gestalt der Romantik, schreibt später Die Elenden und Der Glöckner von Notre-Dame."
+   }
+  },
+  {
+   "year": 1807,
+   "md": "02-27",
+   "title": {
+    "it": "Nasce Henry Wadsworth Longfellow",
+    "en": "Henry Wadsworth Longfellow is born",
+    "es": "Nace Henry Wadsworth Longfellow",
+    "fr": "Naissance d’Henry Wadsworth Longfellow",
+    "de": "Henry Wadsworth Longfellow wird geboren"
+   },
+   "text": {
+    "it": "Il poeta americano, tra i più popolari dell’Ottocento, scriverà Il canto di Hiawatha ed Evangeline.",
+    "en": "The American poet, among the most popular of the 19th century, will write The Song of Hiawatha and Evangeline.",
+    "es": "El poeta estadounidense, de los más populares del siglo XIX, escribirá El canto de Hiawatha y Evangelina.",
+    "fr": "Le poète américain, parmi les plus populaires du XIXe siècle, écrira Le Chant de Hiawatha et Évangéline.",
+    "de": "Der amerikanische Dichter, einer der beliebtesten des 19. Jahrhunderts, schreibt später Das Lied von Hiawatha und Evangeline."
+   }
+  },
+  {
+   "year": 1902,
+   "md": "02-27",
+   "title": {
+    "it": "Nasce John Steinbeck",
+    "en": "John Steinbeck is born",
+    "es": "Nace John Steinbeck",
+    "fr": "Naissance de John Steinbeck",
+    "de": "John Steinbeck wird geboren"
+   },
+   "text": {
+    "it": "Il romanziere americano, Nobel 1962, autore di Furore, Uomini e topi e La valle dell’Eden, nasce a Salinas, in California.",
+    "en": "The American novelist, Nobel laureate in 1962 and author of The Grapes of Wrath, Of Mice and Men and East of Eden, is born in Salinas, California.",
+    "es": "El novelista estadounidense, premio Nobel 1962 y autor de Las uvas de la ira, De ratones y hombres y Al este del Edén, nace en Salinas, California.",
+    "fr": "Le romancier américain, prix Nobel 1962 et auteur des Raisins de la colère, Des souris et des hommes et À l’est d’Éden, naît à Salinas, en Californie.",
+    "de": "Der amerikanische Romanautor, Nobelpreisträger 1962 und Autor von Früchte des Zorns, Von Mäusen und Menschen und Jenseits von Eden, wird in Salinas, Kalifornien, geboren."
+   }
+  },
+  {
+   "year": 1916,
+   "md": "02-28",
+   "title": {
+    "it": "Muore Henry James",
+    "en": "Henry James dies",
+    "es": "Muere Henry James",
+    "fr": "Mort d’Henry James",
+    "de": "Henry James stirbt"
+   },
+   "text": {
+    "it": "Lo scrittore americano naturalizzato britannico, autore di Ritratto di signora, maestro del romanzo psicologico, muore a Londra.",
+    "en": "The American-born British writer, author of The Portrait of a Lady and a master of the psychological novel, dies in London.",
+    "es": "El escritor estadounidense nacionalizado británico, autor de Retrato de una dama y maestro de la novela psicológica, muere en Londres.",
+    "fr": "L’écrivain américain naturalisé britannique, auteur de Portrait de femme et maître du roman psychologique, meurt à Londres.",
+    "de": "Der amerikanisch-britische Schriftsteller, Autor von Bildnis einer Dame und Meister des psychologischen Romans, stirbt in London."
+   }
+  },
+  {
+   "year": 1940,
+   "md": "02-29",
+   "title": {
+    "it": "Muore E.F. Benson",
+    "en": "E.F. Benson dies",
+    "es": "Muere E.F. Benson",
+    "fr": "Mort d’E.F. Benson",
+    "de": "E.F. Benson stirbt"
+   },
+   "text": {
+    "it": "Il romanziere britannico, noto per i racconti soprannaturali e per la serie umoristica di Mapp e Lucia, muore a Londra.",
+    "en": "The British novelist, known for his ghost stories and the comic Mapp and Lucia series, dies in London.",
+    "es": "El novelista británico, conocido por sus relatos sobrenaturales y la serie humorística de Mapp y Lucia, muere en Londres.",
+    "fr": "Le romancier britannique, connu pour ses récits surnaturels et la série humoristique de Mapp et Lucia, meurt à Londres.",
+    "de": "Der britische Romanautor, bekannt für seine Geistergeschichten und die humoristische Reihe um Mapp und Lucia, stirbt in London."
+   }
+  },
+  {
+   "year": 1892,
+   "md": "03-01",
+   "title": {
+    "it": "Nasce Ryūnosuke Akutagawa",
+    "en": "Ryūnosuke Akutagawa is born",
+    "es": "Nace Ryūnosuke Akutagawa",
+    "fr": "Naissance de Ryūnosuke Akutagawa",
+    "de": "Ryūnosuke Akutagawa wird geboren"
+   },
+   "text": {
+    "it": "Maestro del racconto giapponese moderno, autore di Rashōmon, nasce a Tokyo.",
+    "en": "A master of the modern Japanese short story, author of Rashōmon, is born in Tokyo.",
+    "es": "Maestro del cuento japonés moderno, autor de Rashōmon, nace en Tokio.",
+    "fr": "Maître de la nouvelle japonaise moderne, auteur de Rashōmon, il naît à Tokyo.",
+    "de": "Der Meister der modernen japanischen Kurzgeschichte, Autor von Rashōmon, wird in Tokio geboren."
+   }
+  },
+  {
+   "year": 1914,
+   "md": "03-01",
+   "title": {
+    "it": "Nasce Ralph Ellison",
+    "en": "Ralph Ellison is born",
+    "es": "Nace Ralph Ellison",
+    "fr": "Naissance de Ralph Ellison",
+    "de": "Ralph Ellison wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore afroamericano, autore di Uomo invisibile, romanzo fondamentale sulla condizione dei neri negli Stati Uniti, nasce a Oklahoma City.",
+    "en": "The African American writer, author of Invisible Man, a landmark novel on the Black experience in the United States, is born in Oklahoma City.",
+    "es": "El escritor afroamericano, autor de El hombre invisible, novela fundamental sobre la condición de los negros en Estados Unidos, nace en Oklahoma City.",
+    "fr": "L’écrivain afro-américain, auteur d’Homme invisible, pour qui chanter ?, roman fondamental sur la condition des Noirs aux États-Unis, naît à Oklahoma City.",
+    "de": "Der afroamerikanische Schriftsteller, Autor von Unsichtbar, einem Schlüsselroman über die Lage der Schwarzen in den USA, wird in Oklahoma City geboren."
+   }
+  },
+  {
+   "year": 1940,
+   "md": "03-01",
+   "title": {
+    "it": "Esce Paura di Richard Wright",
+    "en": "Richard Wright’s Native Son is published",
+    "es": "Se publica Hijo nativo de Richard Wright",
+    "fr": "Parution de Native Son de Richard Wright",
+    "de": "Richard Wrights Native Son erscheint"
+   },
+   "text": {
+    "it": "Native Son, romanzo che affronta razzismo e disuguaglianze nella società americana, esce e diventa un bestseller.",
+    "en": "Native Son, a novel confronting racism and inequality in American society, appears and becomes a bestseller.",
+    "es": "Native Son, novela que aborda el racismo y la desigualdad en la sociedad estadounidense, sale a la luz y se convierte en un éxito de ventas.",
+    "fr": "Native Son, roman qui affronte le racisme et les inégalités dans la société américaine, paraît et devient un best-seller.",
+    "de": "Native Son, ein Roman über Rassismus und Ungleichheit in der amerikanischen Gesellschaft, erscheint und wird ein Bestseller."
+   }
+  },
+  {
+   "year": 1859,
+   "md": "03-02",
+   "title": {
+    "it": "Nasce Sholem Aleichem",
+    "en": "Sholem Aleichem is born",
+    "es": "Nace Sholem Aleijem",
+    "fr": "Naissance de Cholem Aleikhem",
+    "de": "Scholem Alejchem wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore ucraino di lingua yiddish, creatore di Tevye il lattaio, nasce a Perejaslav.",
+    "en": "The Ukrainian Yiddish-language writer, creator of Tevye the Dairyman, is born in Pereiaslav.",
+    "es": "El escritor ucraniano en yidis, creador de Tevie el lechero, nace en Pereyáslav.",
+    "fr": "L’écrivain ukrainien de langue yiddish, créateur de Tevye le laitier, naît à Pereïaslav.",
+    "de": "Der ukrainische jiddische Schriftsteller, Schöpfer von Tevje, dem Milchmann, wird in Perejaslaw geboren."
+   }
+  },
+  {
+   "year": 1904,
+   "md": "03-02",
+   "title": {
+    "it": "Nasce Dr. Seuss",
+    "en": "Dr. Seuss is born",
+    "es": "Nace Dr. Seuss",
+    "fr": "Naissance du Dr Seuss",
+    "de": "Dr. Seuss wird geboren"
+   },
+   "text": {
+    "it": "Theodor Seuss Geisel, scrittore e illustratore americano che rivoluzionerà la letteratura per l’infanzia con Il gatto col cappello, nasce a Springfield.",
+    "en": "Theodor Seuss Geisel, the American writer and illustrator who will revolutionise children’s books with The Cat in the Hat, is born in Springfield.",
+    "es": "Theodor Seuss Geisel, escritor e ilustrador estadounidense que revolucionará la literatura infantil con El gato con sombrero, nace en Springfield.",
+    "fr": "Theodor Seuss Geisel, écrivain et illustrateur américain qui révolutionnera la littérature jeunesse avec Le Chat chapeauté, naît à Springfield.",
+    "de": "Theodor Seuss Geisel, amerikanischer Autor und Illustrator, der mit Der Kater mit Hut das Kinderbuch revolutioniert, wird in Springfield geboren."
+   }
+  },
+  {
+   "year": 1930,
+   "md": "03-02",
+   "title": {
+    "it": "Muore D.H. Lawrence",
+    "en": "D.H. Lawrence dies",
+    "es": "Muere D.H. Lawrence",
+    "fr": "Mort de D.H. Lawrence",
+    "de": "D.H. Lawrence stirbt"
+   },
+   "text": {
+    "it": "Il romanziere e poeta inglese, autore di L’amante di Lady Chatterley e Figli e amanti, muore a Vence, in Francia.",
+    "en": "The English novelist and poet, author of Lady Chatterley’s Lover and Sons and Lovers, dies at Vence, France.",
+    "es": "El novelista y poeta inglés, autor de El amante de Lady Chatterley y Hijos y amantes, muere en Vence, Francia.",
+    "fr": "Le romancier et poète anglais, auteur de L’Amant de lady Chatterley et de Fils et amants, meurt à Vence, en France.",
+    "de": "Der englische Romanautor und Dichter, Autor von Lady Chatterley und Söhne und Liebhaber, stirbt in Vence in Frankreich."
+   }
+  },
+  {
+   "year": 1878,
+   "md": "03-03",
+   "title": {
+    "it": "Nasce Edward Thomas",
+    "en": "Edward Thomas is born",
+    "es": "Nace Edward Thomas",
+    "fr": "Naissance d’Edward Thomas",
+    "de": "Edward Thomas wird geboren"
+   },
+   "text": {
+    "it": "Il poeta britannico, cantore della campagna inglese, muore in guerra nel 1917 dopo aver scritto quasi tutti i suoi versi in soli due anni.",
+    "en": "The British poet, singer of the English countryside, is killed in the war in 1917 after writing nearly all his verse in just two years.",
+    "es": "El poeta británico, cantor del campo inglés, muere en la guerra en 1917 tras escribir casi todos sus versos en solo dos años.",
+    "fr": "Le poète britannique, chantre de la campagne anglaise, mourra à la guerre en 1917 après avoir écrit presque tous ses vers en deux ans seulement.",
+    "de": "Der britische Dichter, Sänger der englischen Landschaft, fällt 1917 im Krieg, nachdem er fast alle seine Verse in nur zwei Jahren schrieb."
+   }
+  },
+  {
+   "year": 1963,
+   "md": "03-04",
+   "title": {
+    "it": "Muore William Carlos Williams",
+    "en": "William Carlos Williams dies",
+    "es": "Muere William Carlos Williams",
+    "fr": "Mort de William Carlos Williams",
+    "de": "William Carlos Williams stirbt"
+   },
+   "text": {
+    "it": "Il poeta e medico americano, figura centrale del modernismo e autore di Paterson, muore a Rutherford, nel New Jersey.",
+    "en": "The American poet and physician, a central figure of modernism and author of Paterson, dies in Rutherford, New Jersey.",
+    "es": "El poeta y médico estadounidense, figura central del modernismo y autor de Paterson, muere en Rutherford, Nueva Jersey.",
+    "fr": "Le poète et médecin américain, figure centrale du modernisme et auteur de Paterson, meurt à Rutherford, dans le New Jersey.",
+    "de": "Der amerikanische Dichter und Arzt, zentrale Gestalt der Moderne und Autor von Paterson, stirbt in Rutherford, New Jersey."
+   }
+  },
+  {
+   "year": 1950,
+   "md": "03-05",
+   "title": {
+    "it": "Muore Edgar Lee Masters",
+    "en": "Edgar Lee Masters dies",
+    "es": "Muere Edgar Lee Masters",
+    "fr": "Mort d’Edgar Lee Masters",
+    "de": "Edgar Lee Masters stirbt"
+   },
+   "text": {
+    "it": "Il poeta americano, autore di Antologia di Spoon River, raccolta di epitaffi immaginari degli abitanti di una cittadina, muore in Pennsylvania.",
+    "en": "The American poet, author of Spoon River Anthology, a collection of imagined epitaphs of a small town’s inhabitants, dies in Pennsylvania.",
+    "es": "El poeta estadounidense, autor de Antología de Spoon River, colección de epitafios imaginarios de los habitantes de un pueblo, muere en Pensilvania.",
+    "fr": "Le poète américain, auteur de L’Anthologie de Spoon River, recueil d’épitaphes imaginaires des habitants d’une petite ville, meurt en Pennsylvanie.",
+    "de": "Der amerikanische Dichter, Autor der Spoon River Anthology, einer Sammlung erfundener Grabinschriften der Bewohner einer Kleinstadt, stirbt in Pennsylvania."
+   }
+  },
+  {
+   "year": 1806,
+   "md": "03-06",
+   "title": {
+    "it": "Nasce Elizabeth Barrett Browning",
+    "en": "Elizabeth Barrett Browning is born",
+    "es": "Nace Elizabeth Barrett Browning",
+    "fr": "Naissance d’Elizabeth Barrett Browning",
+    "de": "Elizabeth Barrett Browning wird geboren"
+   },
+   "text": {
+    "it": "La poetessa britannica, autrice dei Sonetti dal portoghese e di Aurora Leigh, nasce nella contea di Durham.",
+    "en": "The British poet, author of Sonnets from the Portuguese and Aurora Leigh, is born in County Durham.",
+    "es": "La poeta británica, autora de Sonetos del portugués y Aurora Leigh, nace en el condado de Durham.",
+    "fr": "La poétesse britannique, autrice des Sonnets portugais et d’Aurora Leigh, naît dans le comté de Durham.",
+    "de": "Die britische Dichterin, Autorin der Sonette aus dem Portugiesischen und von Aurora Leigh, wird in der Grafschaft Durham geboren."
+   }
+  },
+  {
+   "year": 1888,
+   "md": "03-06",
+   "title": {
+    "it": "Muore Louisa May Alcott",
+    "en": "Louisa May Alcott dies",
+    "es": "Muere Louisa May Alcott",
+    "fr": "Mort de Louisa May Alcott",
+    "de": "Louisa May Alcott stirbt"
+   },
+   "text": {
+    "it": "L’autrice di Piccole donne, uno dei romanzi per ragazzi più amati di sempre, muore a Boston.",
+    "en": "The author of Little Women, one of the best-loved children’s novels ever written, dies in Boston.",
+    "es": "La autora de Mujercitas, una de las novelas juveniles más queridas de todos los tiempos, muere en Boston.",
+    "fr": "L’autrice des Quatre Filles du docteur March, l’un des romans pour la jeunesse les plus aimés, meurt à Boston.",
+    "de": "Die Autorin von Little Women, einem der beliebtesten Jugendromane aller Zeiten, stirbt in Boston."
+   }
+  },
+  {
+   "year": 1927,
+   "md": "03-06",
+   "title": {
+    "it": "Nasce Gabriel García Márquez",
+    "en": "Gabriel García Márquez is born",
+    "es": "Nace Gabriel García Márquez",
+    "fr": "Naissance de Gabriel García Márquez",
+    "de": "Gabriel García Márquez wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore colombiano, Nobel 1982 e autore di Cent’anni di solitudine, nasce ad Aracataca.",
+    "en": "The Colombian writer, Nobel laureate in 1982 and author of One Hundred Years of Solitude, is born in Aracataca.",
+    "es": "El escritor colombiano, premio Nobel 1982 y autor de Cien años de soledad, nace en Aracataca.",
+    "fr": "L’écrivain colombien, prix Nobel 1982 et auteur de Cent ans de solitude, naît à Aracataca.",
+    "de": "Der kolumbianische Schriftsteller, Nobelpreisträger 1982 und Autor von Hundert Jahre Einsamkeit, wird in Aracataca geboren."
+   }
+  },
+  {
+   "year": 1923,
+   "md": "03-07",
+   "title": {
+    "it": "Frost pubblica Stopping by Woods on a Snowy Evening",
+    "en": "Frost publishes Stopping by Woods on a Snowy Evening",
+    "es": "Frost publica Stopping by Woods on a Snowy Evening",
+    "fr": "Frost publie Stopping by Woods on a Snowy Evening",
+    "de": "Frost veröffentlicht Stopping by Woods on a Snowy Evening"
+   },
+   "text": {
+    "it": "La poesia che diventerà una delle sue più famose appare sulla rivista The New Republic.",
+    "en": "The poem that will become one of his most famous appears in The New Republic.",
+    "es": "El poema que será uno de sus más famosos aparece en la revista The New Republic.",
+    "fr": "Le poème qui deviendra l’un de ses plus célèbres paraît dans la revue The New Republic.",
+    "de": "Das Gedicht, das eines seiner berühmtesten wird, erscheint in der Zeitschrift The New Republic."
+   }
+  },
+  {
+   "year": 1941,
+   "md": "03-08",
+   "title": {
+    "it": "Muore Sherwood Anderson",
+    "en": "Sherwood Anderson dies",
+    "es": "Muere Sherwood Anderson",
+    "fr": "Mort de Sherwood Anderson",
+    "de": "Sherwood Anderson stirbt"
+   },
+   "text": {
+    "it": "Lo scrittore americano, autore di Winesburg, Ohio, raccolta di racconti che influenzò la narrativa del Novecento, muore a Colón, a Panama.",
+    "en": "The American writer, author of Winesburg, Ohio, a story cycle that influenced 20th-century fiction, dies in Colón, Panama.",
+    "es": "El escritor estadounidense, autor de Winesburg, Ohio, ciclo de relatos que influyó en la narrativa del siglo XX, muere en Colón, Panamá.",
+    "fr": "L’écrivain américain, auteur de Winesburg, Ohio, recueil de nouvelles qui a marqué la littérature du XXe siècle, meurt à Colón, au Panama.",
+    "de": "Der amerikanische Schriftsteller, Autor von Winesburg, Ohio, einem Erzählzyklus mit Einfluss auf die Literatur des 20. Jahrhunderts, stirbt in Colón, Panama."
+   }
+  },
+  {
+   "year": 1892,
+   "md": "03-09",
+   "title": {
+    "it": "Nasce Vita Sackville-West",
+    "en": "Vita Sackville-West is born",
+    "es": "Nace Vita Sackville-West",
+    "fr": "Naissance de Vita Sackville-West",
+    "de": "Vita Sackville-West wird geboren"
+   },
+   "text": {
+    "it": "La poetessa e scrittrice britannica, amica di Virginia Woolf e ispiratrice di Orlando, nasce a Knole, nel Kent.",
+    "en": "The British poet and writer, friend of Virginia Woolf and inspiration for Orlando, is born at Knole, Kent.",
+    "es": "La poeta y escritora británica, amiga de Virginia Woolf e inspiradora de Orlando, nace en Knole, Kent.",
+    "fr": "La poétesse et écrivaine britannique, amie de Virginia Woolf et inspiratrice d’Orlando, naît à Knole, dans le Kent.",
+    "de": "Die britische Dichterin und Schriftstellerin, Freundin Virginia Woolfs und Vorbild für Orlando, wird in Knole in Kent geboren."
+   }
+  },
+  {
+   "year": 1994,
+   "md": "03-09",
+   "title": {
+    "it": "Muore Charles Bukowski",
+    "en": "Charles Bukowski dies",
+    "es": "Muere Charles Bukowski",
+    "fr": "Mort de Charles Bukowski",
+    "de": "Charles Bukowski stirbt"
+   },
+   "text": {
+    "it": "Lo scrittore e poeta americano di origine tedesca, cantore degli ambienti marginali di Los Angeles, muore a San Pedro, in California.",
+    "en": "The German-born American writer and poet, chronicler of Los Angeles’s margins, dies in San Pedro, California.",
+    "es": "El escritor y poeta estadounidense de origen alemán, cronista de los márgenes de Los Ángeles, muere en San Pedro, California.",
+    "fr": "L’écrivain et poète américain d’origine allemande, chroniqueur des marges de Los Angeles, meurt à San Pedro, en Californie.",
+    "de": "Der in Deutschland geborene amerikanische Schriftsteller und Dichter, Chronist der Ränder von Los Angeles, stirbt in San Pedro, Kalifornien."
+   }
+  },
+  {
+   "year": 1920,
+   "md": "03-10",
+   "title": {
+    "it": "Nasce Boris Vian",
+    "en": "Boris Vian is born",
+    "es": "Nace Boris Vian",
+    "fr": "Naissance de Boris Vian",
+    "de": "Boris Vian wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore, poeta e musicista francese, autore di La schiuma dei giorni, nasce a Ville-d’Avray.",
+    "en": "The French writer, poet and musician, author of Foam of the Daze, is born in Ville-d’Avray.",
+    "es": "El escritor, poeta y músico francés, autor de La espuma de los días, nace en Ville-d’Avray.",
+    "fr": "L’écrivain, poète et musicien français, auteur de L’Écume des jours, naît à Ville-d’Avray.",
+    "de": "Der französische Schriftsteller, Dichter und Musiker, Autor von Der Schaum der Tage, wird in Ville-d’Avray geboren."
+   }
+  },
+  {
+   "year": 1959,
+   "md": "03-11",
+   "title": {
+    "it": "Debutta Un grappolo d’uva al sole",
+    "en": "A Raisin in the Sun opens",
+    "es": "Se estrena Un lunar en el sol",
+    "fr": "Création d’Un raisin au soleil",
+    "de": "Uraufführung von A Raisin in the Sun"
+   },
+   "text": {
+    "it": "A Broadway il dramma di Lorraine Hansberry, A Raisin in the Sun, porta sulla scena la storia di una famiglia afroamericana di Chicago.",
+    "en": "On Broadway Lorraine Hansberry’s play brings to the stage the story of an African American family in Chicago.",
+    "es": "En Broadway el drama de Lorraine Hansberry, A Raisin in the Sun, lleva a escena la historia de una familia afroamericana de Chicago.",
+    "fr": "À Broadway, la pièce de Lorraine Hansberry, A Raisin in the Sun, met en scène l’histoire d’une famille afro-américaine de Chicago.",
+    "de": "Am Broadway bringt Lorraine Hansberrys Stück die Geschichte einer afroamerikanischen Familie in Chicago auf die Bühne."
+   }
+  },
+  {
+   "year": 1922,
+   "md": "03-12",
+   "title": {
+    "it": "Nasce Jack Kerouac",
+    "en": "Jack Kerouac is born",
+    "es": "Nace Jack Kerouac",
+    "fr": "Naissance de Jack Kerouac",
+    "de": "Jack Kerouac wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore americano, voce della Beat Generation e autore di Sulla strada, nasce a Lowell, nel Massachusetts.",
+    "en": "The American writer, a voice of the Beat Generation and author of On the Road, is born in Lowell, Massachusetts.",
+    "es": "El escritor estadounidense, voz de la generación Beat y autor de En el camino, nace en Lowell, Massachusetts.",
+    "fr": "L’écrivain américain, voix de la Beat Generation et auteur de Sur la route, naît à Lowell, dans le Massachusetts.",
+    "de": "Der amerikanische Schriftsteller, Stimme der Beat Generation und Autor von Unterwegs, wird in Lowell, Massachusetts, geboren."
+   }
+  },
+  {
+   "year": 1893,
+   "md": "03-18",
+   "title": {
+    "it": "Nasce Wilfred Owen",
+    "en": "Wilfred Owen is born",
+    "es": "Nace Wilfred Owen",
+    "fr": "Naissance de Wilfred Owen",
+    "de": "Wilfred Owen wird geboren"
+   },
+   "text": {
+    "it": "Il poeta britannico, tra i massimi della poesia sulla Prima guerra mondiale, nasce a Oswestry e muore al fronte nel 1918.",
+    "en": "The British poet, among the greatest of First World War poetry, is born at Oswestry and is killed at the front in 1918.",
+    "es": "El poeta británico, uno de los mayores de la poesía de la Primera Guerra Mundial, nace en Oswestry y muere en el frente en 1918.",
+    "fr": "Le poète britannique, parmi les plus grands de la poésie de la Première Guerre mondiale, naît à Oswestry et meurt au front en 1918.",
+    "de": "Der britische Dichter, einer der bedeutendsten Lyriker des Ersten Weltkriegs, wird in Oswestry geboren und fällt 1918 an der Front."
+   }
+  },
+  {
+   "year": 1932,
+   "md": "03-18",
+   "title": {
+    "it": "Nasce John Updike",
+    "en": "John Updike is born",
+    "es": "Nace John Updike",
+    "fr": "Naissance de John Updike",
+    "de": "John Updike wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore americano, noto per i romanzi su Harry «Rabbit» Angstrom, nasce a Reading, in Pennsylvania.",
+    "en": "The American writer, known for his novels about Harry ‘Rabbit’ Angstrom, is born in Reading, Pennsylvania.",
+    "es": "El escritor estadounidense, conocido por sus novelas sobre Harry «Rabbit» Angstrom, nace en Reading, Pensilvania.",
+    "fr": "L’écrivain américain, connu pour ses romans sur Harry « Rabbit » Angstrom, naît à Reading, en Pennsylvanie.",
+    "de": "Der amerikanische Schriftsteller, bekannt für seine Romane um Harry „Rabbit“ Angstrom, wird in Reading, Pennsylvania, geboren."
+   }
+  },
+  {
+   "year": 1828,
+   "md": "03-20",
+   "title": {
+    "it": "Nasce Henrik Ibsen",
+    "en": "Henrik Ibsen is born",
+    "es": "Nace Henrik Ibsen",
+    "fr": "Naissance d’Henrik Ibsen",
+    "de": "Henrik Ibsen wird geboren"
+   },
+   "text": {
+    "it": "Il drammaturgo norvegese, padre del teatro moderno e autore di Casa di bambola e Hedda Gabler, nasce a Skien.",
+    "en": "The Norwegian playwright, father of modern drama and author of A Doll’s House and Hedda Gabler, is born in Skien.",
+    "es": "El dramaturgo noruego, padre del teatro moderno y autor de Casa de muñecas y Hedda Gabler, nace en Skien.",
+    "fr": "Le dramaturge norvégien, père du théâtre moderne et auteur de Maison de poupée et d’Hedda Gabler, naît à Skien.",
+    "de": "Der norwegische Dramatiker, Vater des modernen Dramas und Autor von Nora oder Ein Puppenheim und Hedda Gabler, wird in Skien geboren."
+   }
+  },
+  {
+   "year": 1852,
+   "md": "03-20",
+   "title": {
+    "it": "Esce La capanna dello zio Tom",
+    "en": "Uncle Tom’s Cabin is published",
+    "es": "Se publica La cabaña del tío Tom",
+    "fr": "Parution de La Case de l’oncle Tom",
+    "de": "Onkel Toms Hütte erscheint"
+   },
+   "text": {
+    "it": "Harriet Beecher Stowe pubblica il romanzo antischiavista che ha un enorme impatto sull’opinione pubblica americana.",
+    "en": "Harriet Beecher Stowe publishes the anti-slavery novel that has an enormous impact on American public opinion.",
+    "es": "Harriet Beecher Stowe publica la novela antiesclavista que tiene un enorme impacto en la opinión pública estadounidense.",
+    "fr": "Harriet Beecher Stowe publie le roman anti-esclavagiste qui a un impact énorme sur l’opinion publique américaine.",
+    "de": "Harriet Beecher Stowe veröffentlicht den Anti-Sklaverei-Roman, der die amerikanische Öffentlichkeit enorm beeinflusst."
+   }
+  },
+  {
+   "year": 1843,
+   "md": "03-21",
+   "title": {
+    "it": "Muore Robert Southey",
+    "en": "Robert Southey dies",
+    "es": "Muere Robert Southey",
+    "fr": "Mort de Robert Southey",
+    "de": "Robert Southey stirbt"
+   },
+   "text": {
+    "it": "Il poeta inglese, poeta laureato dal 1813 e autore di La vita di Nelson, muore a Keswick, nel Distretto dei Laghi.",
+    "en": "The English poet, poet laureate from 1813 and author of The Life of Nelson, dies at Keswick in the Lake District.",
+    "es": "El poeta inglés, poeta laureado desde 1813 y autor de Vida de Nelson, muere en Keswick, en el Distrito de los Lagos.",
+    "fr": "Le poète anglais, poète lauréat depuis 1813 et auteur de La Vie de Nelson, meurt à Keswick, dans le Lake District.",
+    "de": "Der englische Dichter, seit 1813 Poet Laureate und Autor von Leben Nelsons, stirbt in Keswick im Lake District."
+   }
+  },
+  {
+   "year": 1917,
+   "md": "03-23",
+   "title": {
+    "it": "Nasce la Hogarth Press",
+    "en": "The Hogarth Press is born",
+    "es": "Nace la Hogarth Press",
+    "fr": "Naissance de la Hogarth Press",
+    "de": "Die Hogarth Press entsteht"
+   },
+   "text": {
+    "it": "Virginia e Leonard Woolf acquistano una piccola macchina da stampa a mano e avviano l’editore che pubblicherà i modernisti inglesi.",
+    "en": "Virginia and Leonard Woolf buy a small hand printing press and start the publisher that will issue the English modernists.",
+    "es": "Virginia y Leonard Woolf compran una pequeña imprenta manual y ponen en marcha la editorial que publicará a los modernistas ingleses.",
+    "fr": "Virginia et Leonard Woolf achètent une petite presse à main et lancent la maison d’édition qui publiera les modernistes anglais.",
+    "de": "Virginia und Leonard Woolf kaufen eine kleine Handdruckpresse und gründen den Verlag, der die englischen Modernisten herausbringt."
+   }
+  },
+  {
+   "year": 1882,
+   "md": "03-24",
+   "title": {
+    "it": "Muore Henry Wadsworth Longfellow",
+    "en": "Henry Wadsworth Longfellow dies",
+    "es": "Muere Henry Wadsworth Longfellow",
+    "fr": "Mort d’Henry Wadsworth Longfellow",
+    "de": "Henry Wadsworth Longfellow stirbt"
+   },
+   "text": {
+    "it": "Il poeta americano, tra i più amati dell’Ottocento e autore di Il canto di Hiawatha, muore a Cambridge, nel Massachusetts.",
+    "en": "The American poet, among the most beloved of the 19th century and author of The Song of Hiawatha, dies in Cambridge, Massachusetts.",
+    "es": "El poeta estadounidense, de los más queridos del siglo XIX y autor de El canto de Hiawatha, muere en Cambridge, Massachusetts.",
+    "fr": "Le poète américain, parmi les plus aimés du XIXe siècle et auteur du Chant de Hiawatha, meurt à Cambridge, dans le Massachusetts.",
+    "de": "Der amerikanische Dichter, einer der beliebtesten des 19. Jahrhunderts und Autor von Das Lied von Hiawatha, stirbt in Cambridge, Massachusetts."
+   }
+  },
+  {
+   "year": 1919,
+   "md": "03-24",
+   "title": {
+    "it": "Nasce Lawrence Ferlinghetti",
+    "en": "Lawrence Ferlinghetti is born",
+    "es": "Nace Lawrence Ferlinghetti",
+    "fr": "Naissance de Lawrence Ferlinghetti",
+    "de": "Lawrence Ferlinghetti wird geboren"
+   },
+   "text": {
+    "it": "Il poeta e editore americano, fondatore della libreria e casa editrice City Lights a San Francisco, nasce a Yonkers.",
+    "en": "The American poet and publisher, founder of the City Lights bookstore and press in San Francisco, is born in Yonkers.",
+    "es": "El poeta y editor estadounidense, fundador de la librería y editorial City Lights de San Francisco, nace en Yonkers.",
+    "fr": "Le poète et éditeur américain, fondateur de la librairie et maison d’édition City Lights à San Francisco, naît à Yonkers.",
+    "de": "Der amerikanische Dichter und Verleger, Gründer der Buchhandlung und des Verlags City Lights in San Francisco, wird in Yonkers geboren."
+   }
+  },
+  {
+   "year": 1925,
+   "md": "03-25",
+   "title": {
+    "it": "Nasce Flannery O’Connor",
+    "en": "Flannery O’Connor is born",
+    "es": "Nace Flannery O’Connor",
+    "fr": "Naissance de Flannery O’Connor",
+    "de": "Flannery O’Connor wird geboren"
+   },
+   "text": {
+    "it": "La scrittrice americana, tra le maggiori autrici di racconti del Novecento, nasce a Savannah, in Georgia.",
+    "en": "The American writer, among the great short-story authors of the 20th century, is born in Savannah, Georgia.",
+    "es": "La escritora estadounidense, una de las grandes autoras de relatos del siglo XX, nace en Savannah, Georgia.",
+    "fr": "L’écrivaine américaine, l’une des grandes nouvellistes du XXe siècle, naît à Savannah, en Géorgie.",
+    "de": "Die amerikanische Schriftstellerin, eine der großen Erzählerinnen des 20. Jahrhunderts, wird in Savannah, Georgia, geboren."
+   }
+  },
+  {
+   "year": 1874,
+   "md": "03-26",
+   "title": {
+    "it": "Nasce Robert Frost",
+    "en": "Robert Frost is born",
+    "es": "Nace Robert Frost",
+    "fr": "Naissance de Robert Frost",
+    "de": "Robert Frost wird geboren"
+   },
+   "text": {
+    "it": "Il poeta americano, quattro volte premio Pulitzer e autore di The Road Not Taken, nasce a San Francisco.",
+    "en": "The American poet, four-time Pulitzer winner and author of The Road Not Taken, is born in San Francisco.",
+    "es": "El poeta estadounidense, cuatro veces premio Pulitzer y autor de The Road Not Taken, nace en San Francisco.",
+    "fr": "Le poète américain, quatre fois prix Pulitzer et auteur de The Road Not Taken, naît à San Francisco.",
+    "de": "Der amerikanische Dichter, vierfacher Pulitzer-Preisträger und Autor von The Road Not Taken, wird in San Francisco geboren."
+   }
+  },
+  {
+   "year": 1892,
+   "md": "03-26",
+   "title": {
+    "it": "Muore Walt Whitman",
+    "en": "Walt Whitman dies",
+    "es": "Muere Walt Whitman",
+    "fr": "Mort de Walt Whitman",
+    "de": "Walt Whitman stirbt"
+   },
+   "text": {
+    "it": "Il poeta americano, autore di Foglie d’erba e fondatore della poesia americana moderna, muore a Camden, nel New Jersey.",
+    "en": "The American poet, author of Leaves of Grass and founder of modern American poetry, dies in Camden, New Jersey.",
+    "es": "El poeta estadounidense, autor de Hojas de hierba y fundador de la poesía estadounidense moderna, muere en Camden, Nueva Jersey.",
+    "fr": "Le poète américain, auteur de Feuilles d’herbe et fondateur de la poésie américaine moderne, meurt à Camden, dans le New Jersey.",
+    "de": "Der amerikanische Dichter, Autor von Grashalme und Begründer der modernen amerikanischen Lyrik, stirbt in Camden, New Jersey."
+   }
+  },
+  {
+   "year": 1929,
+   "md": "03-28",
+   "title": {
+    "it": "Muore Katharine Lee Bates",
+    "en": "Katharine Lee Bates dies",
+    "es": "Muere Katharine Lee Bates",
+    "fr": "Mort de Katharine Lee Bates",
+    "de": "Katharine Lee Bates stirbt"
+   },
+   "text": {
+    "it": "La poetessa americana autrice del testo di America the Beautiful, canzone patriottica nata da un viaggio sulle Montagne Rocciose, muore a Wellesley.",
+    "en": "The American poet who wrote the words of America the Beautiful, a patriotic song born of a trip to the Rocky Mountains, dies in Wellesley.",
+    "es": "La poeta estadounidense autora de la letra de America the Beautiful, canción patriótica nacida de un viaje a las Montañas Rocosas, muere en Wellesley.",
+    "fr": "La poétesse américaine auteure des paroles d’America the Beautiful, chant patriotique né d’un voyage dans les montagnes Rocheuses, meurt à Wellesley.",
+    "de": "Die amerikanische Dichterin, die den Text von America the Beautiful schrieb, einem patriotischen Lied nach einer Reise in die Rocky Mountains, stirbt in Wellesley."
    }
   },
   {
@@ -541,6 +2053,402 @@
    }
   },
   {
+   "year": 1913,
+   "md": "03-29",
+   "title": {
+    "it": "Nasce R.S. Thomas",
+    "en": "R.S. Thomas is born",
+    "es": "Nace R.S. Thomas",
+    "fr": "Naissance de R.S. Thomas",
+    "de": "R.S. Thomas wird geboren"
+   },
+   "text": {
+    "it": "Il poeta e sacerdote gallese, cantore del mondo rurale e dell’identità del Galles, nasce a Cardiff.",
+    "en": "The Welsh poet and priest, chronicler of rural life and Welsh identity, is born in Cardiff.",
+    "es": "El poeta y sacerdote galés, cantor del mundo rural y de la identidad de Gales, nace en Cardiff.",
+    "fr": "Le poète et prêtre gallois, chantre du monde rural et de l’identité du pays de Galles, naît à Cardiff.",
+    "de": "Der walisische Dichter und Priester, Chronist des Landlebens und der walisischen Identität, wird in Cardiff geboren."
+   }
+  },
+  {
+   "year": 1820,
+   "md": "03-30",
+   "title": {
+    "it": "Nasce Anna Sewell",
+    "en": "Anna Sewell is born",
+    "es": "Nace Anna Sewell",
+    "fr": "Naissance d’Anna Sewell",
+    "de": "Anna Sewell wird geboren"
+   },
+   "text": {
+    "it": "La scrittrice britannica, autrice di Black Beauty, romanzo che cambiò lo sguardo dei lettori sul trattamento dei cavalli, nasce a Great Yarmouth.",
+    "en": "The British writer, author of Black Beauty, a novel that changed readers’ view of how horses are treated, is born in Great Yarmouth.",
+    "es": "La escritora británica, autora de Belleza negra, novela que cambió la mirada de los lectores sobre el trato a los caballos, nace en Great Yarmouth.",
+    "fr": "L’écrivaine britannique, autrice de Black Beauty, roman qui a changé le regard des lecteurs sur le traitement des chevaux, naît à Great Yarmouth.",
+    "de": "Die britische Schriftstellerin, Autorin von Black Beauty, einem Roman, der den Blick auf den Umgang mit Pferden veränderte, wird in Great Yarmouth geboren."
+   }
+  },
+  {
+   "year": 1844,
+   "md": "03-30",
+   "title": {
+    "it": "Nasce Paul Verlaine",
+    "en": "Paul Verlaine is born",
+    "es": "Nace Paul Verlaine",
+    "fr": "Naissance de Paul Verlaine",
+    "de": "Paul Verlaine wird geboren"
+   },
+   "text": {
+    "it": "Il poeta francese, figura chiave del Simbolismo e autore di Romanze senza parole, nasce a Metz.",
+    "en": "The French poet, a key figure of Symbolism and author of Romances sans paroles, is born in Metz.",
+    "es": "El poeta francés, figura clave del Simbolismo y autor de Romanzas sin palabras, nace en Metz.",
+    "fr": "Le poète français, figure clé du symbolisme et auteur de Romances sans paroles, naît à Metz.",
+    "de": "Der französische Dichter, Schlüsselfigur des Symbolismus und Autor von Romances sans paroles, wird in Metz geboren."
+   }
+  },
+  {
+   "year": 1880,
+   "md": "03-30",
+   "title": {
+    "it": "Nasce Seán O’Casey",
+    "en": "Seán O’Casey is born",
+    "es": "Nace Seán O’Casey",
+    "fr": "Naissance de Seán O’Casey",
+    "de": "Seán O’Casey wird geboren"
+   },
+   "text": {
+    "it": "Il drammaturgo irlandese, autore di L’aratro e le stelle, ambientato nei quartieri popolari di Dublino, nasce a Dublino.",
+    "en": "The Irish playwright, author of The Plough and the Stars, set in Dublin’s working-class districts, is born in Dublin.",
+    "es": "El dramaturgo irlandés, autor de El arado y las estrellas, ambientada en los barrios obreros de Dublín, nace en Dublín.",
+    "fr": "Le dramaturge irlandais, auteur de La Charrue et les Étoiles, située dans les quartiers populaires de Dublin, naît à Dublin.",
+    "de": "Der irische Dramatiker, Autor von Der Pflug und die Sterne, angesiedelt in den Arbeitervierteln Dublins, wird in Dublin geboren."
+   }
+  },
+  {
+   "year": 1621,
+   "md": "03-31",
+   "title": {
+    "it": "Nasce Andrew Marvell",
+    "en": "Andrew Marvell is born",
+    "es": "Nace Andrew Marvell",
+    "fr": "Naissance d’Andrew Marvell",
+    "de": "Andrew Marvell wird geboren"
+   },
+   "text": {
+    "it": "Il poeta inglese della scuola metafisica, autore di To His Coy Mistress, nasce nello Yorkshire.",
+    "en": "The English metaphysical poet, author of To His Coy Mistress, is born in Yorkshire.",
+    "es": "El poeta inglés de la escuela metafísica, autor de A su tímida amada, nace en Yorkshire.",
+    "fr": "Le poète anglais de l’école métaphysique, auteur de À sa Coquette, naît dans le Yorkshire.",
+    "de": "Der englische Dichter der metaphysischen Schule, Autor von An seine spröde Geliebte, wird in Yorkshire geboren."
+   }
+  },
+  {
+   "year": 1855,
+   "md": "03-31",
+   "title": {
+    "it": "Muore Charlotte Brontë",
+    "en": "Charlotte Brontë dies",
+    "es": "Muere Charlotte Brontë",
+    "fr": "Mort de Charlotte Brontë",
+    "de": "Charlotte Brontë stirbt"
+   },
+   "text": {
+    "it": "L’autrice di Jane Eyre, uno dei grandi romanzi dell’età vittoriana, muore a Haworth, nello Yorkshire.",
+    "en": "The author of Jane Eyre, one of the great novels of the Victorian age, dies at Haworth, Yorkshire.",
+    "es": "La autora de Jane Eyre, una de las grandes novelas de la época victoriana, muere en Haworth, Yorkshire.",
+    "fr": "L’autrice de Jane Eyre, l’un des grands romans de l’époque victorienne, meurt à Haworth, dans le Yorkshire.",
+    "de": "Die Autorin von Jane Eyre, einem der großen Romane der viktorianischen Zeit, stirbt in Haworth, Yorkshire."
+   }
+  },
+  {
+   "year": 1943,
+   "md": "04-06",
+   "title": {
+    "it": "Il Piccolo Principe",
+    "en": "The Little Prince",
+    "es": "El principito",
+    "fr": "Le Petit Prince",
+    "de": "Der kleine Prinz"
+   },
+   "text": {
+    "it": "Il 6 aprile 1943 esce a New York Il Piccolo Principe di Antoine de Saint-Exupéry, uno dei libri più tradotti al mondo.",
+    "en": "On 6 April 1943 The Little Prince by Antoine de Saint-Exupéry is published in New York, one of the most translated books in the world.",
+    "es": "El 6 de abril de 1943 sale en Nueva York El principito de Antoine de Saint-Exupéry, uno de los libros más traducidos del mundo.",
+    "fr": "Le 6 avril 1943 paraît à New York Le Petit Prince d’Antoine de Saint-Exupéry, l’un des livres les plus traduits au monde.",
+    "de": "Am 6. April 1943 erscheint in New York Der kleine Prinz von Antoine de Saint-Exupéry, eines der am häufigsten übersetzten Bücher der Welt."
+   }
+  },
+  {
+   "year": 1925,
+   "md": "04-10",
+   "title": {
+    "it": "Esce Il grande Gatsby",
+    "en": "The Great Gatsby is published",
+    "es": "Se publica El gran Gatsby",
+    "fr": "Parution de Gatsby le Magnifique",
+    "de": "Der große Gatsby erscheint"
+   },
+   "text": {
+    "it": "Il 10 aprile 1925 F. Scott Fitzgerald pubblica Il grande Gatsby, il racconto dell’America degli anni Venti tra feste, ricchezza e illusioni.",
+    "en": "On 10 April 1925 F. Scott Fitzgerald publishes The Great Gatsby, a portrait of 1920s America made of parties, wealth and illusions.",
+    "es": "El 10 de abril de 1925 F. Scott Fitzgerald publica El gran Gatsby, el retrato de la América de los años veinte entre fiestas, riqueza e ilusiones.",
+    "fr": "Le 10 avril 1925, F. Scott Fitzgerald publie Gatsby le Magnifique, portrait de l’Amérique des années vingt faite de fêtes, de richesse et d’illusions.",
+    "de": "Am 10. April 1925 veröffentlicht F. Scott Fitzgerald Der große Gatsby, ein Porträt Amerikas der Zwanzigerjahre mit Partys, Reichtum und Illusionen."
+   }
+  },
+  {
+   "year": 1995,
+   "md": "04-23",
+   "title": {
+    "it": "Giornata mondiale del libro",
+    "en": "World Book Day",
+    "es": "Día Mundial del Libro",
+    "fr": "Journée mondiale du livre",
+    "de": "Welttag des Buches"
+   },
+   "text": {
+    "it": "Nel 1995 l’UNESCO sceglie il 23 aprile come Giornata mondiale del libro e del diritto d’autore, oggi celebrata in moltissimi paesi.",
+    "en": "In 1995 UNESCO chooses 23 April as World Book and Copyright Day, now celebrated in many countries.",
+    "es": "En 1995 la UNESCO elige el 23 de abril como Día Mundial del Libro y del Derecho de Autor, hoy celebrado en muchísimos países.",
+    "fr": "En 1995, l’UNESCO choisit le 23 avril comme Journée mondiale du livre et du droit d’auteur, aujourd’hui célébrée dans de très nombreux pays.",
+    "de": "1995 wählt die UNESCO den 23. April zum Welttag des Buches und des Urheberrechts, der heute in sehr vielen Ländern gefeiert wird."
+   }
+  },
+  {
+   "year": 1719,
+   "md": "04-25",
+   "title": {
+    "it": "Esce Robinson Crusoe",
+    "en": "Robinson Crusoe is published",
+    "es": "Se publica Robinson Crusoe",
+    "fr": "Parution de Robinson Crusoé",
+    "de": "Robinson Crusoe erscheint"
+   },
+   "text": {
+    "it": "Il 25 aprile 1719 esce a Londra Robinson Crusoe di Daniel Defoe, spesso considerato il primo romanzo in lingua inglese.",
+    "en": "On 25 April 1719 Daniel Defoe’s Robinson Crusoe is published in London, often called the first novel in English.",
+    "es": "El 25 de abril de 1719 se publica en Londres Robinson Crusoe de Daniel Defoe, considerada a menudo la primera novela en lengua inglesa.",
+    "fr": "Le 25 avril 1719 paraît à Londres Robinson Crusoé de Daniel Defoe, souvent considéré comme le premier roman de langue anglaise.",
+    "de": "Am 25. April 1719 erscheint in London Daniel Defoes Robinson Crusoe, oft als erster englischsprachiger Roman bezeichnet."
+   }
+  },
+  {
+   "year": 1897,
+   "md": "05-26",
+   "title": {
+    "it": "Esce Dracula",
+    "en": "Dracula is published",
+    "es": "Se publica Drácula",
+    "fr": "Parution de Dracula",
+    "de": "Dracula erscheint"
+   },
+   "text": {
+    "it": "Il 26 maggio 1897 Bram Stoker pubblica Dracula, il romanzo che dà al vampiro del conte transilvano la forma che conosciamo ancora oggi.",
+    "en": "On 26 May 1897 Bram Stoker publishes Dracula, the novel that gives the Transylvanian count the vampire shape we still know today.",
+    "es": "El 26 de mayo de 1897 Bram Stoker publica Drácula, la novela que da al conde transilvano la forma de vampiro que aún conocemos.",
+    "fr": "Le 26 mai 1897, Bram Stoker publie Dracula, le roman qui donne au comte transylvanien la forme de vampire que nous connaissons encore.",
+    "de": "Am 26. Mai 1897 veröffentlicht Bram Stoker Dracula, den Roman, der dem transsilvanischen Grafen die Vampirgestalt gibt, die wir noch heute kennen."
+   }
+  },
+  {
+   "year": 1924,
+   "md": "06-03",
+   "title": {
+    "it": "Muore Franz Kafka",
+    "en": "Franz Kafka dies",
+    "es": "Muere Franz Kafka",
+    "fr": "Mort de Franz Kafka",
+    "de": "Franz Kafka stirbt"
+   },
+   "text": {
+    "it": "Il 3 giugno 1924 muore vicino a Vienna Franz Kafka, a 40 anni. Aveva chiesto all’amico Max Brod di bruciare i suoi manoscritti, ma Brod non lo fece.",
+    "en": "On 3 June 1924 Franz Kafka dies near Vienna at the age of 40. He had asked his friend Max Brod to burn his manuscripts, but Brod did not.",
+    "es": "El 3 de junio de 1924 muere cerca de Viena Franz Kafka, a los 40 años. Había pedido a su amigo Max Brod que quemara sus manuscritos, pero Brod no lo hizo.",
+    "fr": "Le 3 juin 1924 meurt près de Vienne Franz Kafka, à 40 ans. Il avait demandé à son ami Max Brod de brûler ses manuscrits, mais Brod ne l’a pas fait.",
+    "de": "Am 3. Juni 1924 stirbt Franz Kafka im Alter von 40 Jahren bei Wien. Er hatte seinen Freund Max Brod gebeten, seine Manuskripte zu verbrennen, doch Brod tat es nicht."
+   }
+  },
+  {
+   "year": 1949,
+   "md": "06-08",
+   "title": {
+    "it": "Esce 1984",
+    "en": "Nineteen Eighty-Four is published",
+    "es": "Se publica 1984",
+    "fr": "Parution de 1984",
+    "de": "1984 erscheint"
+   },
+   "text": {
+    "it": "L’8 giugno 1949 George Orwell pubblica 1984, il romanzo sul Grande Fratello che ha dato al linguaggio parole come “neolingua” e “bispensiero”.",
+    "en": "On 8 June 1949 George Orwell publishes Nineteen Eighty-Four, the novel about Big Brother that gave language words such as “Newspeak” and “doublethink”.",
+    "es": "El 8 de junio de 1949 George Orwell publica 1984, la novela sobre el Gran Hermano que dio al idioma palabras como «neolengua» y «doblepensar».",
+    "fr": "Le 8 juin 1949, George Orwell publie 1984, le roman sur Big Brother qui a donné à la langue des mots comme « novlangue » et « double pensée ».",
+    "de": "Am 8. Juni 1949 veröffentlicht George Orwell 1984, den Roman über den Großen Bruder, der der Sprache Wörter wie „Neusprech“ und „Doppeldenk“ schenkte."
+   }
+  },
+  {
+   "year": 1903,
+   "md": "06-25",
+   "title": {
+    "it": "Nasce George Orwell",
+    "en": "George Orwell is born",
+    "es": "Nace George Orwell",
+    "fr": "Naissance de George Orwell",
+    "de": "George Orwell wird geboren"
+   },
+   "text": {
+    "it": "Il 25 giugno 1903 nasce in India Eric Blair, che firmerà i suoi libri con il nome George Orwell: La fattoria degli animali e 1984.",
+    "en": "On 25 June 1903 Eric Blair is born in India; he will sign his books George Orwell: Animal Farm and Nineteen Eighty-Four.",
+    "es": "El 25 de junio de 1903 nace en la India Eric Blair, que firmará sus libros como George Orwell: Rebelión en la granja y 1984.",
+    "fr": "Le 25 juin 1903 naît en Inde Eric Blair, qui signera ses livres George Orwell : La Ferme des animaux et 1984.",
+    "de": "Am 25. Juni 1903 wird in Indien Eric Blair geboren, der seine Bücher als George Orwell veröffentlichen wird: Farm der Tiere und 1984."
+   }
+  },
+  {
+   "year": 1997,
+   "md": "06-26",
+   "title": {
+    "it": "Esce Harry Potter",
+    "en": "Harry Potter is published",
+    "es": "Se publica Harry Potter",
+    "fr": "Parution de Harry Potter",
+    "de": "Harry Potter erscheint"
+   },
+   "text": {
+    "it": "Il 26 giugno 1997 esce nel Regno Unito Harry Potter e la pietra filosofale di J. K. Rowling: la tiratura iniziale è di poche centinaia di copie.",
+    "en": "On 26 June 1997 Harry Potter and the Philosopher’s Stone by J. K. Rowling is published in the United Kingdom, with a first print run of only a few hundred copies.",
+    "es": "El 26 de junio de 1997 sale en el Reino Unido Harry Potter y la piedra filosofal de J. K. Rowling, con una primera tirada de pocos cientos de ejemplares.",
+    "fr": "Le 26 juin 1997 paraît au Royaume-Uni Harry Potter à l’école des sorciers de J. K. Rowling, avec un premier tirage de quelques centaines d’exemplaires seulement.",
+    "de": "Am 26. Juni 1997 erscheint im Vereinigten Königreich Harry Potter und der Stein der Weisen von J. K. Rowling, mit einer ersten Auflage von nur wenigen hundert Exemplaren."
+   }
+  },
+  {
+   "year": 1883,
+   "md": "07-03",
+   "title": {
+    "it": "Nasce Franz Kafka",
+    "en": "Franz Kafka is born",
+    "es": "Nace Franz Kafka",
+    "fr": "Naissance de Franz Kafka",
+    "de": "Franz Kafka wird geboren"
+   },
+   "text": {
+    "it": "Il 3 luglio 1883 nasce a Praga Franz Kafka, l’autore di La metamorfosi e Il processo. Quasi tutte le sue opere escono dopo la morte.",
+    "en": "On 3 July 1883 Franz Kafka, author of The Metamorphosis and The Trial, is born in Prague. Nearly all his work is published after his death.",
+    "es": "El 3 de julio de 1883 nace en Praga Franz Kafka, autor de La metamorfosis y El proceso. Casi toda su obra se publica tras su muerte.",
+    "fr": "Le 3 juillet 1883 naît à Prague Franz Kafka, auteur de La Métamorphose et du Procès. Presque toute son œuvre paraît après sa mort.",
+    "de": "Am 3. Juli 1883 wird in Prag Franz Kafka geboren, der Autor von Die Verwandlung und Der Prozess. Fast sein ganzes Werk erscheint erst nach seinem Tod."
+   }
+  },
+  {
+   "year": 1881,
+   "md": "07-07",
+   "title": {
+    "it": "Nasce Pinocchio",
+    "en": "Pinocchio is born",
+    "es": "Nace Pinocho",
+    "fr": "Naissance de Pinocchio",
+    "de": "Pinocchio wird geboren"
+   },
+   "text": {
+    "it": "Il 7 luglio 1881 il Giornale per i bambini pubblica la prima puntata della storia di Pinocchio, scritta da Carlo Collodi.",
+    "en": "On 7 July 1881 the Giornale per i bambini publishes the first instalment of the story of Pinocchio, written by Carlo Collodi.",
+    "es": "El 7 de julio de 1881 el Giornale per i bambini publica el primer capítulo de la historia de Pinocho, escrita por Carlo Collodi.",
+    "fr": "Le 7 juillet 1881, le Giornale per i bambini publie le premier épisode de l’histoire de Pinocchio, écrite par Carlo Collodi.",
+    "de": "Am 7. Juli 1881 veröffentlicht das Giornale per i bambini die erste Folge der Geschichte von Pinocchio, geschrieben von Carlo Collodi."
+   }
+  },
+  {
+   "year": 1899,
+   "md": "07-21",
+   "title": {
+    "it": "Nasce Ernest Hemingway",
+    "en": "Ernest Hemingway is born",
+    "es": "Nace Ernest Hemingway",
+    "fr": "Naissance d’Ernest Hemingway",
+    "de": "Ernest Hemingway wird geboren"
+   },
+   "text": {
+    "it": "Il 21 luglio 1899 nasce a Oak Park, in Illinois, Ernest Hemingway, autore di Il vecchio e il mare e Premio Nobel per la letteratura nel 1954.",
+    "en": "On 21 July 1899 Ernest Hemingway, author of The Old Man and the Sea and winner of the 1954 Nobel Prize in Literature, is born in Oak Park, Illinois.",
+    "es": "El 21 de julio de 1899 nace en Oak Park, Illinois, Ernest Hemingway, autor de El viejo y el mar y Premio Nobel de Literatura en 1954.",
+    "fr": "Le 21 juillet 1899 naît à Oak Park, dans l’Illinois, Ernest Hemingway, auteur du Vieil Homme et la Mer et prix Nobel de littérature en 1954.",
+    "de": "Am 21. Juli 1899 wird in Oak Park, Illinois, Ernest Hemingway geboren, Autor von Der alte Mann und das Meer und Literaturnobelpreisträger von 1954."
+   }
+  },
+  {
+   "year": 1954,
+   "md": "07-29",
+   "title": {
+    "it": "Esce La Compagnia dell’Anello",
+    "en": "The Fellowship of the Ring is published",
+    "es": "Se publica La Comunidad del Anillo",
+    "fr": "Parution de La Communauté de l’Anneau",
+    "de": "Die Gefährten erscheint"
+   },
+   "text": {
+    "it": "Il 29 luglio 1954 esce La Compagnia dell’Anello, il primo volume del Signore degli Anelli di J. R. R. Tolkien.",
+    "en": "On 29 July 1954 The Fellowship of the Ring is published, the first volume of The Lord of the Rings by J. R. R. Tolkien.",
+    "es": "El 29 de julio de 1954 sale La Comunidad del Anillo, primer volumen de El Señor de los Anillos de J. R. R. Tolkien.",
+    "fr": "Le 29 juillet 1954 paraît La Communauté de l’Anneau, premier tome du Seigneur des anneaux de J. R. R. Tolkien.",
+    "de": "Am 29. Juli 1954 erscheint Die Gefährten, der erste Band von Der Herr der Ringe von J. R. R. Tolkien."
+   }
+  },
+  {
+   "year": 1321,
+   "md": "09-14",
+   "title": {
+    "it": "Muore Dante Alighieri",
+    "en": "Dante Alighieri dies",
+    "es": "Muere Dante Alighieri",
+    "fr": "Mort de Dante Alighieri",
+    "de": "Dante Alighieri stirbt"
+   },
+   "text": {
+    "it": "Nel settembre 1321 Dante Alighieri muore a Ravenna, poco dopo aver terminato la Divina Commedia, il poema che lo rende il padre della letteratura italiana.",
+    "en": "In September 1321 Dante Alighieri dies in Ravenna, shortly after finishing the Divine Comedy, the poem that makes him the father of Italian literature.",
+    "es": "En septiembre de 1321 muere en Rávena Dante Alighieri, poco después de terminar la Divina Comedia, el poema que lo convierte en el padre de la literatura italiana.",
+    "fr": "En septembre 1321, Dante Alighieri meurt à Ravenne, peu après avoir terminé la Divine Comédie, le poème qui fait de lui le père de la littérature italienne.",
+    "de": "Im September 1321 stirbt Dante Alighieri in Ravenna, kurz nach der Vollendung der Göttlichen Komödie, des Gedichts, das ihn zum Vater der italienischen Literatur macht."
+   }
+  },
+  {
+   "year": 1937,
+   "md": "09-21",
+   "title": {
+    "it": "Esce Lo Hobbit",
+    "en": "The Hobbit is published",
+    "es": "Se publica El hobbit",
+    "fr": "Parution du Hobbit",
+    "de": "Der Hobbit erscheint"
+   },
+   "text": {
+    "it": "Il 21 settembre 1937 J. R. R. Tolkien pubblica Lo Hobbit: nasce così il viaggio di Bilbo Baggins, che apre la strada al Signore degli Anelli.",
+    "en": "On 21 September 1937 J. R. R. Tolkien publishes The Hobbit: Bilbo Baggins’s journey is born and paves the way for The Lord of the Rings.",
+    "es": "El 21 de septiembre de 1937 J. R. R. Tolkien publica El hobbit: nace así el viaje de Bilbo Bolsón, que abre el camino a El Señor de los Anillos.",
+    "fr": "Le 21 septembre 1937, J. R. R. Tolkien publie Le Hobbit : le voyage de Bilbon Sacquet ouvre la voie au Seigneur des anneaux.",
+    "de": "Am 21. September 1937 veröffentlicht J. R. R. Tolkien Der Hobbit: Bilbo Beutlins Reise ebnet den Weg für Der Herr der Ringe."
+   }
+  },
+  {
+   "year": 1847,
+   "md": "10-16",
+   "title": {
+    "it": "Esce Jane Eyre",
+    "en": "Jane Eyre is published",
+    "es": "Se publica Jane Eyre",
+    "fr": "Parution de Jane Eyre",
+    "de": "Jane Eyre erscheint"
+   },
+   "text": {
+    "it": "Il 16 ottobre 1847 esce Jane Eyre, firmato con lo pseudonimo maschile Currer Bell: dietro c’è Charlotte Brontë.",
+    "en": "On 16 October 1847 Jane Eyre is published under the male pseudonym Currer Bell: behind it is Charlotte Brontë.",
+    "es": "El 16 de octubre de 1847 se publica Jane Eyre, firmada con el seudónimo masculino Currer Bell: detrás está Charlotte Brontë.",
+    "fr": "Le 16 octobre 1847 paraît Jane Eyre, signé du pseudonyme masculin Currer Bell : derrière se cache Charlotte Brontë.",
+    "de": "Am 16. Oktober 1847 erscheint Jane Eyre unter dem männlichen Pseudonym Currer Bell: Dahinter steckt Charlotte Brontë."
+   }
+  },
+  {
    "year": 1953,
    "md": "10-19",
    "title": {
@@ -556,6 +2464,168 @@
     "es": "El 19 de octubre de 1953 se publica Fahrenheit 451 de Ray Bradbury: el título indica la temperatura a la que, según el autor, el papel se prende fuego.",
     "fr": "Le 19 octobre 1953 paraît Fahrenheit 451 de Ray Bradbury : le titre est la température à laquelle, selon l’auteur, le papier s’enflamme.",
     "de": "Am 19. Oktober 1953 erscheint Ray Bradburys Fahrenheit 451: Der Titel nennt die Temperatur, bei der Papier laut Autor Feuer fängt."
+   }
+  },
+  {
+   "year": 1726,
+   "md": "10-28",
+   "title": {
+    "it": "Esce I viaggi di Gulliver",
+    "en": "Gulliver’s Travels is published",
+    "es": "Se publican los viajes de Gulliver",
+    "fr": "Parution des Voyages de Gulliver",
+    "de": "Gullivers Reisen erscheint"
+   },
+   "text": {
+    "it": "Il 28 ottobre 1726 esce a Londra, senza il nome dell’autore, I viaggi di Gulliver di Jonathan Swift: una satira in forma di racconto di viaggio.",
+    "en": "On 28 October 1726 Jonathan Swift’s Gulliver’s Travels is published in London without the author’s name: a satire disguised as a travel story.",
+    "es": "El 28 de octubre de 1726 se publica en Londres, sin el nombre del autor, Los viajes de Gulliver de Jonathan Swift: una sátira disfrazada de relato de viajes.",
+    "fr": "Le 28 octobre 1726 paraissent à Londres, sans nom d’auteur, Les Voyages de Gulliver de Jonathan Swift : une satire déguisée en récit de voyage.",
+    "de": "Am 28. Oktober 1726 erscheint in London ohne Nennung des Autors Jonathan Swifts Gullivers Reisen: eine Satire in Form eines Reiseberichts."
+   }
+  },
+  {
+   "year": 1623,
+   "md": "11-08",
+   "title": {
+    "it": "Il First Folio di Shakespeare",
+    "en": "Shakespeare’s First Folio",
+    "es": "El First Folio de Shakespeare",
+    "fr": "Le First Folio de Shakespeare",
+    "de": "Shakespeares First Folio"
+   },
+   "text": {
+    "it": "Nel 1623, sette anni dopo la morte di Shakespeare, due suoi colleghi attori pubblicano il First Folio, la prima raccolta delle sue opere teatrali: senza di essa metà dei suoi drammi sarebbe andata perduta.",
+    "en": "In 1623, seven years after Shakespeare’s death, two of his fellow actors publish the First Folio, the first collection of his plays: without it, half of his plays might have been lost.",
+    "es": "En 1623, siete años después de la muerte de Shakespeare, dos compañeros actores publican el First Folio, la primera recopilación de sus obras de teatro: sin ella, la mitad de sus dramas se habría perdido.",
+    "fr": "En 1623, sept ans après la mort de Shakespeare, deux de ses camarades acteurs publient le First Folio, le premier recueil de ses pièces : sans lui, la moitié de ses drames aurait été perdue.",
+    "de": "1623, sieben Jahre nach Shakespeares Tod, veröffentlichen zwei seiner Schauspielkollegen das First Folio, die erste Sammlung seiner Theaterstücke: Ohne sie wäre die Hälfte seiner Dramen verloren gegangen."
+   }
+  },
+  {
+   "year": 1821,
+   "md": "11-11",
+   "title": {
+    "it": "Nasce Dostoevskij",
+    "en": "Dostoevsky is born",
+    "es": "Nace Dostoievski",
+    "fr": "Naissance de Dostoïevski",
+    "de": "Dostojewski wird geboren"
+   },
+   "text": {
+    "it": "L’11 novembre 1821 nasce a Mosca Fëdor Dostoevskij, l’autore di Delitto e castigo e dei Fratelli Karamazov.",
+    "en": "On 11 November 1821 Fyodor Dostoevsky, author of Crime and Punishment and The Brothers Karamazov, is born in Moscow.",
+    "es": "El 11 de noviembre de 1821 nace en Moscú Fiódor Dostoievski, autor de Crimen y castigo y de Los hermanos Karamázov.",
+    "fr": "Le 11 novembre 1821 naît à Moscou Fiodor Dostoïevski, auteur de Crime et Châtiment et des Frères Karamazov.",
+    "de": "Am 11. November 1821 wird in Moskau Fjodor Dostojewski geboren, der Autor von Schuld und Sühne und Die Brüder Karamasow."
+   }
+  },
+  {
+   "year": 1883,
+   "md": "11-14",
+   "title": {
+    "it": "L’isola del tesoro",
+    "en": "Treasure Island",
+    "es": "La isla del tesoro",
+    "fr": "L’Île au trésor",
+    "de": "Die Schatzinsel"
+   },
+   "text": {
+    "it": "Il 14 novembre 1883 esce in volume L’isola del tesoro di Robert Louis Stevenson, il romanzo che ha fissato l’immagine dei pirati con mappe e bauli del tesoro.",
+    "en": "On 14 November 1883 Treasure Island by Robert Louis Stevenson is published as a book, the novel that shaped our picture of pirates, treasure maps and chests.",
+    "es": "El 14 de noviembre de 1883 sale en volumen La isla del tesoro de Robert Louis Stevenson, la novela que fijó la imagen de los piratas con mapas y cofres del tesoro.",
+    "fr": "Le 14 novembre 1883 paraît en volume L’Île au trésor de Robert Louis Stevenson, le roman qui a fixé l’image des pirates, des cartes et des coffres au trésor.",
+    "de": "Am 14. November 1883 erscheint als Buch Die Schatzinsel von Robert Louis Stevenson, der Roman, der unser Bild von Piraten, Schatzkarten und Schatztruhen geprägt hat."
+   }
+  },
+  {
+   "year": 1913,
+   "md": "11-14",
+   "title": {
+    "it": "Proust inizia la Recherche",
+    "en": "Proust begins the Search",
+    "es": "Proust inicia En busca del tiempo perdido",
+    "fr": "Proust lance la Recherche",
+    "de": "Proust beginnt die Recherche"
+   },
+   "text": {
+    "it": "Il 14 novembre 1913 esce Dalla parte di Swann, primo volume di Alla ricerca del tempo perduto di Marcel Proust, uno dei romanzi più lunghi mai scritti.",
+    "en": "On 14 November 1913 Swann’s Way is published, the first volume of In Search of Lost Time by Marcel Proust, one of the longest novels ever written.",
+    "es": "El 14 de noviembre de 1913 sale Por el camino de Swann, primer volumen de En busca del tiempo perdido de Marcel Proust, una de las novelas más largas jamás escritas.",
+    "fr": "Le 14 novembre 1913 paraît Du côté de chez Swann, premier volume d’À la recherche du temps perdu de Marcel Proust, l’un des plus longs romans jamais écrits.",
+    "de": "Am 14. November 1913 erscheint Auf der Suche nach der verlorenen Zeit mit dem ersten Band, Unterwegs zu Swann, von Marcel Proust, einem der längsten Romane, die je geschrieben wurden."
+   }
+  },
+  {
+   "year": 1910,
+   "md": "11-20",
+   "title": {
+    "it": "Muore Lev Tolstoj",
+    "en": "Leo Tolstoy dies",
+    "es": "Muere Lev Tolstói",
+    "fr": "Mort de Léon Tolstoï",
+    "de": "Leo Tolstoi stirbt"
+   },
+   "text": {
+    "it": "Il 20 novembre 1910 muore nella stazione di Astapovo Lev Tolstoj, l’autore di Guerra e pace e Anna Karenina, dopo aver lasciato la sua casa pochi giorni prima.",
+    "en": "On 20 November 1910 Leo Tolstoy, author of War and Peace and Anna Karenina, dies at the Astapovo railway station, days after leaving his home.",
+    "es": "El 20 de noviembre de 1910 muere en la estación de Astápovo Lev Tolstói, autor de Guerra y paz y Ana Karénina, pocos días después de abandonar su casa.",
+    "fr": "Le 20 novembre 1910 meurt dans la gare d’Astapovo Léon Tolstoï, auteur de Guerre et Paix et d’Anna Karénine, quelques jours après avoir quitté sa maison.",
+    "de": "Am 20. November 1910 stirbt Leo Tolstoi, Autor von Krieg und Frieden und Anna Karenina, im Bahnhof von Astapowo, wenige Tage nachdem er sein Haus verlassen hatte."
+   }
+  },
+  {
+   "year": 1835,
+   "md": "11-30",
+   "title": {
+    "it": "Nasce Mark Twain",
+    "en": "Mark Twain is born",
+    "es": "Nace Mark Twain",
+    "fr": "Naissance de Mark Twain",
+    "de": "Mark Twain wird geboren"
+   },
+   "text": {
+    "it": "Il 30 novembre 1835 nasce in Missouri Samuel Clemens, che il mondo conoscerà come Mark Twain, autore di Tom Sawyer e Huckleberry Finn.",
+    "en": "On 30 November 1835 Samuel Clemens, whom the world will know as Mark Twain, author of Tom Sawyer and Huckleberry Finn, is born in Missouri.",
+    "es": "El 30 de noviembre de 1835 nace en Misuri Samuel Clemens, al que el mundo conocerá como Mark Twain, autor de Tom Sawyer y Huckleberry Finn.",
+    "fr": "Le 30 novembre 1835 naît dans le Missouri Samuel Clemens, que le monde connaîtra sous le nom de Mark Twain, auteur de Tom Sawyer et de Huckleberry Finn.",
+    "de": "Am 30. November 1835 wird in Missouri Samuel Clemens geboren, den die Welt als Mark Twain kennen wird, Autor von Tom Sawyer und Huckleberry Finn."
+   }
+  },
+  {
+   "year": 1884,
+   "md": "12-10",
+   "title": {
+    "it": "Esce Huckleberry Finn",
+    "en": "Huckleberry Finn is published",
+    "es": "Se publica Huckleberry Finn",
+    "fr": "Parution de Huckleberry Finn",
+    "de": "Huckleberry Finn erscheint"
+   },
+   "text": {
+    "it": "Il 10 dicembre 1884 esce nel Regno Unito Le avventure di Huckleberry Finn di Mark Twain, che negli Stati Uniti arriverà a febbraio.",
+    "en": "On 10 December 1884 Mark Twain’s Adventures of Huckleberry Finn is published in the United Kingdom, with the US edition following in February.",
+    "es": "El 10 de diciembre de 1884 se publica en el Reino Unido Las aventuras de Huckleberry Finn de Mark Twain; en Estados Unidos llegará en febrero.",
+    "fr": "Le 10 décembre 1884 paraît au Royaume-Uni Les Aventures de Huckleberry Finn de Mark Twain ; l’édition américaine suivra en février.",
+    "de": "Am 10. Dezember 1884 erscheint im Vereinigten Königreich Mark Twains Die Abenteuer des Huckleberry Finn; die US-Ausgabe folgt im Februar."
+   }
+  },
+  {
+   "year": 1843,
+   "md": "12-19",
+   "title": {
+    "it": "Canto di Natale",
+    "en": "A Christmas Carol",
+    "es": "Cuento de Navidad",
+    "fr": "Un chant de Noël",
+    "de": "Eine Weihnachtsgeschichte"
+   },
+   "text": {
+    "it": "Il 19 dicembre 1843 Charles Dickens pubblica Canto di Natale: la storia dell’avaro Scrooge e dei tre spiriti diventa un classico delle feste.",
+    "en": "On 19 December 1843 Charles Dickens publishes A Christmas Carol: the story of the miser Scrooge and the three spirits becomes a holiday classic.",
+    "es": "El 19 de diciembre de 1843 Charles Dickens publica Cuento de Navidad: la historia del avaro Scrooge y los tres espíritus se convierte en un clásico de las fiestas.",
+    "fr": "Le 19 décembre 1843, Charles Dickens publie Un chant de Noël : l’histoire de l’avare Scrooge et des trois esprits devient un classique des fêtes.",
+    "de": "Am 19. Dezember 1843 veröffentlicht Charles Dickens Eine Weihnachtsgeschichte: Die Geschichte des Geizhalses Scrooge und der drei Geister wird zu einem Klassiker der Festtage."
    }
   }
  ],
